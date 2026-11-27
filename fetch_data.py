@@ -51,9 +51,9 @@ D3DATACAST = {
     "mbb": {"npi_gid": "1357390615", "eff_gid": "201951160", "npi_url": "https://d3datacast.com/npi/mbb/", "eff_url": "https://d3datacast.com/efficiency-ratings/"},
 }
 STATLAB = "https://thed3statlab.com"
-# Presto's CloudFront answers 405 to every GitHub runner (Olivet's schedule, roster, and statistics pages,
-# 2026-11-13) and answers the Mac, so the Mac reads those pages before each run it starts (`fetch_data.py
-# --presto`, from tools/dispatch_update.sh) and pushes the parsed results here for the runner to use instead.
+# Presto's CloudFront answers 405 to every GitHub runner and answers the Mac (Olivet's schedule, roster, and
+# statistics pages, 2026-11-13). So the Mac reads those pages before each run it starts (`fetch_data.py
+# --presto`, from tools/dispatch_update.sh). It pushes the parsed results here for the runner to use.
 PRESTO_CACHE = DATA / "presto_cache.json"
 PRESTO_CACHE_MAX_AGE = timedelta(hours=3)  # older than this, the Mac's copy counts as carried forward
 PRESTO_HOSTS = re.compile(r"olivetcomets\.com|prestosports\.com", re.I)
@@ -69,7 +69,7 @@ def now():
 
 
 def pace(url):
-    """Hold a Presto request until PRESTO_PACE seconds have passed since the last one."""
+    """Hold a Presto request until PRESTO_PACE seconds pass after the last one."""
     global _presto_last
     if PRESTO_HOSTS.search(url):
         wait = _presto_last + PRESTO_PACE - time.monotonic()
@@ -79,9 +79,10 @@ def pace(url):
 
 
 def waf_challenged(resp, body):
-    """True when AWS WAF answered with its JavaScript challenge instead of the page (Presto's CloudFront, after
-    about six requests a minute from one address): status 202, an x-amzn-waf-action header, or a short page that
-    loads the challenge script."""
+    """True when the AWS WAF (web application firewall) answered with its JavaScript challenge instead of the page.
+    Presto's CloudFront does this after about six requests a minute from one address. The signs are status 202,
+    an x-amzn-waf-action header, or a short page that loads the challenge script.
+    """
     return resp.status == 202 or bool(resp.headers.get("x-amzn-waf-action")) or (len(body) < 5000 and bool(WAF_CHALLENGE.search(body.decode("utf-8", "replace"))))
 
 
@@ -227,9 +228,9 @@ def game_record(school, sport, index, month_day, time_parts, home, neutral, oppo
     m = re.search(r"\b([WLT])\b\s*,?\s*(\d{1,3})\s*-\s*(\d{1,3})", result_text or "")
     if m:
         result, first, second = m.group(1), int(m.group(2)), int(m.group(3))
-        # Schedule pages disagree on score order. Sidearm prints this school's score first ("L, 51-64");
-        # Olivet's Presto page prints the winner's score first ("L, 64-51"), which turned Olivet's
-        # 0-4 women's start into a +101 margin on 2026-11-24. The result letter settles it.
+        # Schedule pages disagree on score order. Sidearm prints this school's score first ("L, 51-64").
+        # Olivet's Presto page prints the winner's score first ("L, 64-51"). That order turned Olivet's
+        # 0-4 women's start into a +101 margin on 2026-11-24. The result letter decides the order.
         hi, lo = max(first, second), min(first, second)
         pf, pa = (hi, lo) if result == "W" else (lo, hi) if result == "L" else (first, second)
         state = "post"
@@ -292,8 +293,9 @@ def sidearm_schedule(school, sport, cfg):
         home = "sidearm-schedule-home-game" in cls
         neutral = "sidearm-schedule-neutral-game" in cls
         gid = re.search(r'data-game-id="(\d+)"', b)
-        # The date cell holds the date and the time in spans, but the markup varies by school: Hope wraps a stray
-        # </span> and a "/" separator between them. Read the time from the whole cell, not from a span position.
+        # The date cell holds the date and the time in separate HTML elements. The markup varies by school: Hope
+        # puts a stray closing tag and a "/" separator between them. Read the time from the whole cell, not from
+        # a fixed element position.
         date_m = re.search(r'sidearm-schedule-game-opponent-date[^>]*>(.*?)</div>', b, re.S)
         date_text = text(date_m.group(1)) if date_m else ""
         month_day = parse_month_day(date_text)
@@ -313,7 +315,7 @@ def sidearm_schedule(school, sport, cfg):
         opp_logo = absolute(logo_m.group(1), base) if logo_m else None
         loc_m = re.search(r'sidearm-schedule-game-location[^>]*>(.*?)</div>', b, re.S)
         location = ", ".join(text(s) for s in re.findall(r"<span[^>]*>(.*?)</span>", loc_m.group(1), re.S) if text(s)) if loc_m else ""
-        # Anchor on the class boundary: Hope's date cell carries a "sidearm-schedule-game-result-final" span that
+        # Anchor on the class boundary. Hope's date cell has a "sidearm-schedule-game-result-final" element that
         # would otherwise match first and hide the score.
         result_m = re.search(r'sidearm-schedule-game-result[\s"][^>]*>(.*?)</div>', b, re.S)
         result_text = text(result_m.group(1)) if result_m else ""
@@ -403,8 +405,8 @@ def presto_schedule(school, sport, cfg):
             games.append(g)
     if not games:
         raise ValueError("no games parsed")
-    # Each short link costs a paced Presto request, so only the next few days' games resolve theirs, and a
-    # target read before (cached under the short link) is reused.
+    # Each short link costs a paced Presto request. So only games in the next few days resolve their short
+    # links, and a target read before (cached under the short link) is reused.
     soon = (datetime.now(timezone.utc) + timedelta(days=SHORT_LINK_DAYS)).isoformat()
     for g in games:
         live = g["links"].get("live_stats")
@@ -463,7 +465,8 @@ def name_words(name):
 
 def hub_games():
     """Every game a Sidearm school lists with a live stats link, yesterday through tomorrow, from the feed behind
-    sidearmstats.com/hub. It answers only for about that window. Canceled games (status C) are left out."""
+    sidearmstats.com/hub. The feed answers only for about that window. The list omits canceled games (status C).
+    """
     start = (now().astimezone(timezone.utc) - timedelta(days=1)).replace(hour=5, minute=0, second=0, microsecond=0)
     stamp = lambda d: d.isoformat().replace("+00:00", "Z")
     query = urllib.parse.urlencode({"start_date": stamp(start), "end_date": stamp(start + timedelta(days=3)), "livestats": 1})
@@ -471,10 +474,13 @@ def hub_games():
 
 
 def hub_feeds(teams, sport, hub):
-    """Live stats links from the hub for games whose schedule row has none: a tournament host runs the crew and the
-    member's page links nothing (Albion vs St. Francis (PA) at Heidelberg, 2026-11-13). A listing fits a game when
-    the sport and tipoff agree (the local date for a TBA game), one side names the member, and the other names share
-    a word with the opponent. Returns the number of games that got a feed."""
+    """Live stats links from the hub for games whose schedule row has none. This happens when a tournament host runs
+    the stats crew and the member's page links nothing (Albion vs St. Francis (PA) at Heidelberg, 2026-11-13).
+
+    A listing matches a game when the sport and tipoff agree (the local date for a TBA game) and one side names the
+    member. The other side's name must also share a word with the opponent. Returns the number of games that got a
+    feed.
+    """
     by_slug = {s["slug"]: s for s in SCHOOLS}
     found = 0
     for slug, team in teams.items():
@@ -740,9 +746,10 @@ def same_person(a, b):
 def leaders(school, cfg, roster, sport):
     """Top players from the latest statistics page, minus the ones who are not back this season.
 
-    Dropped: last season's seniors and graduates, players listed in departures.json, and, when the
-    school has posted this season's roster, anyone who is not on it. The second list holds the players dropped for
-    the last two reasons, so the page can say who is gone."""
+    The list drops last season's seniors and graduates and the players in departures.json. If the school posted
+    this season's roster, it also drops anyone who is not on it. The second list holds the players dropped for the
+    last two reasons, so the page can say who is gone.
+    """
     people = sidearm_roster_people if school["vendor"] == "sidearm" else presto_roster_people
     season, pool = presto_leaders(cfg) if school["vendor"] == "presto" else sidearm_leaders(cfg)
     if not pool and school["vendor"] == "presto" and SEASON in cfg["stats_url"]:
@@ -768,7 +775,7 @@ def leaders(school, cfg, roster, sport):
             info = by_name.get(p["name"].lower()) or next((v for v in by_name.values() if same_person(p["name"], v["name"])), None)
         if info:
             p.update({k: v for k, v in info.items() if k != "name" and v})
-    # Names on this season's roster, when the school has posted it.
+    # Names on this season's roster, if the school posted it.
     current_names = None
     if roster.get("current") and roster.get("season") == SEASON:
         try:
@@ -797,7 +804,7 @@ def leaders(school, cfg, roster, sport):
                 taken[p["label"]] = taken.get(p["label"], 0) + 1
                 players.append({k: v for k, v in p.items() if k != "want"})
         elif reason != "class":
-            # Each departed player is listed by scoring; a player with no scoring row keeps their highest per-game average.
+            # Each departed player is listed by scoring. A player with no scoring row keeps their highest per-game average.
             try:
                 avg = float(p["avg"])
             except (TypeError, ValueError):
@@ -888,7 +895,7 @@ def datacast_npi(sport, prev):
     teams, count = {}, len(data)
     if not any(r["Team"].strip() for r in data):
         # Between seasons D3 Datacast blanks the NPI sheet (ranks with no team names, a 12/30/99 date).
-        # Keep last season's NPI fields until the new table fills; efficiency still refreshes below.
+        # Keep last season's NPI fields until the new table fills. Efficiency still refreshes below.
         npi_keys = ("rank", "record", "npi", "bid", "at_large_rank", "seed")
         teams = {slug: {k: t[k] for k in npi_keys if k in t} for slug, t in prev.get("teams", {}).items() if "rank" in t}
         updated, count, data = prev.get("updated"), prev.get("count", 0), []
@@ -908,7 +915,7 @@ def datacast_npi(sport, prev):
             c = row["_cells"]
             teams.setdefault(s["slug"], {})
             teams[s["slug"]].update({"eff_rank": int(c[0]), "adj_em": c[4], "eff_updated": eff_updated})
-    # The efficiency table lists this season's Division III teams; build_site.py uses it to mark NPI games.
+    # The efficiency table lists this season's Division III teams. build_site.py uses it to mark NPI games.
     return {"source": "D3 Datacast", "url": cfg["npi_url"], "eff_url": cfg["eff_url"], "updated": updated, "eff_updated": eff_updated,
             "count": count, "teams": teams, "d3_teams": sorted(r["Team"].strip() for r in eff)}
 
@@ -944,8 +951,8 @@ def statlab_npi():
             teams[s["slug"]].update({"tourney_pct": sim.get("Tourn%"), "aq_pct": sim.get("AQ%"), "median_record": f'{sim.get("MedW")}-{sim.get("MedL")}'})
     return {"source": "The D3 Stat Lab", "url": f"{STATLAB}/npi.html", "preseason_url": f"{STATLAB}/preseason_rankings.html",
             "sims_url": f"{STATLAB}/season_simulations.html", "count": len(npi), "teams": teams,
-            # Every women's team in the NPI table; build_site.py uses it to mark NPI games for schools
-            # that have no men's team on the D3 Datacast list.
+            # Every women's team in the NPI table. build_site.py uses this list to mark NPI games for
+            # schools that D3 Datacast lists no men's team for.
             "d3_teams": sorted(r["Team"].strip() for r in npi if r.get("Team"))}
 
 
@@ -973,7 +980,8 @@ def presto_cached(slug, sport, part):
 
 
 def cache_old(read_at):
-    """True when the Mac's copy is older than PRESTO_CACHE_MAX_AGE, so the page should say the data is carried forward."""
+    """True when the Mac's copy is older than PRESTO_CACHE_MAX_AGE, so the page should say the data is from an earlier run.
+    """
     try:
         return now() - datetime.fromisoformat(read_at) > PRESTO_CACHE_MAX_AGE
     except (TypeError, ValueError):
@@ -981,9 +989,10 @@ def cache_old(read_at):
 
 
 def presto_snapshot():
-    """The Mac's run: read every Presto school's schedule, roster, and statistics pages, parse them, and write
-    data/presto_cache.json for the next run on GitHub. The pages are large (0.5 MB each) and the parsed
-    results are small, so the cache holds the results."""
+    """The Mac's run. Read the schedule, roster, and statistics pages of every Presto school. Parse them and
+    write data/presto_cache.json for the next run on GitHub. The pages are large (0.5 megabytes each) and the
+    parsed results are small, so the cache holds the results.
+    """
     DATA.mkdir(exist_ok=True)
     out = {"fetched_at": now().isoformat(timespec="seconds"), "teams": {}}
     errors = []
@@ -996,8 +1005,8 @@ def presto_snapshot():
             cfg = school["sports"].get(sport)
             if not cfg or school["vendor"] != "presto":
                 continue
-            # Presto's WAF challenges a reader now and then, and a challenge page parses as no games, no roster,
-            # and no leaders; the last good read of each part stands until a read succeeds.
+            # Presto's WAF challenges a reader now and then. A challenge page parses as empty games, roster, and
+            # leaders. The last good read of each part stays until a read succeeds.
             key = f"{school['slug']}-{sport}"
             entry = {}
             try:
@@ -1079,7 +1088,7 @@ def main():
             team["conf_record"] = f'{team["conf_wins"]}-{team["conf_losses"]}'
             team["roster"] = roster_info(school, cfg)
             if school["vendor"] == "presto" and not team["roster"]["players"]:
-                # roster_info reads a refused page as an empty roster; the Mac's copy says what is posted.
+                # roster_info reads a refused page as an empty roster. The Mac's copy says what is posted.
                 cached, read_at = presto_cached(slug, sport, "roster")
                 if cached and cached.get("players"):
                     team["roster"] = cached

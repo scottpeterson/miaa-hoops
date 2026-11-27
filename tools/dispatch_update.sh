@@ -1,16 +1,16 @@
 #!/bin/bash
 # Start the dashboard's update runs on GitHub Actions from the Mac. launchd runs this every 10 minutes
-# (com.scottpeterson.miaa-hoops-update). GitHub's own cron skips runs on busy days: on 2026-11-13 none of the
-# eight evening runs between 22:00 and 01:30 UTC started, and Olivet's game at Wheaton (Ill.) never reached the
+# (com.scottpeterson.miaa-hoops-update). GitHub's own cron skips runs on busy days. On 2026-11-13 none of the
+# eight evening runs between 22:00 and 01:30 UTC started. Olivet's game at Wheaton (Ill.) never reached the
 # page. A dispatched run starts within seconds.
 #
-# A run is due when the newest run started more than 25 minutes ago inside the workflow's evening windows
-# (22:00 to 05:59 UTC in season, plus Saturday 16:00 to 21:59 UTC), or more than 5 hours 50 minutes ago at any
-# other time (the four-times-a-day cron). Skips when a run is already queued or running: the workflow takes one
-# run at a time.
+# A run is due in two cases. Inside the workflow's evening windows, it is due when the newest run started more
+# than 25 minutes ago. The windows are 22:00 to 05:59 UTC in season, plus Saturday 16:00 to 21:59 UTC. At any
+# other time it is due after 5 hours 50 minutes (the four-times-a-day cron). The workflow takes one run at a
+# time, so the script skips when a run is already queued or running.
 #
 # Before each run, the runner clone (~/projects/miaa-hoops-runner) reads the Presto pages that Presto's
-# CloudFront refuses GitHub's runners (`fetch_data.py --presto`) and pushes data/presto_cache.json.
+# CloudFront refuses to GitHub's runners (`fetch_data.py --presto`). It pushes data/presto_cache.json.
 set -u
 GH=/opt/homebrew/bin/gh
 UV=/Users/scottpeterson/.local/bin/uv

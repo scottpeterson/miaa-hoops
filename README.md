@@ -1,17 +1,20 @@
 # MIAA Hoops Dashboard
 
+<!-- ste-allow: MIAA, III, TBD -->
+<!-- ste-keep: synonym-rotation start launch = Two concepts -->
+
 One page for MIAA Division III basketball, men's and women's, for the 2026-27 season. The page shows the next game, live scores, standings, the D3hoops.com poll, NCAA Power Index (NPI) rank, and a few returning leaders. For everything else it links to each school's schedule, roster, statistics, live stats, and stream.
 
-The page is built the same way as [almamatersaturday.com](https://www.almamatersaturday.com/).
+[almamatersaturday.com](https://www.almamatersaturday.com/) uses the same fetch, build, and publish scripts.
 
-## How it works
+## Build and publish
 
-- `schools.json` lists the nine schools with colors, logos, and per-sport URLs. There are eight men's teams and nine women's teams, because Saint Mary's is women only.
+- `schools.json` lists the nine schools with colors, logos, and per-sport URLs. Saint Mary's is women only, so there are eight men's teams and nine women's teams.
 - `fetch_data.py` reads each school's schedule, roster, and statistics pages and the D3hoops.com Top 25. It also reads the D3 Datacast sheet (men's NPI and efficiency) and The D3 Stat Lab JSON (women's NPI, preseason rank, simulations). It writes `data/season.json`. When a source fails, it keeps the previous run's data for that piece and records the error.
-- `build_site.py` renders `docs/index.html`. The page contains both sports, and the browser shows one.
+- `build_site.py` renders `docs/index.html`. `docs/index.html` contains both sports. The browser shows one.
 - `departures.json` lists players who left the program and still appear on last season's statistics pages.
 - `.github/workflows/update.yml` runs both scripts on a schedule and commits the result. GitHub Pages serves `docs/`.
-- `tools/dispatch_update.sh` starts those runs from the Mac. launchd runs it every 10 minutes (`com.scottpeterson.miaa-hoops-update`, plist in `tools/`). GitHub's own cron skipped all eight evening runs on 2026-11-13. In the evening windows the script dispatches a run when the newest one is older than 25 minutes. At other times the limit is 5 hours 50 minutes. It skips while a run is queued or running. Presto's CloudFront answers 405 to GitHub's runners. So before each run the script reads Olivet's Presto pages in the runner clone `~/projects/miaa-hoops-runner` (`python fetch_data.py --presto`) and pushes `data/presto_cache.json`. The fetcher uses that copy when its own read fails, and marks it stale after 3 hours.
+- `tools/dispatch_update.sh` triggers those runs from the Mac. launchd runs it every 10 minutes (`com.scottpeterson.miaa-hoops-update`, plist in `tools/`). GitHub's own cron skipped all eight evening runs on 2026-11-13. In the evening windows the script dispatches a run when the newest one is older than 25 minutes. At other times the limit is 5 hours 50 minutes. It skips while a run is queued or running. Presto's CloudFront answers 405 to GitHub's runners. So before each run the script reads Olivet's Presto pages in the runner clone `~/projects/miaa-hoops-runner` (`python fetch_data.py --presto`) and pushes `data/presto_cache.json`. The fetcher uses that copy when its own read fails, and marks it stale after 3 hours.
 
 Run it locally:
 
@@ -28,19 +31,31 @@ python3 -m http.server 8000 --directory docs
 - A game between two members is a conference game when it falls in December, January, or February.
 - The roster link points at this season's roster when that roster page lists players. Otherwise it points at last season's roster and the card says so.
 - Players to know lists the top two scorers and the leader in rebounds, assists, steals, and blocks from the latest statistics page. The list skips last season's seniors and graduates, anyone in `departures.json`, and, when this season's roster page lists players, anyone missing from it. The page lists the players skipped for the last two reasons under the team, one per line, with points per game, highest scorer first.
-- Each team gets one next-game card: a game in progress, else an upcoming game today (Eastern date), else a final from today, else the next game within 8 days, else the next game on the schedule. A final from an earlier day never appears; the card moves to the team's next game at the first build after midnight Eastern.
+- Each team gets one next-game card. The card shows the first of these that exists:
+  1. a game in progress
+  2. an upcoming game today (Eastern date)
+  3. a final from today
+  4. the next game within 8 days
+  5. the next game on the schedule
+
+  A final from an earlier day never appears. The card moves to the team's next game at the first build after midnight Eastern.
 - The next-game cards sort in three groups. Games in progress come first, furthest along first, measured as the share of regulation played. Finished games come next, earliest finish first. Games not yet started come last, by tipoff. The page sorts the cards again after each live score check, so a game that ends moves into the finished group. The page knows a finish time only for games that end while it is open. Other finished games use tipoff plus two hours.
-- Men's games carry an NPI label on the card and an NPI game column in the schedules. A game counts when the opponent is on the D3 Datacast 2026-27 team list (`npi.d3_teams` in `data/season.json`). Opponents in a provisional stage that does not count are the exception. [The D3 Stat Lab reference](https://thed3statlab.com/reference.html) lists those stages. Exhibitions never count. `content/npi_rules.json` holds the provisional members, the opponents that are not Division III, and aliases for schedule names that do not match the list. When an opponent matches nothing, `build_site.py` prints a warning and the page shows TBD. Add the name to `npi_rules.json`. Update the provisional list each season from the reference page.
+- Men's games have an NPI label on the card and an NPI game column in the schedules. A game counts when the opponent is on the D3 Datacast 2026-27 team list (`npi.d3_teams` in `data/season.json`). Opponents in a provisional stage that does not count are the exception. [The D3 Stat Lab reference](https://thed3statlab.com/reference.html) lists those stages. Exhibitions never count. `content/npi_rules.json` holds the provisional members, the opponents that are not Division III, and aliases for schedule names that do not match the list. When an opponent matches nothing, `build_site.py` prints a warning and the page shows TBD. Add the name to `npi_rules.json`. Update the provisional list each season from the reference page.
 - Page order within a sport is the preseason rating: D3 Datacast efficiency rank for the men, The D3 Stat Lab preseason rank for the women. Standings sort by conference record, then overall record, then that rating. The MIAA does not publish its tiebreaker rules. The tournament section on the page says so and cites school releases and d3boards.com posts instead. The section's text is hand-written in `tournament_section()` in `build_site.py`. Recheck miaa.org for the 2027 tournament pages and a published tiebreaker procedure. Update that function when either appears.
 
 ## Live scores
 
 No national API covers these games. The page polls each school's live stats feed once a minute while a game is in its window. The window runs from 30 minutes before tipoff until 4 hours after.
 
-- Sidearm schools (every member except Olivet): `https://sidearmstats.com/<client>/{mbball|wbball}/game.json`. The fetcher finds the client name on the school's live stats page. The game date in the feed must match the card's date and one side of the feed must name the team. A host runs one feed per court (`wbball`, `wbball2`), and a schedule page can link the first court for a game on the second, so after tipoff the page tries the host's other courts once every 10 minutes until one shows the game (Calvin vs DePauw at Hope, 2026-11-13). A tournament host also lists the games it does not play ("La Roche vs Oshkosh" on Trine's schedule); the fetcher drops a row whose opponent cell names two teams.
+- Sidearm schools (every member except Olivet): `https://sidearmstats.com/<client>/{mbball|wbball}/game.json`. The fetcher finds the client name on the school's live stats page. The game date in the feed must match the card's date and one side of the feed must name the team. A host runs one feed per court (`wbball`, `wbball2`). A schedule page can link the first court for a game on the second (Calvin vs DePauw at Hope, 2026-11-13). So after tipoff the page tries the host's other courts once every 10 minutes until one shows the game. A tournament host also lists games it does not play, such as "La Roche vs Oshkosh" on Trine's schedule. The fetcher drops a row whose opponent cell names two teams.
 - Olivet (PrestoSports): `https://data.prestolivestats.com/xml/<site>/events/<event>.xml`, from the StatView link on the schedule. Olivet's page labels the current day's game "Today" and the days beside it "Tomorrow" and "Yesterday", read against the Eastern date. A "Live stats" short link (`olivetcomets.com/links/<code>`) redirects to the host's live stats page, often another school's Sidearm page. The fetcher follows the redirect for games in the next 3 days. It keeps the target under the short link, so each link costs one request. Presto's WAF challenges a reader after about six requests a minute. The fetcher spaces Presto requests 10 seconds apart and treats a challenge page as a failed read.
 
-For a conference game the page uses the home team's feed, so every home game of a member has one. Away games at non-members have a feed only when the schedule page links live stats on a Sidearm or Presto host, or when Sidearm's hub feed (`aggregation-service.sidearmsports.com/services/games.ashx`, every game a Sidearm school lists from yesterday through tomorrow) lists the game with a live stats link: a tournament host runs the crew and the member's page links nothing (Albion vs St. Francis (PA) at Heidelberg, 2026-11-13). A hub listing fits a game when the sport and tipoff agree, one side names the member, and the other names share a word with the opponent.
+For a conference game the live score comes from the home team's feed, so every home game of a member has one. An away game at a non-member has a feed in two cases:
+
+- The schedule page links live stats on a Sidearm or Presto host.
+- Sidearm's hub feed lists the game with a live stats link. The hub feed (`aggregation-service.sidearmsports.com/services/games.ashx`) lists every game a Sidearm school has from yesterday through tomorrow. This case covers a tournament host that runs the stats crew while the member's page links nothing (Albion vs St. Francis (PA) at Heidelberg, 2026-11-13).
+
+A hub listing matches a game when the sport and tipoff agree and one side names the member. The other side's name must also share a word with the opponent.
 
 At halftime the card shows which team has the possession arrow. No feed publishes the arrow, so the page infers it from the play-by-play:
 
