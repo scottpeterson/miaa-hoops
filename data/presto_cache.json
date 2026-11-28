@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T15:33:22-06:00",
+ "fetched_at": "2026-11-28T16:05:06-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -126,14 +126,15 @@
      "conference": false,
      "location": "",
      "note": "",
-     "state": "pre",
-     "result": null,
-     "pf": null,
-     "pa": null,
+     "state": "post",
+     "result": "W",
+     "pf": 89,
+     "pa": 74,
      "status": "",
      "links": {
       "live_stats": "https://prestolivestats.com/ya5s58navki9037d/dmn52nay9ytt5avl",
-      "video": "https://www.olivetcomets.com/links/v1ickm"
+      "video": "https://www.olivetcomets.com/links/v1ickm",
+      "boxscore": "https://www.olivetcomets.com/sports/mbkb/2026-27/boxscores/20261128_dmn5.xml"
      },
      "live_feed": null
     },
@@ -713,60 +714,60 @@
     [
      {
       "label": "Points",
-      "name": "Porter Kretschman",
-      "jersey": "12",
-      "gp": "3",
-      "total": "35",
-      "avg": "11.7",
-      "line": "11.7 per game, 35 total",
-      "position": "F",
-      "year": "Junior",
-      "headshot": "https://www.olivetcomets.com/sports/mbkb/2026-27/photos/0001/hs_Porter_Kretschman.jpg?max_height=576&max_width=576&crop=1"
-     },
-     {
-      "label": "Points",
       "name": "Sam Howard",
       "jersey": "3",
-      "gp": "3",
-      "total": "34",
+      "gp": "4",
+      "total": "45",
       "avg": "11.3",
-      "line": "11.3 per game, 34 total",
+      "line": "11.3 per game, 45 total",
       "position": "G",
       "year": "Junior",
       "headshot": "https://www.olivetcomets.com/sports/mbkb/2026-27/photos/0001/hs_Sam_Howard.jpg?max_height=576&max_width=576&crop=1"
      },
      {
+      "label": "Points",
+      "name": "Porter Kretschman",
+      "jersey": "12",
+      "gp": "4",
+      "total": "43",
+      "avg": "10.8",
+      "line": "10.8 per game, 43 total",
+      "position": "F",
+      "year": "Junior",
+      "headshot": "https://www.olivetcomets.com/sports/mbkb/2026-27/photos/0001/hs_Porter_Kretschman.jpg?max_height=576&max_width=576&crop=1"
+     },
+     {
       "label": "Rebounds",
       "name": "Porter Kretschman",
       "jersey": "12",
-      "gp": "3",
-      "total": "29",
-      "avg": "9.7",
-      "line": "9.7 per game, 29 total",
+      "gp": "4",
+      "total": "40",
+      "avg": "10.0",
+      "line": "10.0 per game, 40 total",
       "position": "F",
       "year": "Junior",
       "headshot": "https://www.olivetcomets.com/sports/mbkb/2026-27/photos/0001/hs_Porter_Kretschman.jpg?max_height=576&max_width=576&crop=1"
      },
      {
       "label": "Assists",
-      "name": "Mike Okello",
-      "jersey": "13",
-      "gp": "3",
+      "name": "Sam Howard",
+      "jersey": "3",
+      "gp": "4",
       "total": "8",
-      "avg": "2.7",
-      "line": "2.7 per game, 8 total",
-      "position": "C",
+      "avg": "2.0",
+      "line": "2.0 per game, 8 total",
+      "position": "G",
       "year": "Junior",
-      "headshot": "https://www.olivetcomets.com/sports/mbkb/2026-27/photos/0001/hs_Mike_Okello.jpg?max_height=576&max_width=576&crop=1"
+      "headshot": "https://www.olivetcomets.com/sports/mbkb/2026-27/photos/0001/hs_Sam_Howard.jpg?max_height=576&max_width=576&crop=1"
      },
      {
       "label": "Steals",
       "name": "Porter Kretschman",
       "jersey": "12",
-      "gp": "3",
-      "total": "4",
-      "avg": "1.3",
-      "line": "1.3 per game, 4 total",
+      "gp": "4",
+      "total": "6",
+      "avg": "1.5",
+      "line": "1.5 per game, 6 total",
       "position": "F",
       "year": "Junior",
       "headshot": "https://www.olivetcomets.com/sports/mbkb/2026-27/photos/0001/hs_Porter_Kretschman.jpg?max_height=576&max_width=576&crop=1"
