@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T16:48:39-06:00",
+ "fetched_at": "2026-11-28T17:20:26-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -879,7 +879,7 @@
      "pa": 474,
      "record": "1-5",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T16:48:39-06:00"
+     "fetched": "2026-11-28T17:20:26-06:00"
     },
     "albion": {
      "games": [
@@ -1665,7 +1665,7 @@
      "pa": 483,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T16:48:39-06:00"
+     "fetched": "2026-11-28T17:20:26-06:00"
     },
     "alma": {
      "games": [
@@ -2507,7 +2507,7 @@
      "pa": 516,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T16:48:39-06:00"
+     "fetched": "2026-11-28T17:20:26-06:00"
     },
     "calvin": {
      "games": [
@@ -3305,7 +3305,7 @@
      "pa": 346,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T16:48:39-06:00"
+     "fetched": "2026-11-28T17:20:26-06:00"
     },
     "hope": {
      "games": [
@@ -4139,7 +4139,7 @@
      "pa": 327,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T16:48:39-06:00"
+     "fetched": "2026-11-28T17:20:26-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4977,7 +4977,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T16:48:39-06:00"
+     "fetched": "2026-11-28T17:20:26-06:00"
     },
     "olivet": {
      "games": [
@@ -5111,7 +5111,8 @@
        "status": "",
        "links": {
         "live_stats": "https://prestolivestats.com/ya5s58navki9037d/dmn52nay9ytt5avl",
-        "boxscore": "https://www.olivetcomets.com/sports/mbkb/2026-27/boxscores/20261128_dmn5.xml"
+        "boxscore": "https://www.olivetcomets.com/sports/mbkb/2026-27/boxscores/20261128_dmn5.xml",
+        "recap": "https://www.olivetcomets.com/sports/mbkb/2026-27/releases/20261128qzeswg"
        },
        "live_feed": null
       },
@@ -5825,7 +5826,7 @@
      "pa": 368,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T16:48:39-06:00"
+     "fetched": "2026-11-28T17:20:26-06:00"
     },
     "trine": {
      "games": [
@@ -6608,7 +6609,7 @@
      "pa": 449,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T16:48:39-06:00"
+     "fetched": "2026-11-28T17:20:26-06:00"
     }
    },
    "poll": {
@@ -8217,7 +8218,7 @@
      "pa": 413,
      "record": "2-4",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T16:48:39-06:00"
+     "fetched": "2026-11-28T17:20:26-06:00"
     },
     "albion": {
      "games": [
@@ -8996,7 +8997,7 @@
      "pa": 281,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T16:48:39-06:00"
+     "fetched": "2026-11-28T17:20:26-06:00"
     },
     "alma": {
      "games": [
@@ -9833,7 +9834,7 @@
      "pa": 371,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T16:48:39-06:00"
+     "fetched": "2026-11-28T17:20:26-06:00"
     },
     "calvin": {
      "games": [
@@ -10622,7 +10623,7 @@
      "pa": 361,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T16:48:39-06:00"
+     "fetched": "2026-11-28T17:20:26-06:00"
     },
     "hope": {
      "games": [
@@ -11447,7 +11448,7 @@
      "pa": 433,
      "record": "7-0",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T16:48:39-06:00"
+     "fetched": "2026-11-28T17:20:26-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12269,7 +12270,7 @@
      "pa": 207,
      "record": "0-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T16:48:39-06:00"
+     "fetched": "2026-11-28T17:20:26-06:00"
     },
     "olivet": {
      "games": [
@@ -12385,8 +12386,8 @@
       {
        "id": "olivet-wbb-i0g5uurhhjuxou9c",
        "exhibition": false,
-       "date": "2026-11-28T21:00:00Z",
-       "time_tbd": false,
+       "date": "2026-11-28T17:00:00Z",
+       "time_tbd": true,
        "home": false,
        "neutral": false,
        "opponent": {
@@ -12398,20 +12399,15 @@
        "conference": false,
        "location": "",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 28,
+       "pa": 86,
        "status": "",
        "links": {
-        "live_stats": "https://uwlathletics.com/sidearmstats/wbball/summary",
-        "video": "https://www.olivetcomets.com/links/xq44ax",
-        "live_stats_short": "https://www.olivetcomets.com/links/8jzwtj"
+        "recap": "https://www.olivetcomets.com/sports/wbkb/2026-27/releases/20261128rcc3ck"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/uwlax/wbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "olivet-wbb-dvfb1i2s6cjuec94",
@@ -13100,16 +13096,16 @@
       }
      ],
      "stats_season": "2026-27",
-     "played": 4,
+     "played": 5,
      "wins": 0,
-     "losses": 4,
+     "losses": 5,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 184,
-     "pa": 285,
-     "record": "0-4",
+     "pf": 212,
+     "pa": 371,
+     "record": "0-5",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T16:48:39-06:00"
+     "fetched": "2026-11-28T17:20:26-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13986,7 +13982,7 @@
      "pa": 298,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T16:48:39-06:00"
+     "fetched": "2026-11-28T17:20:26-06:00"
     },
     "trine": {
      "games": [
@@ -14087,31 +14083,27 @@
        "conference": false,
        "location": "Greencastle, IN",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 52,
+       "pa": 55,
        "status": "",
        "links": {
-        "video": "https://depauwtigers.com/sports/2022/8/5/depauw-video-player-2.aspx",
-        "live_stats": "https://depauwtigers.com/sidearmstats/wbball/summary"
+        "boxscore": "https://trinethunder.com/sports/womens-basketball/stats/2026-27/washu/boxscore/8673"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/depauw/wbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "trine-wbb-8674",
        "exhibition": false,
-       "date": "2026-11-29T21:00:00Z",
+       "date": "2026-11-29T19:00:00Z",
        "time_tbd": false,
        "home": false,
-       "neutral": true,
+       "neutral": false,
        "opponent": {
-        "name": "DePauw or Illinois Wesleyan",
-        "short": "DePauw or Illinois Wesleyan",
-        "logo": null,
+        "name": "DePauw",
+        "short": "DePauw",
+        "logo": "https://trinethunder.com/images/logos/DePauw.png?width=80&height=80&mode=max",
         "slug": null
        },
        "conference": false,
@@ -14707,10 +14699,10 @@
        "label": "Points",
        "name": "Annika Southworth",
        "jersey": "2",
-       "gp": "3",
-       "total": "41",
-       "avg": "13.7",
-       "line": "13.7 per game, 41 total",
+       "gp": "4",
+       "total": "47",
+       "avg": "11.8",
+       "line": "11.8 per game, 47 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://trinethunder.com/images/2026/11/12/Southworth__Annika.jpg?width=200&quality=90"
@@ -14719,10 +14711,10 @@
        "label": "Points",
        "name": "Aubri Korfhagen",
        "jersey": "20",
-       "gp": "3",
-       "total": "28",
+       "gp": "4",
+       "total": "37",
        "avg": "9.3",
-       "line": "9.3 per game, 28 total",
+       "line": "9.3 per game, 37 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://trinethunder.com/images/2026/11/12/Korfhagen__Aubri.jpg?width=200&quality=90"
@@ -14731,10 +14723,10 @@
        "label": "Rebounds",
        "name": "Annika Southworth",
        "jersey": "2",
-       "gp": "3",
-       "total": "13",
-       "avg": "4.3",
-       "line": "4.3 per game, 13 total",
+       "gp": "4",
+       "total": "14",
+       "avg": "3.5",
+       "line": "3.5 per game, 14 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://trinethunder.com/images/2026/11/12/Southworth__Annika.jpg?width=200&quality=90"
@@ -14743,10 +14735,10 @@
        "label": "Assists",
        "name": "Callie Nichols",
        "jersey": "3",
-       "gp": "3",
-       "total": "7",
+       "gp": "4",
+       "total": "9",
        "avg": "2.3",
-       "line": "2.3 per game, 7 total",
+       "line": "2.3 per game, 9 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://trinethunder.com/images/2026/11/12/Nichols__Callie.jpg?width=200&quality=90"
@@ -14755,10 +14747,10 @@
        "label": "Steals",
        "name": "Hailey Cole",
        "jersey": "44",
-       "gp": "2",
-       "total": "3",
-       "avg": "1.5",
-       "line": "1.5 per game, 3 total",
+       "gp": "3",
+       "total": "5",
+       "avg": "1.7",
+       "line": "1.7 per game, 5 total",
        "position": "F",
        "year": "Junior",
        "headshot": "https://trinethunder.com/images/2026/11/12/Cole__Hailey.jpg?width=200&quality=90"
@@ -14778,16 +14770,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 3,
+     "played": 4,
      "wins": 3,
-     "losses": 0,
+     "losses": 1,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 191,
-     "pa": 133,
-     "record": "3-0",
+     "pf": 243,
+     "pa": 188,
+     "record": "3-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T16:48:39-06:00"
+     "fetched": "2026-11-28T17:20:26-06:00"
     }
    },
    "poll": {
