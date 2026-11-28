@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T16:46:52-06:00",
+ "fetched_at": "2026-11-28T17:18:38-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -133,7 +133,8 @@
      "status": "",
      "links": {
       "live_stats": "https://prestolivestats.com/ya5s58navki9037d/dmn52nay9ytt5avl",
-      "boxscore": "https://www.olivetcomets.com/sports/mbkb/2026-27/boxscores/20261128_dmn5.xml"
+      "boxscore": "https://www.olivetcomets.com/sports/mbkb/2026-27/boxscores/20261128_dmn5.xml",
+      "recap": "https://www.olivetcomets.com/sports/mbkb/2026-27/releases/20261128qzeswg"
      },
      "live_feed": null
     },
@@ -901,8 +902,8 @@
     {
      "id": "olivet-wbb-i0g5uurhhjuxou9c",
      "exhibition": false,
-     "date": "2026-11-28T21:00:00Z",
-     "time_tbd": false,
+     "date": "2026-11-28T17:00:00Z",
+     "time_tbd": true,
      "home": false,
      "neutral": false,
      "opponent": {
@@ -914,15 +915,13 @@
      "conference": false,
      "location": "",
      "note": "",
-     "state": "pre",
-     "result": null,
-     "pf": null,
-     "pa": null,
+     "state": "post",
+     "result": "L",
+     "pf": 28,
+     "pa": 86,
      "status": "",
      "links": {
-      "live_stats": "https://uwlathletics.com/sidearmstats/wbball/summary",
-      "video": "https://www.olivetcomets.com/links/xq44ax",
-      "live_stats_short": "https://www.olivetcomets.com/links/8jzwtj"
+      "recap": "https://www.olivetcomets.com/sports/wbkb/2026-27/releases/20261128rcc3ck"
      },
      "live_feed": null
     },
