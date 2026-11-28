@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T16:05:06-06:00",
+ "fetched_at": "2026-11-28T16:46:52-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -133,7 +133,6 @@
      "status": "",
      "links": {
       "live_stats": "https://prestolivestats.com/ya5s58navki9037d/dmn52nay9ytt5avl",
-      "video": "https://www.olivetcomets.com/links/v1ickm",
       "boxscore": "https://www.olivetcomets.com/sports/mbkb/2026-27/boxscores/20261128_dmn5.xml"
      },
      "live_feed": null
