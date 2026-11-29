@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T14:24:42-06:00",
+ "fetched_at": "2026-11-29T16:10:14-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -879,7 +879,7 @@
      "pa": 474,
      "record": "1-5",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T14:24:42-06:00"
+     "fetched": "2026-11-29T16:10:14-06:00"
     },
     "albion": {
      "games": [
@@ -1665,7 +1665,7 @@
      "pa": 483,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T14:24:42-06:00"
+     "fetched": "2026-11-29T16:10:14-06:00"
     },
     "alma": {
      "games": [
@@ -2507,7 +2507,7 @@
      "pa": 516,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T14:24:42-06:00"
+     "fetched": "2026-11-29T16:10:14-06:00"
     },
     "calvin": {
      "games": [
@@ -3302,7 +3302,7 @@
      "pa": 454,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T14:24:42-06:00"
+     "fetched": "2026-11-29T16:10:14-06:00"
     },
     "hope": {
      "games": [
@@ -4136,7 +4136,7 @@
      "pa": 327,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T14:24:42-06:00"
+     "fetched": "2026-11-29T16:10:14-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4974,7 +4974,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T14:24:42-06:00"
+     "fetched": "2026-11-29T16:10:14-06:00"
     },
     "olivet": {
      "games": [
@@ -5823,7 +5823,7 @@
      "pa": 368,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T14:24:42-06:00"
+     "fetched": "2026-11-29T16:10:14-06:00"
     },
     "trine": {
      "games": [
@@ -6606,7 +6606,7 @@
      "pa": 449,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T14:24:42-06:00"
+     "fetched": "2026-11-29T16:10:14-06:00"
     }
    },
    "poll": {
@@ -8215,7 +8215,7 @@
      "pa": 413,
      "record": "2-4",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T14:24:42-06:00"
+     "fetched": "2026-11-29T16:10:14-06:00"
     },
     "albion": {
      "games": [
@@ -8994,7 +8994,7 @@
      "pa": 281,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T14:24:42-06:00"
+     "fetched": "2026-11-29T16:10:14-06:00"
     },
     "alma": {
      "games": [
@@ -9176,20 +9176,15 @@
        "conference": false,
        "location": "Alma, Michigan, Art Smith Arena",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "W",
+       "pf": 77,
+       "pa": 63,
        "status": "",
        "links": {
-        "video": "https://www.miaasportsnetwork.com/acscots/",
-        "live_stats": "https://almascots.com/sidearmstats/wbball/summary",
-        "tickets": "https://events.hometownticketing.com/boxoffice/alma/L2VtYmVkL2V2ZW50LzY1OT9zaW5nbGU9MQ%3D%3D"
+        "boxscore": "https://almascots.com/sports/womens-basketball/stats/2026-27/hiram/boxscore/14511"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/alma/wbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "alma-wbb-14514",
@@ -9751,10 +9746,10 @@
        "label": "Points",
        "name": "Kate Starkey",
        "jersey": "0",
-       "gp": "6",
-       "total": "95",
-       "avg": "15.8",
-       "line": "15.8 per game, 95 total",
+       "gp": "7",
+       "total": "108",
+       "avg": "15.4",
+       "line": "15.4 per game, 108 total",
        "position": "Guard",
        "year": "Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Starkey_Kate2026.jpg?width=200&quality=90"
@@ -9763,10 +9758,10 @@
        "label": "Points",
        "name": "Makayla Porter",
        "jersey": "21",
-       "gp": "6",
-       "total": "52",
+       "gp": "7",
+       "total": "61",
        "avg": "8.7",
-       "line": "8.7 per game, 52 total",
+       "line": "8.7 per game, 61 total",
        "position": "Forward",
        "year": "Redshirt Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Porter_Makayla2026.jpg?width=200&quality=90"
@@ -9775,10 +9770,10 @@
        "label": "Rebounds",
        "name": "Makayla Porter",
        "jersey": "21",
-       "gp": "6",
-       "total": "24",
+       "gp": "7",
+       "total": "28",
        "avg": "4.0",
-       "line": "4.0 per game, 24 total",
+       "line": "4.0 per game, 28 total",
        "position": "Forward",
        "year": "Redshirt Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Porter_Makayla2026.jpg?width=200&quality=90"
@@ -9787,10 +9782,10 @@
        "label": "Assists",
        "name": "Kate Starkey",
        "jersey": "0",
-       "gp": "6",
-       "total": "15",
-       "avg": "2.5",
-       "line": "2.5 per game, 15 total",
+       "gp": "7",
+       "total": "17",
+       "avg": "2.4",
+       "line": "2.4 per game, 17 total",
        "position": "Guard",
        "year": "Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Starkey_Kate2026.jpg?width=200&quality=90"
@@ -9799,39 +9794,39 @@
        "label": "Steals",
        "name": "Makayla Porter",
        "jersey": "21",
-       "gp": "6",
-       "total": "10",
-       "avg": "1.7",
-       "line": "1.7 per game, 10 total",
+       "gp": "7",
+       "total": "13",
+       "avg": "1.9",
+       "line": "1.9 per game, 13 total",
        "position": "Forward",
        "year": "Redshirt Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Porter_Makayla2026.jpg?width=200&quality=90"
       },
       {
        "label": "Blocks",
-       "name": "Delaney Seaman",
-       "jersey": "20",
-       "gp": "6",
+       "name": "Makayla Porter",
+       "jersey": "21",
+       "gp": "7",
        "total": "1",
-       "avg": "0.2",
-       "line": "0.2 per game, 1 total",
-       "position": "Guard",
-       "year": "Junior",
-       "headshot": "https://almascots.com/images/2026/10/30/Seaman_Delaney2026.jpg?width=200&quality=90"
+       "avg": "0.1",
+       "line": "0.1 per game, 1 total",
+       "position": "Forward",
+       "year": "Redshirt Sophomore",
+       "headshot": "https://almascots.com/images/2026/10/30/Porter_Makayla2026.jpg?width=200&quality=90"
       }
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 6,
-     "wins": 4,
+     "played": 7,
+     "wins": 5,
      "losses": 2,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 410,
-     "pa": 371,
-     "record": "4-2",
+     "pf": 487,
+     "pa": 434,
+     "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T14:24:42-06:00"
+     "fetched": "2026-11-29T16:10:14-06:00"
     },
     "calvin": {
      "games": [
@@ -10620,7 +10615,7 @@
      "pa": 361,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T14:24:42-06:00"
+     "fetched": "2026-11-29T16:10:14-06:00"
     },
     "hope": {
      "games": [
@@ -11445,7 +11440,7 @@
      "pa": 433,
      "record": "7-0",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T14:24:42-06:00"
+     "fetched": "2026-11-29T16:10:14-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12267,7 +12262,7 @@
      "pa": 207,
      "record": "0-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T14:24:42-06:00"
+     "fetched": "2026-11-29T16:10:14-06:00"
     },
     "olivet": {
      "games": [
@@ -12410,8 +12405,8 @@
       {
        "id": "olivet-wbb-dvfb1i2s6cjuec94",
        "exhibition": false,
-       "date": "2026-11-29T19:00:00Z",
-       "time_tbd": false,
+       "date": "2026-11-29T17:00:00Z",
+       "time_tbd": true,
        "home": true,
        "neutral": true,
        "opponent": {
@@ -12423,20 +12418,16 @@
        "conference": false,
        "location": "",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 32,
+       "pa": 75,
        "status": "",
        "links": {
-        "live_stats": "https://uwlathletics.com/sidearmstats/wbball/summary",
-        "video": "https://www.olivetcomets.com/links/os8twj",
-        "live_stats_short": "https://www.olivetcomets.com/links/8jzwtj"
+        "boxscore": "https://www.olivetcomets.com/sports/wbkb/2026-27/boxscores/20261129_dvfb.xml",
+        "recap": "https://www.olivetcomets.com/sports/wbkb/2026-27/releases/20261129nl3m3f"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/uwlax/wbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "olivet-wbb-xm2z1uuaa3dito6o",
@@ -13016,34 +13007,34 @@
        "label": "Points",
        "name": "Madelyn Burdis",
        "jersey": "11",
-       "gp": "1",
-       "total": "15",
+       "gp": "2",
+       "total": "30",
        "avg": "15.0",
-       "line": "15.0 per game, 15 total",
+       "line": "15.0 per game, 30 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Madelyn_Burdis.jpg?max_height=576&max_width=576&crop=1"
       },
       {
        "label": "Points",
-       "name": "Addilyn Moore",
-       "jersey": "15",
-       "gp": "5",
-       "total": "43",
-       "avg": "8.6",
-       "line": "8.6 per game, 43 total",
-       "position": "C/F",
-       "year": "First-year",
-       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Addilyn_Moore.jpg?max_height=576&max_width=576&crop=1"
+       "name": "Reese Gohsman",
+       "jersey": "21",
+       "gp": "7",
+       "total": "64",
+       "avg": "9.1",
+       "line": "9.1 per game, 64 total",
+       "position": "G",
+       "year": "Sophomore",
+       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Reese_Gohsman.jpg?max_height=576&max_width=576&crop=1"
       },
       {
        "label": "Rebounds",
        "name": "Madelyn Burdis",
        "jersey": "11",
-       "gp": "1",
-       "total": "5",
+       "gp": "2",
+       "total": "10",
        "avg": "5.0",
-       "line": "5.0 per game, 5 total",
+       "line": "5.0 per game, 10 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Madelyn_Burdis.jpg?max_height=576&max_width=576&crop=1"
@@ -13064,10 +13055,10 @@
        "label": "Steals",
        "name": "Madelyn Burdis",
        "jersey": "11",
-       "gp": "1",
-       "total": "2",
+       "gp": "2",
+       "total": "4",
        "avg": "2.0",
-       "line": "2.0 per game, 2 total",
+       "line": "2.0 per game, 4 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Madelyn_Burdis.jpg?max_height=576&max_width=576&crop=1"
@@ -13094,16 +13085,16 @@
       }
      ],
      "stats_season": "2026-27",
-     "played": 5,
+     "played": 6,
      "wins": 0,
-     "losses": 5,
+     "losses": 6,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 212,
-     "pa": 371,
-     "record": "0-5",
+     "pf": 244,
+     "pa": 446,
+     "record": "0-6",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T14:24:42-06:00"
+     "fetched": "2026-11-29T16:10:14-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13980,7 +13971,7 @@
      "pa": 298,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T14:24:42-06:00"
+     "fetched": "2026-11-29T16:10:14-06:00"
     },
     "trine": {
      "games": [
@@ -14778,7 +14769,7 @@
      "pa": 188,
      "record": "3-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T14:24:42-06:00"
+     "fetched": "2026-11-29T16:10:14-06:00"
     }
    },
    "poll": {
