@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T12:56:22-06:00",
+ "fetched_at": "2026-11-29T16:08:29-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -929,8 +929,8 @@
     {
      "id": "olivet-wbb-dvfb1i2s6cjuec94",
      "exhibition": false,
-     "date": "2026-11-29T19:00:00Z",
-     "time_tbd": false,
+     "date": "2026-11-29T17:00:00Z",
+     "time_tbd": true,
      "home": true,
      "neutral": true,
      "opponent": {
@@ -942,15 +942,14 @@
      "conference": false,
      "location": "",
      "note": "",
-     "state": "pre",
-     "result": null,
-     "pf": null,
-     "pa": null,
+     "state": "post",
+     "result": "L",
+     "pf": 32,
+     "pa": 75,
      "status": "",
      "links": {
-      "live_stats": "https://uwlathletics.com/sidearmstats/wbball/summary",
-      "video": "https://www.olivetcomets.com/links/os8twj",
-      "live_stats_short": "https://www.olivetcomets.com/links/8jzwtj"
+      "boxscore": "https://www.olivetcomets.com/sports/wbkb/2026-27/boxscores/20261129_dvfb.xml",
+      "recap": "https://www.olivetcomets.com/sports/wbkb/2026-27/releases/20261129nl3m3f"
      },
      "live_feed": null
     },
@@ -1483,34 +1482,34 @@
       "label": "Points",
       "name": "Madelyn Burdis",
       "jersey": "11",
-      "gp": "1",
-      "total": "15",
+      "gp": "2",
+      "total": "30",
       "avg": "15.0",
-      "line": "15.0 per game, 15 total",
+      "line": "15.0 per game, 30 total",
       "position": "G",
       "year": "Sophomore",
       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Madelyn_Burdis.jpg?max_height=576&max_width=576&crop=1"
      },
      {
       "label": "Points",
-      "name": "Addilyn Moore",
-      "jersey": "15",
-      "gp": "5",
-      "total": "43",
-      "avg": "8.6",
-      "line": "8.6 per game, 43 total",
-      "position": "C/F",
-      "year": "First-year",
-      "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Addilyn_Moore.jpg?max_height=576&max_width=576&crop=1"
+      "name": "Reese Gohsman",
+      "jersey": "21",
+      "gp": "7",
+      "total": "64",
+      "avg": "9.1",
+      "line": "9.1 per game, 64 total",
+      "position": "G",
+      "year": "Sophomore",
+      "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Reese_Gohsman.jpg?max_height=576&max_width=576&crop=1"
      },
      {
       "label": "Rebounds",
       "name": "Madelyn Burdis",
       "jersey": "11",
-      "gp": "1",
-      "total": "5",
+      "gp": "2",
+      "total": "10",
       "avg": "5.0",
-      "line": "5.0 per game, 5 total",
+      "line": "5.0 per game, 10 total",
       "position": "G",
       "year": "Sophomore",
       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Madelyn_Burdis.jpg?max_height=576&max_width=576&crop=1"
@@ -1531,10 +1530,10 @@
       "label": "Steals",
       "name": "Madelyn Burdis",
       "jersey": "11",
-      "gp": "1",
-      "total": "2",
+      "gp": "2",
+      "total": "4",
       "avg": "2.0",
-      "line": "2.0 per game, 2 total",
+      "line": "2.0 per game, 4 total",
       "position": "G",
       "year": "Sophomore",
       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Madelyn_Burdis.jpg?max_height=576&max_width=576&crop=1"
