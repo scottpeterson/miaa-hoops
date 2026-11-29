@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T07:05:00-06:00",
+ "fetched_at": "2026-11-29T12:58:09-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -879,7 +879,7 @@
      "pa": 474,
      "record": "1-5",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T07:05:00-06:00"
+     "fetched": "2026-11-29T12:58:09-06:00"
     },
     "albion": {
      "games": [
@@ -1665,7 +1665,7 @@
      "pa": 483,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T07:05:00-06:00"
+     "fetched": "2026-11-29T12:58:09-06:00"
     },
     "alma": {
      "games": [
@@ -2507,7 +2507,7 @@
      "pa": 516,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T07:05:00-06:00"
+     "fetched": "2026-11-29T12:58:09-06:00"
     },
     "calvin": {
      "games": [
@@ -3302,7 +3302,7 @@
      "pa": 454,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T07:05:00-06:00"
+     "fetched": "2026-11-29T12:58:09-06:00"
     },
     "hope": {
      "games": [
@@ -4136,7 +4136,7 @@
      "pa": 327,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T07:05:00-06:00"
+     "fetched": "2026-11-29T12:58:09-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4974,7 +4974,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T07:05:00-06:00"
+     "fetched": "2026-11-29T12:58:09-06:00"
     },
     "olivet": {
      "games": [
@@ -5823,7 +5823,7 @@
      "pa": 368,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T07:05:00-06:00"
+     "fetched": "2026-11-29T12:58:09-06:00"
     },
     "trine": {
      "games": [
@@ -6606,7 +6606,7 @@
      "pa": 449,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T07:05:00-06:00"
+     "fetched": "2026-11-29T12:58:09-06:00"
     }
    },
    "poll": {
@@ -6851,97 +6851,97 @@
     "source": "D3 Datacast",
     "url": "https://d3datacast.com/npi/mbb/",
     "eff_url": "https://d3datacast.com/efficiency-ratings/",
-    "updated": "11/28/26 8:37 AM",
-    "eff_updated": "11/28/2026 8:38 AM",
+    "updated": "11/29/26 8:37 AM",
+    "eff_updated": "11/29/2026 8:39 AM",
     "count": 402,
     "teams": {
      "adrian": {
-      "rank": 341,
+      "rank": 338,
       "record": "1-4",
-      "npi": "40.127",
+      "npi": "40.178",
       "bid": "At-Lg",
-      "at_large_rank": "313",
+      "at_large_rank": "310",
       "seed": "-",
-      "eff_rank": 322,
-      "adj_em": "-9.7",
-      "eff_updated": "11/28/2026 8:38 AM"
+      "eff_rank": 316,
+      "adj_em": "-9.2",
+      "eff_updated": "11/29/2026 8:39 AM"
      },
      "albion": {
-      "rank": 162,
+      "rank": 159,
       "record": "3-1",
-      "npi": "51.194",
+      "npi": "51.148",
       "bid": "At-Lg",
-      "at_large_rank": "134",
+      "at_large_rank": "131",
       "seed": "-",
-      "eff_rank": 166,
-      "adj_em": "+2.2",
-      "eff_updated": "11/28/2026 8:38 AM"
+      "eff_rank": 162,
+      "adj_em": "+2.3",
+      "eff_updated": "11/29/2026 8:39 AM"
      },
      "alma": {
-      "rank": 229,
+      "rank": 228,
       "record": "4-3",
-      "npi": "47.380",
+      "npi": "47.567",
       "bid": "At-Lg",
-      "at_large_rank": "201",
+      "at_large_rank": "200",
       "seed": "-",
-      "eff_rank": 234,
-      "adj_em": "-2.2",
-      "eff_updated": "11/28/2026 8:38 AM"
+      "eff_rank": 235,
+      "adj_em": "-2.4",
+      "eff_updated": "11/29/2026 8:39 AM"
      },
      "calvin": {
-      "rank": 78,
-      "record": "3-2",
-      "npi": "56.010",
-      "bid": "AQ",
-      "at_large_rank": "-",
-      "seed": "45",
-      "eff_rank": 110,
-      "adj_em": "+7.5",
-      "eff_updated": "11/28/2026 8:38 AM"
+      "rank": 149,
+      "record": "3-3",
+      "npi": "51.613",
+      "bid": "At-Lg",
+      "at_large_rank": "121",
+      "seed": "-",
+      "eff_rank": 150,
+      "adj_em": "+3.8",
+      "eff_updated": "11/29/2026 8:39 AM"
      },
      "hope": {
-      "rank": 92,
+      "rank": 98,
       "record": "3-2",
-      "npi": "54.821",
+      "npi": "54.510",
       "bid": "At-Lg",
-      "at_large_rank": "67",
+      "at_large_rank": "73",
       "seed": "-",
-      "eff_rank": 28,
-      "adj_em": "+16.5",
-      "eff_updated": "11/28/2026 8:38 AM"
+      "eff_rank": 27,
+      "adj_em": "+17.2",
+      "eff_updated": "11/29/2026 8:39 AM"
      },
      "kalamazoo": {
-      "rank": 186,
+      "rank": 185,
       "record": "2-2",
-      "npi": "49.871",
+      "npi": "49.770",
       "bid": "At-Lg",
-      "at_large_rank": "158",
+      "at_large_rank": "157",
       "seed": "-",
-      "eff_rank": 259,
-      "adj_em": "-4.2",
-      "eff_updated": "11/28/2026 8:38 AM"
+      "eff_rank": 260,
+      "adj_em": "-4.5",
+      "eff_updated": "11/29/2026 8:39 AM"
      },
      "olivet": {
-      "rank": 129,
-      "record": "2-1",
-      "npi": "52.766",
-      "bid": "At-Lg",
-      "at_large_rank": "101",
-      "seed": "-",
-      "eff_rank": 123,
-      "adj_em": "+6.5",
-      "eff_updated": "11/28/2026 8:38 AM"
+      "rank": 36,
+      "record": "3-1",
+      "npi": "59.287",
+      "bid": "AQ",
+      "at_large_rank": "-",
+      "seed": "36",
+      "eff_rank": 71,
+      "adj_em": "+11.2",
+      "eff_updated": "11/29/2026 8:39 AM"
      },
      "trine": {
-      "rank": 198,
+      "rank": 199,
       "record": "3-3",
-      "npi": "49.268",
+      "npi": "49.101",
       "bid": "At-Lg",
-      "at_large_rank": "170",
+      "at_large_rank": "171",
       "seed": "-",
-      "eff_rank": 69,
+      "eff_rank": 68,
       "adj_em": "+11.4",
-      "eff_updated": "11/28/2026 8:38 AM"
+      "eff_updated": "11/29/2026 8:39 AM"
      }
     },
     "d3_teams": [
@@ -8215,7 +8215,7 @@
      "pa": 413,
      "record": "2-4",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T07:05:00-06:00"
+     "fetched": "2026-11-29T12:58:09-06:00"
     },
     "albion": {
      "games": [
@@ -8994,7 +8994,7 @@
      "pa": 281,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T07:05:00-06:00"
+     "fetched": "2026-11-29T12:58:09-06:00"
     },
     "alma": {
      "games": [
@@ -9831,7 +9831,7 @@
      "pa": 371,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T07:05:00-06:00"
+     "fetched": "2026-11-29T12:58:09-06:00"
     },
     "calvin": {
      "games": [
@@ -10620,7 +10620,7 @@
      "pa": 361,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T07:05:00-06:00"
+     "fetched": "2026-11-29T12:58:09-06:00"
     },
     "hope": {
      "games": [
@@ -11445,7 +11445,7 @@
      "pa": 433,
      "record": "7-0",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T07:05:00-06:00"
+     "fetched": "2026-11-29T12:58:09-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12267,7 +12267,7 @@
      "pa": 207,
      "record": "0-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T07:05:00-06:00"
+     "fetched": "2026-11-29T12:58:09-06:00"
     },
     "olivet": {
      "games": [
@@ -13103,7 +13103,7 @@
      "pa": 371,
      "record": "0-5",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T07:05:00-06:00"
+     "fetched": "2026-11-29T12:58:09-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13980,7 +13980,7 @@
      "pa": 298,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T07:05:00-06:00"
+     "fetched": "2026-11-29T12:58:09-06:00"
     },
     "trine": {
      "games": [
@@ -14778,7 +14778,7 @@
      "pa": 188,
      "record": "3-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-29T07:05:00-06:00"
+     "fetched": "2026-11-29T12:58:09-06:00"
     }
    },
    "poll": {
