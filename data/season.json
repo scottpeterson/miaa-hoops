@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T18:23:40-06:00",
+ "fetched_at": "2026-11-28T18:55:33-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -879,7 +879,7 @@
      "pa": 474,
      "record": "1-5",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T18:23:40-06:00"
+     "fetched": "2026-11-28T18:55:33-06:00"
     },
     "albion": {
      "games": [
@@ -1665,7 +1665,7 @@
      "pa": 483,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T18:23:40-06:00"
+     "fetched": "2026-11-28T18:55:33-06:00"
     },
     "alma": {
      "games": [
@@ -2507,7 +2507,7 @@
      "pa": 516,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T18:23:40-06:00"
+     "fetched": "2026-11-28T18:55:33-06:00"
     },
     "calvin": {
      "games": [
@@ -2662,19 +2662,15 @@
        "conference": false,
        "location": "Grand Rapids, Mich., Van Noord Arena",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 101,
+       "pa": 108,
        "status": "",
        "links": {
-        "video": "https://www.youtube.com/@CalvinKnights",
-        "live_stats": "https://calvinknights.com/sidearmstats/mbball/summary"
+        "boxscore": "https://calvinknights.com/sports/mens-basketball/stats/2026-27/howard-payne-university/boxscore/9264"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/calvinu/mbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "calvin-mbb-9265",
@@ -3225,10 +3221,10 @@
        "label": "Points",
        "name": "Jordan Scott",
        "jersey": "12",
-       "gp": "5",
-       "total": "85",
-       "avg": "17.0",
-       "line": "17.0 per game, 85 total",
+       "gp": "6",
+       "total": "112",
+       "avg": "18.7",
+       "line": "18.7 per game, 112 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://calvinknights.com/images/2026/10/27/Scott__Jordan.jpg?width=200&quality=90"
@@ -3237,10 +3233,10 @@
        "label": "Points",
        "name": "Justin McIllwain",
        "jersey": "0",
-       "gp": "5",
-       "total": "41",
-       "avg": "8.2",
-       "line": "8.2 per game, 41 total",
+       "gp": "6",
+       "total": "63",
+       "avg": "10.5",
+       "line": "10.5 per game, 63 total",
        "position": "F",
        "year": "Junior",
        "headshot": "https://calvinknights.com/images/2026/10/27/McIllwain__Justin.jpg?width=200&quality=90"
@@ -3249,10 +3245,10 @@
        "label": "Rebounds",
        "name": "Jordan Scott",
        "jersey": "12",
-       "gp": "5",
-       "total": "25",
-       "avg": "5.0",
-       "line": "5.0 per game, 25 total",
+       "gp": "6",
+       "total": "34",
+       "avg": "5.7",
+       "line": "5.7 per game, 34 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://calvinknights.com/images/2026/10/27/Scott__Jordan.jpg?width=200&quality=90"
@@ -3261,10 +3257,10 @@
        "label": "Assists",
        "name": "Jordan Scott",
        "jersey": "12",
-       "gp": "5",
-       "total": "19",
-       "avg": "3.8",
-       "line": "3.8 per game, 19 total",
+       "gp": "6",
+       "total": "22",
+       "avg": "3.7",
+       "line": "3.7 per game, 22 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://calvinknights.com/images/2026/10/27/Scott__Jordan.jpg?width=200&quality=90"
@@ -3273,39 +3269,39 @@
        "label": "Steals",
        "name": "Malachi Hooser II",
        "jersey": "1",
-       "gp": "5",
-       "total": "9",
-       "avg": "1.8",
-       "line": "1.8 per game, 9 total",
+       "gp": "6",
+       "total": "12",
+       "avg": "2.0",
+       "line": "2.0 per game, 12 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://calvinknights.com/images/2026/10/27/Hooser__Malachi.jpg?width=200&quality=90"
       },
       {
        "label": "Blocks",
-       "name": "Justin McIllwain",
-       "jersey": "0",
-       "gp": "5",
-       "total": "3",
-       "avg": "0.6",
-       "line": "0.6 per game, 3 total",
-       "position": "F",
+       "name": "Jordan Scott",
+       "jersey": "12",
+       "gp": "6",
+       "total": "5",
+       "avg": "0.8",
+       "line": "0.8 per game, 5 total",
+       "position": "G",
        "year": "Junior",
-       "headshot": "https://calvinknights.com/images/2026/10/27/McIllwain__Justin.jpg?width=200&quality=90"
+       "headshot": "https://calvinknights.com/images/2026/10/27/Scott__Jordan.jpg?width=200&quality=90"
       }
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 5,
+     "played": 6,
      "wins": 3,
-     "losses": 2,
+     "losses": 3,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 353,
-     "pa": 346,
-     "record": "3-2",
+     "pf": 454,
+     "pa": 454,
+     "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T18:23:40-06:00"
+     "fetched": "2026-11-28T18:55:33-06:00"
     },
     "hope": {
      "games": [
@@ -4139,7 +4135,7 @@
      "pa": 327,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T18:23:40-06:00"
+     "fetched": "2026-11-28T18:55:33-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4977,7 +4973,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T18:23:40-06:00"
+     "fetched": "2026-11-28T18:55:33-06:00"
     },
     "olivet": {
      "games": [
@@ -5826,7 +5822,7 @@
      "pa": 368,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T18:23:40-06:00"
+     "fetched": "2026-11-28T18:55:33-06:00"
     },
     "trine": {
      "games": [
@@ -6609,7 +6605,7 @@
      "pa": 449,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T18:23:40-06:00"
+     "fetched": "2026-11-28T18:55:33-06:00"
     }
    },
    "poll": {
@@ -8218,7 +8214,7 @@
      "pa": 413,
      "record": "2-4",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T18:23:40-06:00"
+     "fetched": "2026-11-28T18:55:33-06:00"
     },
     "albion": {
      "games": [
@@ -8997,7 +8993,7 @@
      "pa": 281,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T18:23:40-06:00"
+     "fetched": "2026-11-28T18:55:33-06:00"
     },
     "alma": {
      "games": [
@@ -9834,7 +9830,7 @@
      "pa": 371,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T18:23:40-06:00"
+     "fetched": "2026-11-28T18:55:33-06:00"
     },
     "calvin": {
      "games": [
@@ -10623,7 +10619,7 @@
      "pa": 361,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T18:23:40-06:00"
+     "fetched": "2026-11-28T18:55:33-06:00"
     },
     "hope": {
      "games": [
@@ -11448,7 +11444,7 @@
      "pa": 433,
      "record": "7-0",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T18:23:40-06:00"
+     "fetched": "2026-11-28T18:55:33-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12270,7 +12266,7 @@
      "pa": 207,
      "record": "0-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T18:23:40-06:00"
+     "fetched": "2026-11-28T18:55:33-06:00"
     },
     "olivet": {
      "games": [
@@ -13105,7 +13101,7 @@
      "pa": 371,
      "record": "0-5",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T18:23:40-06:00"
+     "fetched": "2026-11-28T18:55:33-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13982,7 +13978,7 @@
      "pa": 298,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T18:23:40-06:00"
+     "fetched": "2026-11-28T18:55:33-06:00"
     },
     "trine": {
      "games": [
@@ -14780,7 +14776,7 @@
      "pa": 188,
      "record": "3-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-28T18:23:40-06:00"
+     "fetched": "2026-11-28T18:55:33-06:00"
     }
    },
    "poll": {
