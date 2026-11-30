@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T18:15:21-06:00",
+ "fetched_at": "2026-11-29T18:47:09-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -975,7 +975,8 @@
      "pa": null,
      "status": "",
      "links": {
-      "live_stats": "https://www.olivetcomets.com/links/g73ko5"
+      "live_stats": "https://adrianbulldogs.com/sidearmstats/wbball/summary",
+      "live_stats_short": "https://www.olivetcomets.com/links/g73ko5"
      },
      "live_feed": null
     },
