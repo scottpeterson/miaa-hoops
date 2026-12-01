@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T19:44:46-06:00",
+ "fetched_at": "2026-11-30T19:48:57-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -879,7 +879,7 @@
      "pa": 474,
      "record": "1-5",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T19:44:46-06:00"
+     "fetched": "2026-11-30T19:48:57-06:00"
     },
     "albion": {
      "games": [
@@ -1665,7 +1665,7 @@
      "pa": 483,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T19:44:46-06:00"
+     "fetched": "2026-11-30T19:48:57-06:00"
     },
     "alma": {
      "games": [
@@ -2507,7 +2507,7 @@
      "pa": 516,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T19:44:46-06:00"
+     "fetched": "2026-11-30T19:48:57-06:00"
     },
     "calvin": {
      "games": [
@@ -3302,7 +3302,7 @@
      "pa": 454,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T19:44:46-06:00"
+     "fetched": "2026-11-30T19:48:57-06:00"
     },
     "hope": {
      "games": [
@@ -4136,7 +4136,7 @@
      "pa": 327,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T19:44:46-06:00"
+     "fetched": "2026-11-30T19:48:57-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4974,7 +4974,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T19:44:46-06:00"
+     "fetched": "2026-11-30T19:48:57-06:00"
     },
     "olivet": {
      "games": [
@@ -5820,7 +5820,7 @@
      "pa": 430,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T19:44:46-06:00"
+     "fetched": "2026-11-30T19:48:57-06:00"
     },
     "trine": {
      "games": [
@@ -6603,7 +6603,7 @@
      "pa": 449,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T19:44:46-06:00"
+     "fetched": "2026-11-30T19:48:57-06:00"
     }
    },
    "poll": {
@@ -8212,7 +8212,7 @@
      "pa": 413,
      "record": "2-4",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T19:44:46-06:00"
+     "fetched": "2026-11-30T19:48:57-06:00"
     },
     "albion": {
      "games": [
@@ -8991,7 +8991,7 @@
      "pa": 281,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T19:44:46-06:00"
+     "fetched": "2026-11-30T19:48:57-06:00"
     },
     "alma": {
      "games": [
@@ -9823,7 +9823,7 @@
      "pa": 434,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T19:44:46-06:00"
+     "fetched": "2026-11-30T19:48:57-06:00"
     },
     "calvin": {
      "games": [
@@ -10612,7 +10612,7 @@
      "pa": 361,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T19:44:46-06:00"
+     "fetched": "2026-11-30T19:48:57-06:00"
     },
     "hope": {
      "games": [
@@ -11437,7 +11437,7 @@
      "pa": 433,
      "record": "7-0",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T19:44:46-06:00"
+     "fetched": "2026-11-30T19:48:57-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12259,7 +12259,7 @@
      "pa": 207,
      "record": "0-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T19:44:46-06:00"
+     "fetched": "2026-11-30T19:48:57-06:00"
     },
     "olivet": {
      "games": [
@@ -13092,7 +13092,7 @@
      "pa": 446,
      "record": "0-6",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T19:44:46-06:00"
+     "fetched": "2026-11-30T19:48:57-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13969,7 +13969,7 @@
      "pa": 298,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T19:44:46-06:00"
+     "fetched": "2026-11-30T19:48:57-06:00"
     },
     "trine": {
      "games": [
@@ -14768,7 +14768,7 @@
      "pa": 233,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T19:44:46-06:00"
+     "fetched": "2026-11-30T19:48:57-06:00"
     }
    },
    "poll": {
@@ -15029,8 +15029,8 @@
     "teams": {
      "adrian": {
       "rank": 289,
-      "npi": 43.876,
-      "rank_change": null,
+      "npi": 43.747,
+      "rank_change": 0,
       "bid": "AL-96",
       "record": "2-2 qualifying",
       "preseason_rank": 248,
@@ -15040,9 +15040,9 @@
       "median_record": "6-19"
      },
      "albion": {
-      "rank": 83,
-      "npi": 53.482,
-      "rank_change": 0,
+      "rank": 93,
+      "npi": 52.917,
+      "rank_change": null,
       "bid": "AL-96",
       "record": "4-1 qualifying",
       "preseason_rank": 155,
@@ -15053,8 +15053,8 @@
      },
      "alma": {
       "rank": 97,
-      "npi": 52.446,
-      "rank_change": null,
+      "npi": 52.387,
+      "rank_change": 0,
       "bid": "AL-83",
       "record": "5-2 qualifying",
       "preseason_rank": 139,
@@ -15064,9 +15064,9 @@
       "median_record": "16-11"
      },
      "calvin": {
-      "rank": 138,
-      "npi": 50.531,
-      "rank_change": 14,
+      "rank": 141,
+      "npi": 50.545,
+      "rank_change": null,
       "bid": "AL-83",
       "record": "4-3 qualifying",
       "preseason_rank": 36,
@@ -15077,8 +15077,8 @@
      },
      "hope": {
       "rank": 7,
-      "npi": 60.797,
-      "rank_change": 2,
+      "npi": 60.83,
+      "rank_change": 0,
       "bid": "AL-05",
       "record": "7-0 qualifying",
       "preseason_rank": 5,
@@ -15089,7 +15089,7 @@
      },
      "kalamazoo": {
       "rank": 407,
-      "npi": 29.838,
+      "npi": 29.837,
       "rank_change": 0,
       "bid": "AL-96",
       "record": "0-1 qualifying",
@@ -15100,8 +15100,8 @@
       "median_record": "7-18"
      },
      "olivet": {
-      "rank": 359,
-      "npi": 38.384,
+      "rank": 362,
+      "npi": 38.387,
       "rank_change": null,
       "bid": "AL-96",
       "record": "0-1 qualifying",
@@ -15112,9 +15112,9 @@
       "median_record": "0-25"
      },
      "saintmarys": {
-      "rank": 66,
-      "npi": 54.28,
-      "rank_change": null,
+      "rank": 65,
+      "npi": 54.356,
+      "rank_change": 1,
       "bid": "AL-96",
       "record": "4-1 qualifying",
       "preseason_rank": 271,
@@ -15124,9 +15124,9 @@
       "median_record": "14-12"
      },
      "trine": {
-      "rank": 30,
-      "npi": 56.874,
-      "rank_change": 8,
+      "rank": 31,
+      "npi": 56.873,
+      "rank_change": null,
       "bid": "AQ",
       "record": "4-1 qualifying",
       "preseason_rank": 6,
