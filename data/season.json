@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T20:16:32-06:00",
+ "fetched_at": "2026-11-30T20:48:22-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -879,7 +879,7 @@
      "pa": 474,
      "record": "1-5",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T20:16:32-06:00"
+     "fetched": "2026-11-30T20:48:22-06:00"
     },
     "albion": {
      "games": [
@@ -1665,7 +1665,7 @@
      "pa": 483,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T20:16:32-06:00"
+     "fetched": "2026-11-30T20:48:22-06:00"
     },
     "alma": {
      "games": [
@@ -2507,7 +2507,7 @@
      "pa": 516,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T20:16:32-06:00"
+     "fetched": "2026-11-30T20:48:22-06:00"
     },
     "calvin": {
      "games": [
@@ -3298,7 +3298,7 @@
      "pa": 525,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T20:16:32-06:00"
+     "fetched": "2026-11-30T20:48:22-06:00"
     },
     "hope": {
      "games": [
@@ -4132,7 +4132,7 @@
      "pa": 327,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T20:16:32-06:00"
+     "fetched": "2026-11-30T20:48:22-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4970,7 +4970,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T20:16:32-06:00"
+     "fetched": "2026-11-30T20:48:22-06:00"
     },
     "olivet": {
      "games": [
@@ -5132,7 +5132,8 @@
        "status": "",
        "links": {
         "live_stats": "https://prestolivestats.com/ya5s58navki9037d/buxneofxoe7f7moe",
-        "boxscore": "https://www.olivetcomets.com/sports/mbkb/2026-27/boxscores/20261130_buxn.xml"
+        "boxscore": "https://www.olivetcomets.com/sports/mbkb/2026-27/boxscores/20261130_buxn.xml",
+        "recap": "https://www.olivetcomets.com/sports/mbkb/2026-27/releases/20261130vvh3sv"
        },
        "live_feed": null
       },
@@ -5815,7 +5816,7 @@
      "pa": 430,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T20:16:32-06:00"
+     "fetched": "2026-11-30T20:48:22-06:00"
     },
     "trine": {
      "games": [
@@ -6598,7 +6599,7 @@
      "pa": 449,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T20:16:32-06:00"
+     "fetched": "2026-11-30T20:48:22-06:00"
     }
    },
    "poll": {
@@ -8207,7 +8208,7 @@
      "pa": 413,
      "record": "2-4",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T20:16:32-06:00"
+     "fetched": "2026-11-30T20:48:22-06:00"
     },
     "albion": {
      "games": [
@@ -8986,7 +8987,7 @@
      "pa": 281,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T20:16:32-06:00"
+     "fetched": "2026-11-30T20:48:22-06:00"
     },
     "alma": {
      "games": [
@@ -9818,7 +9819,7 @@
      "pa": 434,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T20:16:32-06:00"
+     "fetched": "2026-11-30T20:48:22-06:00"
     },
     "calvin": {
      "games": [
@@ -10607,7 +10608,7 @@
      "pa": 361,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T20:16:32-06:00"
+     "fetched": "2026-11-30T20:48:22-06:00"
     },
     "hope": {
      "games": [
@@ -11432,7 +11433,7 @@
      "pa": 433,
      "record": "7-0",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T20:16:32-06:00"
+     "fetched": "2026-11-30T20:48:22-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12254,7 +12255,7 @@
      "pa": 207,
      "record": "0-3",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T20:16:32-06:00"
+     "fetched": "2026-11-30T20:48:22-06:00"
     },
     "olivet": {
      "games": [
@@ -13087,7 +13088,7 @@
      "pa": 446,
      "record": "0-6",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T20:16:32-06:00"
+     "fetched": "2026-11-30T20:48:22-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13964,7 +13965,7 @@
      "pa": 298,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T20:16:32-06:00"
+     "fetched": "2026-11-30T20:48:22-06:00"
     },
     "trine": {
      "games": [
@@ -14763,7 +14764,7 @@
      "pa": 233,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-11-30T20:16:32-06:00"
+     "fetched": "2026-11-30T20:48:22-06:00"
     }
    },
    "poll": {
