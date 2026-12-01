@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T16:34:55-06:00",
+ "fetched_at": "2026-12-01T17:06:58-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -976,6 +976,7 @@
      "status": "",
      "links": {
       "live_stats": "https://adrianbulldogs.com/sidearmstats/wbball/summary",
+      "video": "https://www.olivetcomets.com/links/7aomsg",
       "live_stats_short": "https://www.olivetcomets.com/links/g73ko5"
      },
      "live_feed": null
@@ -1552,7 +1553,14 @@
       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Hannah_Ralko.jpg?max_height=576&max_width=576&crop=1"
      }
     ],
-    []
+    [
+     {
+      "name": "Hadijah Namyalo",
+      "reason": "not on the 2026-27 roster",
+      "line": "0.0 points per game",
+      "year": null
+     }
+    ]
    ]
   }
  }
