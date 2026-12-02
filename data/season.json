@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T20:39:55-06:00",
+ "fetched_at": "2026-12-01T21:11:36-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -208,20 +208,15 @@
        "conference": false,
        "location": "Adrian, Mich., Merillat Sport and Fitness Center",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
-       "status": "",
+       "state": "post",
+       "result": "L",
+       "pf": 89,
+       "pa": 94,
+       "status": "Final (OT)",
        "links": {
-        "video": "https://www.youtube.com/channel/UC5R-AnML-8yPgzn3rwHqIbA",
-        "live_stats": "https://adrianbulldogs.com/sidearmstats/mbball/summary",
-        "tickets": "https://events.hometownticketing.com/boxoffice/adriancollege/L2VtYmVkL2V2ZW50LzkxNA%3D%3D"
+        "boxscore": "https://adrianbulldogs.com/sports/mens-basketball/stats/2026-27/heidelberg-university/boxscore/24142"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/adrian/mbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "adrian-mbb-24143",
@@ -811,10 +806,10 @@
        "label": "Points",
        "name": "Isaiah Foster",
        "jersey": "4",
-       "gp": "5",
-       "total": "54",
-       "avg": "10.8",
-       "line": "10.8 per game, 54 total",
+       "gp": "6",
+       "total": "83",
+       "avg": "13.8",
+       "line": "13.8 per game, 83 total",
        "position": "W",
        "year": "Junior",
        "headshot": "https://adrianbulldogs.com/images/2026/10/20/Isaiah_Foster.jpg?width=200&quality=90"
@@ -823,34 +818,34 @@
        "label": "Points",
        "name": "Carson Lutz",
        "jersey": "12",
-       "gp": "5",
-       "total": "37",
-       "avg": "7.4",
-       "line": "7.4 per game, 37 total",
+       "gp": "6",
+       "total": "49",
+       "avg": "8.2",
+       "line": "8.2 per game, 49 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://adrianbulldogs.com/images/2026/10/20/Carson_Lutz.jpg?width=200&quality=90"
       },
       {
        "label": "Rebounds",
-       "name": "Austin Foster",
-       "jersey": "2",
-       "gp": "5",
-       "total": "15",
+       "name": "Isaiah Foster",
+       "jersey": "4",
+       "gp": "6",
+       "total": "18",
        "avg": "3.0",
-       "line": "3.0 per game, 15 total",
-       "position": "G",
+       "line": "3.0 per game, 18 total",
+       "position": "W",
        "year": "Junior",
-       "headshot": "https://adrianbulldogs.com/images/2026/10/20/Austin_Foster.jpg?width=200&quality=90"
+       "headshot": "https://adrianbulldogs.com/images/2026/10/20/Isaiah_Foster.jpg?width=200&quality=90"
       },
       {
        "label": "Assists",
        "name": "Isaiah Foster",
        "jersey": "4",
-       "gp": "5",
-       "total": "16",
+       "gp": "6",
+       "total": "19",
        "avg": "3.2",
-       "line": "3.2 per game, 16 total",
+       "line": "3.2 per game, 19 total",
        "position": "W",
        "year": "Junior",
        "headshot": "https://adrianbulldogs.com/images/2026/10/20/Isaiah_Foster.jpg?width=200&quality=90"
@@ -859,10 +854,10 @@
        "label": "Steals",
        "name": "Isaiah Foster",
        "jersey": "4",
-       "gp": "5",
-       "total": "5",
-       "avg": "1.0",
-       "line": "1.0 per game, 5 total",
+       "gp": "6",
+       "total": "9",
+       "avg": "1.5",
+       "line": "1.5 per game, 9 total",
        "position": "W",
        "year": "Junior",
        "headshot": "https://adrianbulldogs.com/images/2026/10/20/Isaiah_Foster.jpg?width=200&quality=90"
@@ -870,16 +865,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 6,
+     "played": 7,
      "wins": 1,
-     "losses": 5,
+     "losses": 6,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 405,
-     "pa": 474,
-     "record": "1-5",
+     "pf": 494,
+     "pa": 568,
+     "record": "1-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T20:39:55-06:00"
+     "fetched": "2026-12-01T21:11:36-06:00"
     },
     "albion": {
      "games": [
@@ -1668,7 +1663,7 @@
      "pa": 483,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T20:39:55-06:00"
+     "fetched": "2026-12-01T21:11:36-06:00"
     },
     "alma": {
      "games": [
@@ -2510,7 +2505,7 @@
      "pa": 516,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T20:39:55-06:00"
+     "fetched": "2026-12-01T21:11:36-06:00"
     },
     "calvin": {
      "games": [
@@ -3302,7 +3297,7 @@
      "pa": 525,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T20:39:55-06:00"
+     "fetched": "2026-12-01T21:11:36-06:00"
     },
     "hope": {
      "games": [
@@ -4136,7 +4131,7 @@
      "pa": 327,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T20:39:55-06:00"
+     "fetched": "2026-12-01T21:11:36-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4974,7 +4969,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T20:39:55-06:00"
+     "fetched": "2026-12-01T21:11:36-06:00"
     },
     "olivet": {
      "games": [
@@ -5824,7 +5819,7 @@
      "pa": 430,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T20:39:55-06:00"
+     "fetched": "2026-12-01T21:11:36-06:00"
     },
     "trine": {
      "games": [
@@ -6607,7 +6602,7 @@
      "pa": 449,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T20:39:55-06:00"
+     "fetched": "2026-12-01T21:11:36-06:00"
     }
    },
    "poll": {
@@ -8216,7 +8211,7 @@
      "pa": 413,
      "record": "2-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T20:39:55-06:00"
+     "fetched": "2026-12-01T21:11:36-06:00"
     },
     "albion": {
      "games": [
@@ -8999,7 +8994,7 @@
      "pa": 281,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T20:39:55-06:00"
+     "fetched": "2026-12-01T21:11:36-06:00"
     },
     "alma": {
      "games": [
@@ -9831,7 +9826,7 @@
      "pa": 434,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T20:39:55-06:00"
+     "fetched": "2026-12-01T21:11:36-06:00"
     },
     "calvin": {
      "games": [
@@ -10620,7 +10615,7 @@
      "pa": 361,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T20:39:55-06:00"
+     "fetched": "2026-12-01T21:11:36-06:00"
     },
     "hope": {
      "games": [
@@ -11445,7 +11440,7 @@
      "pa": 433,
      "record": "7-0",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T20:39:55-06:00"
+     "fetched": "2026-12-01T21:11:36-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12267,7 +12262,7 @@
      "pa": 207,
      "record": "0-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T20:39:55-06:00"
+     "fetched": "2026-12-01T21:11:36-06:00"
     },
     "olivet": {
      "games": [
@@ -13101,7 +13096,7 @@
      "pa": 446,
      "record": "0-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T20:39:55-06:00"
+     "fetched": "2026-12-01T21:11:36-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13978,7 +13973,7 @@
      "pa": 298,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T20:39:55-06:00"
+     "fetched": "2026-12-01T21:11:36-06:00"
     },
     "trine": {
      "games": [
@@ -14777,7 +14772,7 @@
      "pa": 233,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T20:39:55-06:00"
+     "fetched": "2026-12-01T21:11:36-06:00"
     }
    },
    "poll": {
@@ -15037,9 +15032,9 @@
     "count": 411,
     "teams": {
      "adrian": {
-      "rank": 288,
-      "npi": 43.747,
-      "rank_change": 1,
+      "rank": 289,
+      "npi": 43.72,
+      "rank_change": null,
       "bid": "AL-96",
       "record": "2-2 qualifying",
       "preseason_rank": 248,
@@ -15050,8 +15045,8 @@
      },
      "albion": {
       "rank": 93,
-      "npi": 52.916,
-      "rank_change": null,
+      "npi": 52.946,
+      "rank_change": 0,
       "bid": "AL-96",
       "record": "4-1 qualifying",
       "preseason_rank": 155,
@@ -15061,9 +15056,9 @@
       "median_record": "14-12"
      },
      "alma": {
-      "rank": 97,
-      "npi": 52.386,
-      "rank_change": 0,
+      "rank": 98,
+      "npi": 52.415,
+      "rank_change": null,
       "bid": "AL-96",
       "record": "5-2 qualifying",
       "preseason_rank": 139,
@@ -15073,8 +15068,8 @@
       "median_record": "16-11"
      },
      "calvin": {
-      "rank": 140,
-      "npi": 50.544,
+      "rank": 147,
+      "npi": 50.222,
       "rank_change": null,
       "bid": "AL-80",
       "record": "4-3 qualifying",
@@ -15086,7 +15081,7 @@
      },
      "hope": {
       "rank": 7,
-      "npi": 60.829,
+      "npi": 60.363,
       "rank_change": 0,
       "bid": "AL-05",
       "record": "7-0 qualifying",
@@ -15097,9 +15092,9 @@
       "median_record": "24-3"
      },
      "kalamazoo": {
-      "rank": 407,
-      "npi": 29.837,
-      "rank_change": 0,
+      "rank": 408,
+      "npi": 29.791,
+      "rank_change": null,
       "bid": "AL-96",
       "record": "0-1 qualifying",
       "preseason_rank": 253,
@@ -15109,9 +15104,9 @@
       "median_record": "7-18"
      },
      "olivet": {
-      "rank": 362,
-      "npi": 38.386,
-      "rank_change": null,
+      "rank": 360,
+      "npi": 38.625,
+      "rank_change": 2,
       "bid": "AL-96",
       "record": "0-1 qualifying",
       "preseason_rank": 332,
@@ -15121,9 +15116,9 @@
       "median_record": "0-25"
      },
      "saintmarys": {
-      "rank": 65,
-      "npi": 54.355,
-      "rank_change": 1,
+      "rank": 61,
+      "npi": 54.488,
+      "rank_change": 4,
       "bid": "AL-96",
       "record": "4-1 qualifying",
       "preseason_rank": 271,
@@ -15133,9 +15128,9 @@
       "median_record": "14-12"
      },
      "trine": {
-      "rank": 31,
-      "npi": 56.872,
-      "rank_change": null,
+      "rank": 25,
+      "npi": 57.253,
+      "rank_change": 6,
       "bid": "AQ",
       "record": "4-1 qualifying",
       "preseason_rank": 6,
