@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T18:44:32-06:00",
+ "fetched_at": "2026-12-01T19:16:28-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -879,7 +879,7 @@
      "pa": 474,
      "record": "1-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T18:44:32-06:00"
+     "fetched": "2026-12-01T19:16:28-06:00"
     },
     "albion": {
      "games": [
@@ -1668,7 +1668,7 @@
      "pa": 483,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T18:44:32-06:00"
+     "fetched": "2026-12-01T19:16:28-06:00"
     },
     "alma": {
      "games": [
@@ -2510,7 +2510,7 @@
      "pa": 516,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T18:44:32-06:00"
+     "fetched": "2026-12-01T19:16:28-06:00"
     },
     "calvin": {
      "games": [
@@ -3302,7 +3302,7 @@
      "pa": 525,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T18:44:32-06:00"
+     "fetched": "2026-12-01T19:16:28-06:00"
     },
     "hope": {
      "games": [
@@ -4136,7 +4136,7 @@
      "pa": 327,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T18:44:32-06:00"
+     "fetched": "2026-12-01T19:16:28-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4974,7 +4974,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T18:44:32-06:00"
+     "fetched": "2026-12-01T19:16:28-06:00"
     },
     "olivet": {
      "games": [
@@ -5163,10 +5163,14 @@
        "pa": null,
        "status": "",
        "links": {
-        "live_stats": "https://www.olivetcomets.com/links/ef8rzt",
-        "video": "https://www.olivetcomets.com/links/nacn0q"
+        "live_stats": "https://letsgopioneers.com/sidearmstats/mbball/summary",
+        "video": "https://www.olivetcomets.com/links/nacn0q",
+        "live_stats_short": "https://www.olivetcomets.com/links/ef8rzt"
        },
-       "live_feed": null
+       "live_feed": {
+        "type": "sidearm",
+        "url": "https://sidearmstats.com/uwplatteville/mbball/game.json"
+       }
       },
       {
        "id": "olivet-mbb-xxiq59m9iqwvn8j1",
@@ -5820,7 +5824,7 @@
      "pa": 430,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T18:44:32-06:00"
+     "fetched": "2026-12-01T19:16:28-06:00"
     },
     "trine": {
      "games": [
@@ -6603,7 +6607,7 @@
      "pa": 449,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T18:44:32-06:00"
+     "fetched": "2026-12-01T19:16:28-06:00"
     }
    },
    "poll": {
@@ -8212,7 +8216,7 @@
      "pa": 413,
      "record": "2-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T18:44:32-06:00"
+     "fetched": "2026-12-01T19:16:28-06:00"
     },
     "albion": {
      "games": [
@@ -8995,7 +8999,7 @@
      "pa": 281,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T18:44:32-06:00"
+     "fetched": "2026-12-01T19:16:28-06:00"
     },
     "alma": {
      "games": [
@@ -9827,7 +9831,7 @@
      "pa": 434,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T18:44:32-06:00"
+     "fetched": "2026-12-01T19:16:28-06:00"
     },
     "calvin": {
      "games": [
@@ -10616,7 +10620,7 @@
      "pa": 361,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T18:44:32-06:00"
+     "fetched": "2026-12-01T19:16:28-06:00"
     },
     "hope": {
      "games": [
@@ -11441,7 +11445,7 @@
      "pa": 433,
      "record": "7-0",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T18:44:32-06:00"
+     "fetched": "2026-12-01T19:16:28-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12263,7 +12267,7 @@
      "pa": 207,
      "record": "0-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T18:44:32-06:00"
+     "fetched": "2026-12-01T19:16:28-06:00"
     },
     "olivet": {
      "games": [
@@ -13013,7 +13017,10 @@
        "gp": "2",
        "total": "30",
        "avg": "15.0",
-       "line": "15.0 per game, 30 total"
+       "line": "15.0 per game, 30 total",
+       "position": "G",
+       "year": "Sophomore",
+       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Madelyn_Burdis.jpg?max_height=576&max_width=576&crop=1"
       },
       {
        "label": "Points",
@@ -13022,7 +13029,10 @@
        "gp": "7",
        "total": "64",
        "avg": "9.1",
-       "line": "9.1 per game, 64 total"
+       "line": "9.1 per game, 64 total",
+       "position": "G",
+       "year": "Sophomore",
+       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Reese_Gohsman.jpg?max_height=576&max_width=576&crop=1"
       },
       {
        "label": "Rebounds",
@@ -13031,7 +13041,10 @@
        "gp": "2",
        "total": "10",
        "avg": "5.0",
-       "line": "5.0 per game, 10 total"
+       "line": "5.0 per game, 10 total",
+       "position": "G",
+       "year": "Sophomore",
+       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Madelyn_Burdis.jpg?max_height=576&max_width=576&crop=1"
       },
       {
        "label": "Assists",
@@ -13040,7 +13053,10 @@
        "gp": "1",
        "total": "4",
        "avg": "4.0",
-       "line": "4.0 per game, 4 total"
+       "line": "4.0 per game, 4 total",
+       "position": "G",
+       "year": "First-year",
+       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Hannah_Ralko.jpg?max_height=576&max_width=576&crop=1"
       },
       {
        "label": "Steals",
@@ -13049,7 +13065,10 @@
        "gp": "2",
        "total": "4",
        "avg": "2.0",
-       "line": "2.0 per game, 4 total"
+       "line": "2.0 per game, 4 total",
+       "position": "G",
+       "year": "Sophomore",
+       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Madelyn_Burdis.jpg?max_height=576&max_width=576&crop=1"
       },
       {
        "label": "Blocks",
@@ -13058,10 +13077,20 @@
        "gp": "1",
        "total": "1",
        "avg": "1.0",
-       "line": "1.0 per game, 1 total"
+       "line": "1.0 per game, 1 total",
+       "position": "G",
+       "year": "First-year",
+       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Hannah_Ralko.jpg?max_height=576&max_width=576&crop=1"
       }
      ],
-     "departed": [],
+     "departed": [
+      {
+       "name": "Hadijah Namyalo",
+       "reason": "not on the 2026-27 roster",
+       "line": "0.0 points per game",
+       "year": null
+      }
+     ],
      "stats_season": "2026-27",
      "played": 6,
      "wins": 0,
@@ -13072,7 +13101,7 @@
      "pa": 446,
      "record": "0-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T18:44:32-06:00"
+     "fetched": "2026-12-01T19:16:28-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13949,7 +13978,7 @@
      "pa": 298,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T18:44:32-06:00"
+     "fetched": "2026-12-01T19:16:28-06:00"
     },
     "trine": {
      "games": [
@@ -14748,7 +14777,7 @@
      "pa": 233,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-12-01T18:44:32-06:00"
+     "fetched": "2026-12-01T19:16:28-06:00"
     }
    },
    "poll": {
