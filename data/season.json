@@ -1,38 +1,11 @@
 {
- "fetched_at": "2026-12-02T11:11:32-06:00",
+ "fetched_at": "2026-12-02T15:02:04-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
    "teams": {
     "adrian": {
      "games": [
-      {
-       "id": "adrian-mbb-24164",
-       "exhibition": true,
-       "date": "2026-10-31T16:00:00Z",
-       "time_tbd": false,
-       "home": true,
-       "neutral": false,
-       "opponent": {
-        "name": "Manchester University",
-        "short": "Manchester",
-        "logo": "https://adrianbulldogs.com/images/logos/Manchester.png?width=80&height=80&mode=max",
-        "slug": null
-       },
-       "conference": false,
-       "location": "Adrian, Mich., Merillat Sport and Fitness Center",
-       "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
-       "status": "",
-       "links": {},
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/adri/mbball/game.json"
-       }
-      },
       {
        "id": "adrian-mbb-24136",
        "exhibition": false,
@@ -85,30 +58,6 @@
         "boxscore": "https://adrianbulldogs.com/sports/mens-basketball/stats/2026-27/university-of-dubuque/boxscore/24137",
         "recap": "https://adrianbulldogs.com/news/2026/11/7/wright-records-double-double-as-mens-basketball-falls-to-dubuque.aspx"
        },
-       "live_feed": null
-      },
-      {
-       "id": "adrian-mbb-24165",
-       "exhibition": false,
-       "date": "2026-11-10T23:30:00Z",
-       "time_tbd": false,
-       "home": false,
-       "neutral": false,
-       "opponent": {
-        "name": "Ferris State University",
-        "short": "Ferris State",
-        "logo": "https://adrianbulldogs.com/images/logos/Ferris_State.png?width=80&height=80&mode=max",
-        "slug": null
-       },
-       "conference": false,
-       "location": "Big Rapids, Mich.",
-       "note": "",
-       "state": "post",
-       "result": "L",
-       "pf": 58,
-       "pa": 97,
-       "status": "",
-       "links": {},
        "live_feed": null
       },
       {
@@ -866,16 +815,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 7,
+     "played": 6,
      "wins": 1,
-     "losses": 6,
+     "losses": 5,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 494,
-     "pa": 568,
-     "record": "1-6",
+     "pf": 436,
+     "pa": 471,
+     "record": "1-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-02T11:11:32-06:00"
+     "fetched": "2026-12-02T15:02:04-06:00"
     },
     "albion": {
      "games": [
@@ -1664,7 +1613,7 @@
      "pa": 483,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-02T11:11:32-06:00"
+     "fetched": "2026-12-02T15:02:04-06:00"
     },
     "alma": {
      "games": [
@@ -2506,7 +2455,7 @@
      "pa": 516,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-02T11:11:32-06:00"
+     "fetched": "2026-12-02T15:02:04-06:00"
     },
     "calvin": {
      "games": [
@@ -3298,7 +3247,7 @@
      "pa": 525,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-02T11:11:32-06:00"
+     "fetched": "2026-12-02T15:02:04-06:00"
     },
     "hope": {
      "games": [
@@ -4132,7 +4081,7 @@
      "pa": 327,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-02T11:11:32-06:00"
+     "fetched": "2026-12-02T15:02:04-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4970,7 +4919,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-02T11:11:32-06:00"
+     "fetched": "2026-12-02T15:02:04-06:00"
     },
     "olivet": {
      "games": [
@@ -5820,7 +5769,7 @@
      "pa": 430,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-02T11:11:32-06:00"
+     "fetched": "2026-12-02T15:02:04-06:00"
     },
     "trine": {
      "games": [
@@ -6603,7 +6552,7 @@
      "pa": 449,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-02T11:11:32-06:00"
+     "fetched": "2026-12-02T15:02:04-06:00"
     }
    },
    "poll": {
@@ -8212,7 +8161,7 @@
      "pa": 413,
      "record": "2-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-02T11:11:32-06:00"
+     "fetched": "2026-12-02T15:02:04-06:00"
     },
     "albion": {
      "games": [
@@ -8995,7 +8944,7 @@
      "pa": 281,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-12-02T11:11:32-06:00"
+     "fetched": "2026-12-02T15:02:04-06:00"
     },
     "alma": {
      "games": [
@@ -9827,7 +9776,7 @@
      "pa": 434,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-02T11:11:32-06:00"
+     "fetched": "2026-12-02T15:02:04-06:00"
     },
     "calvin": {
      "games": [
@@ -10616,7 +10565,7 @@
      "pa": 361,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-02T11:11:32-06:00"
+     "fetched": "2026-12-02T15:02:04-06:00"
     },
     "hope": {
      "games": [
@@ -11441,7 +11390,7 @@
      "pa": 433,
      "record": "7-0",
      "conf_record": "0-0",
-     "fetched": "2026-12-02T11:11:32-06:00"
+     "fetched": "2026-12-02T15:02:04-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -11519,7 +11468,7 @@
        "result": "L",
        "pf": 82,
        "pa": 92,
-       "status": "",
+       "status": "Final (OT)",
        "links": {
         "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/bluffton/boxscore/6942",
         "recap": "https://hornets.kzoo.edu/news/2026/11/21/womens-basketball-drops-nailbiter-in-overtime-at-bluffton.aspx"
@@ -12263,7 +12212,7 @@
      "pa": 207,
      "record": "0-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-02T11:11:32-06:00"
+     "fetched": "2026-12-02T15:02:04-06:00"
     },
     "olivet": {
      "games": [
@@ -13097,7 +13046,7 @@
      "pa": 446,
      "record": "0-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-02T11:11:32-06:00"
+     "fetched": "2026-12-02T15:02:04-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13974,7 +13923,7 @@
      "pa": 298,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-12-02T11:11:32-06:00"
+     "fetched": "2026-12-02T15:02:04-06:00"
     },
     "trine": {
      "games": [
@@ -14773,7 +14722,7 @@
      "pa": 233,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-12-02T11:11:32-06:00"
+     "fetched": "2026-12-02T15:02:04-06:00"
     }
    },
    "poll": {
