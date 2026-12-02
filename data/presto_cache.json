@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T05:40:55-06:00",
+ "fetched_at": "2026-12-02T16:04:12-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -216,8 +216,9 @@
      "pa": null,
      "status": "",
      "links": {
-      "live_stats": "https://www.olivetcomets.com/links/bdqvuj",
-      "video": "https://www.olivetcomets.com/links/87rj8y"
+      "live_stats": "https://uwwsports.com/sidearmstats/mbball/summary",
+      "video": "https://www.olivetcomets.com/links/87rj8y",
+      "live_stats_short": "https://www.olivetcomets.com/links/bdqvuj"
      },
      "live_feed": null
     },
