@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T18:11:20-06:00",
+ "fetched_at": "2026-12-02T18:43:04-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -272,7 +272,8 @@
      "pa": null,
      "status": "",
      "links": {
-      "live_stats": "https://prestolivestats.com/ya5s58navki9037d/kkdywqpo772chsqp"
+      "live_stats": "https://prestolivestats.com/ya5s58navki9037d/kkdywqpo772chsqp",
+      "video": "https://www.olivetcomets.com/links/yp4uv6"
      },
      "live_feed": null
     },
@@ -297,7 +298,9 @@
      "pf": null,
      "pa": null,
      "status": "",
-     "links": {},
+     "links": {
+      "video": "https://www.olivetcomets.com/links/yp4uv6"
+     },
      "live_feed": null
     },
     {
