@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T07:31:18-06:00",
+ "fetched_at": "2026-12-04T13:25:10-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -824,7 +824,7 @@
      "pa": 471,
      "record": "1-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T07:31:18-06:00"
+     "fetched": "2026-12-04T13:25:10-06:00"
     },
     "albion": {
      "games": [
@@ -1039,11 +1039,13 @@
        "pa": null,
        "status": "",
        "links": {
-        "video": "https://www.miaasportsnetwork.com/acbrits/"
+        "video": "https://www.miaasportsnetwork.com/acbrits/",
+        "live_stats": "https://gobrits.com/sidearmstats/mbball/summary",
+        "tickets": "https://events.hometownticketing.com/boxoffice/acbritons/L2VtYmVkL2V2ZW50LzI1Nw%3D%3D"
        },
        "live_feed": {
         "type": "sidearm",
-        "url": "https://sidearmstats.com/albi/mbball/game.json"
+        "url": "https://sidearmstats.com/albion/mbball/game.json"
        }
       },
       {
@@ -1613,7 +1615,7 @@
      "pa": 549,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T07:31:18-06:00"
+     "fetched": "2026-12-04T13:25:10-06:00"
     },
     "alma": {
      "games": [
@@ -2455,7 +2457,7 @@
      "pa": 516,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T07:31:18-06:00"
+     "fetched": "2026-12-04T13:25:10-06:00"
     },
     "calvin": {
      "games": [
@@ -3247,7 +3249,7 @@
      "pa": 525,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T07:31:18-06:00"
+     "fetched": "2026-12-04T13:25:10-06:00"
     },
     "hope": {
      "games": [
@@ -4081,7 +4083,7 @@
      "pa": 327,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T07:31:18-06:00"
+     "fetched": "2026-12-04T13:25:10-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4922,7 +4924,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T07:31:18-06:00"
+     "fetched": "2026-12-04T13:25:10-06:00"
     },
     "olivet": {
      "games": [
@@ -5779,7 +5781,7 @@
      "pa": 430,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T07:31:18-06:00"
+     "fetched": "2026-12-04T13:25:10-06:00"
     },
     "trine": {
      "games": [
@@ -6562,7 +6564,7 @@
      "pa": 449,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T07:31:18-06:00"
+     "fetched": "2026-12-04T13:25:10-06:00"
     }
    },
    "poll": {
@@ -6807,97 +6809,97 @@
     "source": "D3 Datacast",
     "url": "https://d3datacast.com/npi/mbb/",
     "eff_url": "https://d3datacast.com/efficiency-ratings/",
-    "updated": "12/4/26 7:28 AM",
-    "eff_updated": "12/3/2026 7:16 AM",
+    "updated": "12/4/26 8:56 AM",
+    "eff_updated": "12/4/2026 8:56 AM",
     "count": 402,
     "teams": {
      "adrian": {
       "rank": 363,
       "record": "1-5",
-      "npi": "39.167",
+      "npi": "39.168",
       "bid": "At-Lg",
       "at_large_rank": "335",
       "seed": "-",
-      "eff_rank": 333,
-      "adj_em": "-10.3",
-      "eff_updated": "12/3/2026 7:16 AM"
+      "eff_rank": 330,
+      "adj_em": "-10.1",
+      "eff_updated": "12/4/2026 8:56 AM"
      },
      "albion": {
       "rank": 217,
       "record": "3-2",
-      "npi": "48.306",
+      "npi": "48.307",
       "bid": "At-Lg",
       "at_large_rank": "189",
       "seed": "-",
-      "eff_rank": 205,
-      "adj_em": "-0.5",
-      "eff_updated": "12/3/2026 7:16 AM"
+      "eff_rank": 202,
+      "adj_em": "-0.4",
+      "eff_updated": "12/4/2026 8:56 AM"
      },
      "alma": {
       "rank": 240,
       "record": "4-3",
-      "npi": "47.389",
+      "npi": "47.390",
       "bid": "At-Lg",
       "at_large_rank": "212",
       "seed": "-",
-      "eff_rank": 237,
-      "adj_em": "-2.7",
-      "eff_updated": "12/3/2026 7:16 AM"
+      "eff_rank": 232,
+      "adj_em": "-2.3",
+      "eff_updated": "12/4/2026 8:56 AM"
      },
      "calvin": {
       "rank": 90,
       "record": "4-3",
-      "npi": "55.220",
+      "npi": "55.219",
       "bid": "At-Lg",
       "at_large_rank": "66",
       "seed": "-",
-      "eff_rank": 101,
-      "adj_em": "+8.4",
-      "eff_updated": "12/3/2026 7:16 AM"
+      "eff_rank": 100,
+      "adj_em": "+8.5",
+      "eff_updated": "12/4/2026 8:56 AM"
      },
      "hope": {
       "rank": 51,
       "record": "3-2",
-      "npi": "57.672",
+      "npi": "57.671",
       "bid": "At-Lg",
       "at_large_rank": "32",
       "seed": "-",
-      "eff_rank": 19,
-      "adj_em": "+19.2",
-      "eff_updated": "12/3/2026 7:16 AM"
+      "eff_rank": 21,
+      "adj_em": "+19.3",
+      "eff_updated": "12/4/2026 8:56 AM"
      },
      "kalamazoo": {
       "rank": 191,
       "record": "2-2",
-      "npi": "49.202",
+      "npi": "49.204",
       "bid": "At-Lg",
       "at_large_rank": "163",
       "seed": "-",
-      "eff_rank": 256,
-      "adj_em": "-4.0",
-      "eff_updated": "12/3/2026 7:16 AM"
+      "eff_rank": 254,
+      "adj_em": "-3.9",
+      "eff_updated": "12/4/2026 8:56 AM"
      },
      "olivet": {
       "rank": 13,
       "record": "4-1",
-      "npi": "61.953",
+      "npi": "61.952",
       "bid": "AQ",
       "at_large_rank": "-",
       "seed": "13",
       "eff_rank": 28,
       "adj_em": "+16.5",
-      "eff_updated": "12/3/2026 7:16 AM"
+      "eff_updated": "12/4/2026 8:56 AM"
      },
      "trine": {
-      "rank": 172,
+      "rank": 171,
       "record": "3-3",
-      "npi": "50.403",
+      "npi": "50.404",
       "bid": "At-Lg",
-      "at_large_rank": "144",
+      "at_large_rank": "143",
       "seed": "-",
       "eff_rank": 54,
-      "adj_em": "+13.2",
-      "eff_updated": "12/3/2026 7:16 AM"
+      "adj_em": "+13.3",
+      "eff_updated": "12/4/2026 8:56 AM"
      }
     },
     "d3_teams": [
@@ -8167,7 +8169,7 @@
      "pa": 468,
      "record": "3-4",
      "conf_record": "1-0",
-     "fetched": "2026-12-04T07:31:18-06:00"
+     "fetched": "2026-12-04T13:25:10-06:00"
     },
     "albion": {
      "games": [
@@ -8354,7 +8356,10 @@
        "pf": null,
        "pa": null,
        "status": "",
-       "links": {},
+       "links": {
+        "video": "https://miaasportsnetwork.com/tuocomets/",
+        "live_stats": "https://prestolivestats.com/9qop6oeabjj3n7bn/2abo7qzmutz7dk8r"
+       },
        "live_feed": {
         "type": "presto",
         "url": "https://data.prestolivestats.com/xml/9qop6oeabjj3n7bn/events/2abo7qzmutz7dk8r.xml"
@@ -8946,7 +8951,7 @@
      "pa": 344,
      "record": "4-2",
      "conf_record": "0-1",
-     "fetched": "2026-12-04T07:31:18-06:00"
+     "fetched": "2026-12-04T13:25:10-06:00"
     },
     "alma": {
      "games": [
@@ -9778,7 +9783,7 @@
      "pa": 434,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T07:31:18-06:00"
+     "fetched": "2026-12-04T13:25:10-06:00"
     },
     "calvin": {
      "games": [
@@ -10019,8 +10024,13 @@
        "pf": null,
        "pa": null,
        "status": "",
-       "links": {},
-       "live_feed": null
+       "links": {
+        "live_stats": "https://athletics.uchicago.edu/sidearmstats/wbball/summary"
+       },
+       "live_feed": {
+        "type": "sidearm",
+        "url": "https://sidearmstats.com/chgo/wbball/game.json"
+       }
       },
       {
        "id": "calvin-wbb-9243",
@@ -10564,7 +10574,7 @@
      "pa": 411,
      "record": "5-3",
      "conf_record": "1-0",
-     "fetched": "2026-12-04T07:31:18-06:00"
+     "fetched": "2026-12-04T13:25:10-06:00"
     },
     "hope": {
      "games": [
@@ -11389,7 +11399,7 @@
      "pa": 433,
      "record": "7-0",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T07:31:18-06:00"
+     "fetched": "2026-12-04T13:25:10-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12206,7 +12216,7 @@
      "pa": 267,
      "record": "1-3",
      "conf_record": "1-0",
-     "fetched": "2026-12-04T07:31:18-06:00"
+     "fetched": "2026-12-04T13:25:10-06:00"
     },
     "olivet": {
      "games": [
@@ -12952,7 +12962,10 @@
        "gp": "2",
        "total": "30",
        "avg": "15.0",
-       "line": "15.0 per game, 30 total"
+       "line": "15.0 per game, 30 total",
+       "position": "G",
+       "year": "Sophomore",
+       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Madelyn_Burdis.jpg?max_height=576&max_width=576&crop=1"
       },
       {
        "label": "Points",
@@ -12961,7 +12974,10 @@
        "gp": "8",
        "total": "74",
        "avg": "9.3",
-       "line": "9.3 per game, 74 total"
+       "line": "9.3 per game, 74 total",
+       "position": "G",
+       "year": "Sophomore",
+       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Reese_Gohsman.jpg?max_height=576&max_width=576&crop=1"
       },
       {
        "label": "Rebounds",
@@ -12970,7 +12986,10 @@
        "gp": "2",
        "total": "10",
        "avg": "5.0",
-       "line": "5.0 per game, 10 total"
+       "line": "5.0 per game, 10 total",
+       "position": "G",
+       "year": "Sophomore",
+       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Madelyn_Burdis.jpg?max_height=576&max_width=576&crop=1"
       },
       {
        "label": "Assists",
@@ -12979,7 +12998,10 @@
        "gp": "1",
        "total": "4",
        "avg": "4.0",
-       "line": "4.0 per game, 4 total"
+       "line": "4.0 per game, 4 total",
+       "position": "G",
+       "year": "First-year",
+       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Hannah_Ralko.jpg?max_height=576&max_width=576&crop=1"
       },
       {
        "label": "Steals",
@@ -12988,7 +13010,10 @@
        "gp": "2",
        "total": "4",
        "avg": "2.0",
-       "line": "2.0 per game, 4 total"
+       "line": "2.0 per game, 4 total",
+       "position": "G",
+       "year": "Sophomore",
+       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Madelyn_Burdis.jpg?max_height=576&max_width=576&crop=1"
       },
       {
        "label": "Blocks",
@@ -12997,7 +13022,10 @@
        "gp": "1",
        "total": "1",
        "avg": "1.0",
-       "line": "1.0 per game, 1 total"
+       "line": "1.0 per game, 1 total",
+       "position": "G",
+       "year": "First-year",
+       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Hannah_Ralko.jpg?max_height=576&max_width=576&crop=1"
       }
      ],
      "departed": [
@@ -13018,7 +13046,7 @@
      "pa": 522,
      "record": "0-7",
      "conf_record": "0-1",
-     "fetched": "2026-12-04T07:31:18-06:00"
+     "fetched": "2026-12-04T13:25:10-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13892,7 +13920,7 @@
      "pa": 357,
      "record": "4-2",
      "conf_record": "0-1",
-     "fetched": "2026-12-04T07:31:18-06:00"
+     "fetched": "2026-12-04T13:25:10-06:00"
     },
     "trine": {
      "games": [
@@ -14691,7 +14719,7 @@
      "pa": 233,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T07:31:18-06:00"
+     "fetched": "2026-12-04T13:25:10-06:00"
     }
    },
    "poll": {
@@ -15479,10 +15507,5 @@
   "d3hoops mbb: poll table not found",
   "d3hoops wbb: poll table not found"
  ],
- "stale": {
-  "olivet-mbb-schedule": "2026-12-03T23:29:42-06:00",
-  "olivet-mbb-leaders": "2026-12-03T23:29:42-06:00",
-  "olivet-wbb-schedule": "2026-12-03T23:29:42-06:00",
-  "olivet-wbb-leaders": "2026-12-03T23:29:42-06:00"
- }
+ "stale": {}
 }
