@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T23:29:42-06:00",
+ "fetched_at": "2026-12-04T13:23:21-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -1491,7 +1491,10 @@
       "gp": "2",
       "total": "30",
       "avg": "15.0",
-      "line": "15.0 per game, 30 total"
+      "line": "15.0 per game, 30 total",
+      "position": "G",
+      "year": "Sophomore",
+      "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Madelyn_Burdis.jpg?max_height=576&max_width=576&crop=1"
      },
      {
       "label": "Points",
@@ -1500,7 +1503,10 @@
       "gp": "8",
       "total": "74",
       "avg": "9.3",
-      "line": "9.3 per game, 74 total"
+      "line": "9.3 per game, 74 total",
+      "position": "G",
+      "year": "Sophomore",
+      "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Reese_Gohsman.jpg?max_height=576&max_width=576&crop=1"
      },
      {
       "label": "Rebounds",
@@ -1509,7 +1515,10 @@
       "gp": "2",
       "total": "10",
       "avg": "5.0",
-      "line": "5.0 per game, 10 total"
+      "line": "5.0 per game, 10 total",
+      "position": "G",
+      "year": "Sophomore",
+      "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Madelyn_Burdis.jpg?max_height=576&max_width=576&crop=1"
      },
      {
       "label": "Assists",
@@ -1518,7 +1527,10 @@
       "gp": "1",
       "total": "4",
       "avg": "4.0",
-      "line": "4.0 per game, 4 total"
+      "line": "4.0 per game, 4 total",
+      "position": "G",
+      "year": "First-year",
+      "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Hannah_Ralko.jpg?max_height=576&max_width=576&crop=1"
      },
      {
       "label": "Steals",
@@ -1527,7 +1539,10 @@
       "gp": "2",
       "total": "4",
       "avg": "2.0",
-      "line": "2.0 per game, 4 total"
+      "line": "2.0 per game, 4 total",
+      "position": "G",
+      "year": "Sophomore",
+      "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Madelyn_Burdis.jpg?max_height=576&max_width=576&crop=1"
      },
      {
       "label": "Blocks",
@@ -1536,7 +1551,10 @@
       "gp": "1",
       "total": "1",
       "avg": "1.0",
-      "line": "1.0 per game, 1 total"
+      "line": "1.0 per game, 1 total",
+      "position": "G",
+      "year": "First-year",
+      "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Hannah_Ralko.jpg?max_height=576&max_width=576&crop=1"
      }
     ],
     [
