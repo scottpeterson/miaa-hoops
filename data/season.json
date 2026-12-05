@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T14:19:13-06:00",
+ "fetched_at": "2026-12-05T14:50:16-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -824,7 +824,7 @@
      "pa": 471,
      "record": "1-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T14:19:13-06:00"
+     "fetched": "2026-12-05T14:50:16-06:00"
     },
     "albion": {
      "games": [
@@ -1615,7 +1615,7 @@
      "pa": 549,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T14:19:13-06:00"
+     "fetched": "2026-12-05T14:50:16-06:00"
     },
     "alma": {
      "games": [
@@ -2457,7 +2457,7 @@
      "pa": 516,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T14:19:13-06:00"
+     "fetched": "2026-12-05T14:50:16-06:00"
     },
     "calvin": {
      "games": [
@@ -3245,7 +3245,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T14:19:13-06:00"
+     "fetched": "2026-12-05T14:50:16-06:00"
     },
     "hope": {
      "games": [
@@ -4079,7 +4079,7 @@
      "pa": 327,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T14:19:13-06:00"
+     "fetched": "2026-12-05T14:50:16-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4920,7 +4920,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T14:19:13-06:00"
+     "fetched": "2026-12-05T14:50:16-06:00"
     },
     "olivet": {
      "games": [
@@ -5773,7 +5773,7 @@
      "pa": 495,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T14:19:13-06:00"
+     "fetched": "2026-12-05T14:50:16-06:00"
     },
     "trine": {
      "games": [
@@ -6556,7 +6556,7 @@
      "pa": 449,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T14:19:13-06:00"
+     "fetched": "2026-12-05T14:50:16-06:00"
     }
    },
    "poll": {
@@ -8157,7 +8157,7 @@
      "pa": 546,
      "record": "3-5",
      "conf_record": "1-1",
-     "fetched": "2026-12-05T14:19:13-06:00"
+     "fetched": "2026-12-05T14:50:16-06:00"
     },
     "albion": {
      "games": [
@@ -8939,7 +8939,7 @@
      "pa": 344,
      "record": "4-2",
      "conf_record": "0-1",
-     "fetched": "2026-12-05T14:19:13-06:00"
+     "fetched": "2026-12-05T14:50:16-06:00"
     },
     "alma": {
      "games": [
@@ -9766,7 +9766,7 @@
      "pa": 496,
      "record": "6-2",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T14:19:13-06:00"
+     "fetched": "2026-12-05T14:50:16-06:00"
     },
     "calvin": {
      "games": [
@@ -10558,7 +10558,7 @@
      "pa": 411,
      "record": "5-3",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T14:19:13-06:00"
+     "fetched": "2026-12-05T14:50:16-06:00"
     },
     "hope": {
      "games": [
@@ -11383,7 +11383,7 @@
      "pa": 433,
      "record": "7-0",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T14:19:13-06:00"
+     "fetched": "2026-12-05T14:50:16-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -11517,7 +11517,8 @@
        "pa": 85,
        "status": "",
        "links": {
-        "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/trine/boxscore/6944"
+        "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/trine/boxscore/6944",
+        "recap": "https://hornets.kzoo.edu/news/2026/12/5/womens-basketball-falls-to-no-11-trine.aspx"
        },
        "live_feed": null
       },
@@ -12196,7 +12197,7 @@
      "pa": 352,
      "record": "1-4",
      "conf_record": "1-1",
-     "fetched": "2026-12-05T14:19:13-06:00"
+     "fetched": "2026-12-05T14:50:16-06:00"
     },
     "olivet": {
      "games": [
@@ -13022,7 +13023,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-05T14:19:13-06:00"
+     "fetched": "2026-12-05T14:50:16-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13896,7 +13897,7 @@
      "pa": 357,
      "record": "4-2",
      "conf_record": "0-1",
-     "fetched": "2026-12-05T14:19:13-06:00"
+     "fetched": "2026-12-05T14:50:16-06:00"
     },
     "trine": {
      "games": [
@@ -14695,7 +14696,7 @@
      "pa": 233,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T14:19:13-06:00"
+     "fetched": "2026-12-05T14:50:16-06:00"
     }
    },
    "poll": {
