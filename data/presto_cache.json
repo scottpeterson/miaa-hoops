@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T11:38:41-06:00",
+ "fetched_at": "2026-12-05T12:10:24-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -987,8 +987,8 @@
     {
      "id": "olivet-wbb-2abo7qzmutz7dk8r",
      "exhibition": false,
-     "date": "2026-12-05T18:00:00Z",
-     "time_tbd": false,
+     "date": "2026-12-05T17:00:00Z",
+     "time_tbd": true,
      "home": true,
      "neutral": false,
      "opponent": {
@@ -1007,8 +1007,7 @@
      "status": "",
      "links": {
       "live_stats": "https://prestolivestats.com/9qop6oeabjj3n7bn/2abo7qzmutz7dk8r",
-      "video": "https://www.olivetcomets.com/links/v1ickm",
-      "tickets": "https://www.olivetcomets.com/tickets"
+      "video": "https://www.olivetcomets.com/links/v1ickm"
      },
      "live_feed": null
     },
