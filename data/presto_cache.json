@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T20:18:46-06:00",
+ "fetched_at": "2026-12-04T20:50:30-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -169,8 +169,8 @@
     {
      "id": "olivet-mbb-zy1rq35h5gntgphj",
      "exhibition": false,
-     "date": "2026-12-05T01:00:00Z",
-     "time_tbd": false,
+     "date": "2026-12-04T17:00:00Z",
+     "time_tbd": true,
      "home": false,
      "neutral": false,
      "opponent": {
@@ -182,15 +182,13 @@
      "conference": false,
      "location": "",
      "note": "",
-     "state": "pre",
-     "result": null,
-     "pf": null,
-     "pa": null,
+     "state": "post",
+     "result": "W",
+     "pf": 77,
+     "pa": 65,
      "status": "",
      "links": {
-      "live_stats": "https://letsgopioneers.com/sidearmstats/mbball/summary",
-      "video": "https://www.olivetcomets.com/links/nacn0q",
-      "live_stats_short": "https://www.olivetcomets.com/links/ef8rzt"
+      "video": "https://www.olivetcomets.com/links/nacn0q"
      },
      "live_feed": null
     },
