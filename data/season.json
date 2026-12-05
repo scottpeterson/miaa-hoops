@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T15:53:41-06:00",
+ "fetched_at": "2026-12-05T16:25:31-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -824,7 +824,7 @@
      "pa": 471,
      "record": "1-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T15:53:41-06:00"
+     "fetched": "2026-12-05T16:25:31-06:00"
     },
     "albion": {
      "games": [
@@ -1610,7 +1610,7 @@
      "pa": 621,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T15:53:41-06:00"
+     "fetched": "2026-12-05T16:25:31-06:00"
     },
     "alma": {
      "games": [
@@ -1819,20 +1819,15 @@
        "conference": false,
        "location": "Alma, Michigan, Art Smith Arena",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 75,
+       "pa": 88,
        "status": "",
        "links": {
-        "video": "https://www.miaasportsnetwork.com/acscots/",
-        "live_stats": "https://almascots.com/sidearmstats/mbball/summary",
-        "tickets": "https://events.hometownticketing.com/boxoffice/alma/L2VtYmVkL2V2ZW50LzY0OD9zaW5nbGU9MQ%3D%3D"
+        "boxscore": "https://almascots.com/sports/mens-basketball/stats/2026-27/ohio-northern/boxscore/14642"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/alma/mbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "alma-mbb-14643",
@@ -2372,10 +2367,10 @@
        "label": "Points",
        "name": "Adam Dugener",
        "jersey": "0",
-       "gp": "7",
-       "total": "146",
-       "avg": "20.9",
-       "line": "20.9 per game, 146 total",
+       "gp": "8",
+       "total": "162",
+       "avg": "20.3",
+       "line": "20.3 per game, 162 total",
        "position": "Guard",
        "year": "First-year",
        "headshot": "https://almascots.com/images/2026/10/27/Dugenar_Adam.jpg?width=200&quality=90"
@@ -2384,10 +2379,10 @@
        "label": "Points",
        "name": "Joss Bradley",
        "jersey": "10",
-       "gp": "7",
-       "total": "88",
-       "avg": "12.6",
-       "line": "12.6 per game, 88 total",
+       "gp": "8",
+       "total": "97",
+       "avg": "12.1",
+       "line": "12.1 per game, 97 total",
        "position": "Guard",
        "year": "Junior",
        "headshot": "https://almascots.com/images/2026/10/27/Bradley_Joss.jpg?width=200&quality=90"
@@ -2396,10 +2391,10 @@
        "label": "Rebounds",
        "name": "Joss Bradley",
        "jersey": "10",
-       "gp": "7",
-       "total": "54",
-       "avg": "7.7",
-       "line": "7.7 per game, 54 total",
+       "gp": "8",
+       "total": "66",
+       "avg": "8.3",
+       "line": "8.3 per game, 66 total",
        "position": "Guard",
        "year": "Junior",
        "headshot": "https://almascots.com/images/2026/10/27/Bradley_Joss.jpg?width=200&quality=90"
@@ -2408,10 +2403,10 @@
        "label": "Assists",
        "name": "Joss Bradley",
        "jersey": "10",
-       "gp": "7",
-       "total": "30",
+       "gp": "8",
+       "total": "34",
        "avg": "4.3",
-       "line": "4.3 per game, 30 total",
+       "line": "4.3 per game, 34 total",
        "position": "Guard",
        "year": "Junior",
        "headshot": "https://almascots.com/images/2026/10/27/Bradley_Joss.jpg?width=200&quality=90"
@@ -2420,10 +2415,10 @@
        "label": "Steals",
        "name": "Joss Bradley",
        "jersey": "10",
-       "gp": "7",
-       "total": "13",
-       "avg": "1.9",
-       "line": "1.9 per game, 13 total",
+       "gp": "8",
+       "total": "16",
+       "avg": "2.0",
+       "line": "2.0 per game, 16 total",
        "position": "Guard",
        "year": "Junior",
        "headshot": "https://almascots.com/images/2026/10/27/Bradley_Joss.jpg?width=200&quality=90"
@@ -2443,16 +2438,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 7,
+     "played": 8,
      "wins": 4,
-     "losses": 3,
+     "losses": 4,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 559,
-     "pa": 516,
-     "record": "4-3",
+     "pf": 634,
+     "pa": 604,
+     "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T15:53:41-06:00"
+     "fetched": "2026-12-05T16:25:31-06:00"
     },
     "calvin": {
      "games": [
@@ -3241,7 +3236,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T15:53:41-06:00"
+     "fetched": "2026-12-05T16:25:31-06:00"
     },
     "hope": {
      "games": [
@@ -4075,7 +4070,7 @@
      "pa": 327,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T15:53:41-06:00"
+     "fetched": "2026-12-05T16:25:31-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4916,7 +4911,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T15:53:41-06:00"
+     "fetched": "2026-12-05T16:25:31-06:00"
     },
     "olivet": {
      "games": [
@@ -5769,7 +5764,7 @@
      "pa": 495,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T15:53:41-06:00"
+     "fetched": "2026-12-05T16:25:31-06:00"
     },
     "trine": {
      "games": [
@@ -6552,7 +6547,7 @@
      "pa": 449,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T15:53:41-06:00"
+     "fetched": "2026-12-05T16:25:31-06:00"
     }
    },
    "poll": {
@@ -8153,7 +8148,7 @@
      "pa": 546,
      "record": "3-5",
      "conf_record": "1-1",
-     "fetched": "2026-12-05T15:53:41-06:00"
+     "fetched": "2026-12-05T16:25:31-06:00"
     },
     "albion": {
      "games": [
@@ -8931,7 +8926,7 @@
      "pa": 372,
      "record": "5-2",
      "conf_record": "1-1",
-     "fetched": "2026-12-05T15:53:41-06:00"
+     "fetched": "2026-12-05T16:25:31-06:00"
     },
     "alma": {
      "games": [
@@ -9758,7 +9753,7 @@
      "pa": 496,
      "record": "6-2",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T15:53:41-06:00"
+     "fetched": "2026-12-05T16:25:31-06:00"
     },
     "calvin": {
      "games": [
@@ -9994,19 +9989,16 @@
        "conference": false,
        "location": "Chicago, Ill.",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 37,
+       "pa": 51,
        "status": "",
        "links": {
-        "video": "https://www.flocollege.com/signup?redirect=%2Flive%2F288048&utm_campaign=871405calvinvschicago&utm_medium=partner&utm_source=multiple&utm_content=signup&contract_id=006px000005mtotyaw&coverage_id=16275528&sp=conf-partner-k7p2",
-        "live_stats": "https://athletics.uchicago.edu/sidearmstats/wbball/summary"
+        "boxscore": "https://calvinknights.com/sports/womens-basketball/stats/2026-27/university-of-chicago/boxscore/9242",
+        "recap": "https://calvinknights.com/news/2026/12/5/calvin-womens-basketball-falls-on-the-road-in-non-conference-matchup-against-chicago.aspx"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/chgo/wbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "calvin-wbb-9243",
@@ -10470,10 +10462,10 @@
        "label": "Points",
        "name": "Izzy Wotlinski",
        "jersey": "22",
-       "gp": "8",
-       "total": "67",
-       "avg": "8.4",
-       "line": "8.4 per game, 67 total",
+       "gp": "9",
+       "total": "70",
+       "avg": "7.8",
+       "line": "7.8 per game, 70 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://calvinknights.com/images/2026/10/27/Wotlinski__Izzy.png?width=200&quality=90"
@@ -10482,10 +10474,10 @@
        "label": "Points",
        "name": "Lily Nitz",
        "jersey": "10",
-       "gp": "8",
+       "gp": "9",
        "total": "26",
-       "avg": "3.3",
-       "line": "3.3 per game, 26 total",
+       "avg": "2.9",
+       "line": "2.9 per game, 26 total",
        "position": "W",
        "year": "Sophomore",
        "headshot": "https://calvinknights.com/images/2026/10/27/Nitz__Lily.png?width=200&quality=90"
@@ -10494,10 +10486,10 @@
        "label": "Rebounds",
        "name": "Lily Nitz",
        "jersey": "10",
-       "gp": "8",
-       "total": "39",
-       "avg": "4.9",
-       "line": "4.9 per game, 39 total",
+       "gp": "9",
+       "total": "42",
+       "avg": "4.7",
+       "line": "4.7 per game, 42 total",
        "position": "W",
        "year": "Sophomore",
        "headshot": "https://calvinknights.com/images/2026/10/27/Nitz__Lily.png?width=200&quality=90"
@@ -10506,10 +10498,10 @@
        "label": "Assists",
        "name": "Izzy Wotlinski",
        "jersey": "22",
-       "gp": "8",
-       "total": "5",
-       "avg": "0.6",
-       "line": "0.6 per game, 5 total",
+       "gp": "9",
+       "total": "6",
+       "avg": "0.7",
+       "line": "0.7 per game, 6 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://calvinknights.com/images/2026/10/27/Wotlinski__Izzy.png?width=200&quality=90"
@@ -10518,10 +10510,10 @@
        "label": "Steals",
        "name": "Leigh Wyman",
        "jersey": "3",
-       "gp": "8",
-       "total": "17",
-       "avg": "2.1",
-       "line": "2.1 per game, 17 total",
+       "gp": "9",
+       "total": "20",
+       "avg": "2.2",
+       "line": "2.2 per game, 20 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://calvinknights.com/images/2026/10/27/Wyman__Leigh.png?width=200&quality=90"
@@ -10530,10 +10522,10 @@
        "label": "Blocks",
        "name": "Izzy Wotlinski",
        "jersey": "22",
-       "gp": "8",
+       "gp": "9",
        "total": "3",
-       "avg": "0.4",
-       "line": "0.4 per game, 3 total",
+       "avg": "0.3",
+       "line": "0.3 per game, 3 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://calvinknights.com/images/2026/10/27/Wotlinski__Izzy.png?width=200&quality=90"
@@ -10541,16 +10533,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 8,
+     "played": 9,
      "wins": 5,
-     "losses": 3,
+     "losses": 4,
      "conf_wins": 1,
      "conf_losses": 0,
-     "pf": 436,
-     "pa": 411,
-     "record": "5-3",
+     "pf": 473,
+     "pa": 462,
+     "record": "5-4",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T15:53:41-06:00"
+     "fetched": "2026-12-05T16:25:31-06:00"
     },
     "hope": {
      "games": [
@@ -11370,7 +11362,7 @@
      "pa": 473,
      "record": "8-0",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T15:53:41-06:00"
+     "fetched": "2026-12-05T16:25:31-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12184,7 +12176,7 @@
      "pa": 352,
      "record": "1-4",
      "conf_record": "1-1",
-     "fetched": "2026-12-05T15:53:41-06:00"
+     "fetched": "2026-12-05T16:25:31-06:00"
     },
     "olivet": {
      "games": [
@@ -13011,7 +13003,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-05T15:53:41-06:00"
+     "fetched": "2026-12-05T16:25:31-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13880,7 +13872,7 @@
      "pa": 433,
      "record": "4-3",
      "conf_record": "0-2",
-     "fetched": "2026-12-05T15:53:41-06:00"
+     "fetched": "2026-12-05T16:25:31-06:00"
     },
     "trine": {
      "games": [
@@ -14679,7 +14671,7 @@
      "pa": 233,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T15:53:41-06:00"
+     "fetched": "2026-12-05T16:25:31-06:00"
     }
    },
    "poll": {
@@ -14939,8 +14931,8 @@
     "count": 411,
     "teams": {
      "adrian": {
-      "rank": 258,
-      "npi": 45.728,
+      "rank": 259,
+      "npi": 45.703,
       "rank_change": null,
       "bid": "AL-85",
       "record": "3-3 qualifying",
@@ -14951,9 +14943,9 @@
       "median_record": "6-19"
      },
      "albion": {
-      "rank": 135,
-      "npi": 51.004,
-      "rank_change": 0,
+      "rank": 136,
+      "npi": 50.961,
+      "rank_change": null,
       "bid": "AL-85",
       "record": "5-2 qualifying",
       "preseason_rank": 155,
@@ -14963,9 +14955,9 @@
       "median_record": "13-13"
      },
      "alma": {
-      "rank": 82,
-      "npi": 54.047,
-      "rank_change": 5,
+      "rank": 83,
+      "npi": 54.015,
+      "rank_change": 4,
       "bid": "AL-85",
       "record": "6-2 qualifying",
       "preseason_rank": 139,
@@ -14975,11 +14967,11 @@
       "median_record": "16-11"
      },
      "calvin": {
-      "rank": 91,
-      "npi": 53.318,
+      "rank": 101,
+      "npi": 52.698,
       "rank_change": null,
       "bid": "AL-72",
-      "record": "5-3 qualifying",
+      "record": "5-4 qualifying",
       "preseason_rank": 36,
       "returning": "67.56%",
       "tourney_pct": "1.1%",
@@ -14987,8 +14979,8 @@
       "median_record": "16-11"
      },
      "hope": {
-      "rank": 6,
-      "npi": 61.67,
+      "rank": 7,
+      "npi": 61.457,
       "rank_change": null,
       "bid": "AL-04",
       "record": "8-0 qualifying",
@@ -14999,8 +14991,8 @@
       "median_record": "24-3"
      },
      "kalamazoo": {
-      "rank": 294,
-      "npi": 44.131,
+      "rank": 297,
+      "npi": 44.059,
       "rank_change": null,
       "bid": "AL-85",
       "record": "1-3 qualifying",
@@ -15012,7 +15004,7 @@
      },
      "olivet": {
       "rank": 380,
-      "npi": 36.582,
+      "npi": 36.562,
       "rank_change": null,
       "bid": "AL-85",
       "record": "0-1 qualifying",
@@ -15024,7 +15016,7 @@
      },
      "saintmarys": {
       "rank": 119,
-      "npi": 52.066,
+      "npi": 51.959,
       "rank_change": null,
       "bid": "AL-85",
       "record": "4-3 qualifying",
@@ -15035,8 +15027,8 @@
       "median_record": "14-12"
      },
      "trine": {
-      "rank": 27,
-      "npi": 58.013,
+      "rank": 26,
+      "npi": 57.961,
       "rank_change": null,
       "bid": "AQ",
       "record": "5-1 qualifying",
