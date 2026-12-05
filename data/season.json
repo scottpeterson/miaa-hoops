@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T13:47:20-06:00",
+ "fetched_at": "2026-12-05T14:19:13-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -824,7 +824,7 @@
      "pa": 471,
      "record": "1-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:47:20-06:00"
+     "fetched": "2026-12-05T14:19:13-06:00"
     },
     "albion": {
      "games": [
@@ -1615,7 +1615,7 @@
      "pa": 549,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:47:20-06:00"
+     "fetched": "2026-12-05T14:19:13-06:00"
     },
     "alma": {
      "games": [
@@ -2457,7 +2457,7 @@
      "pa": 516,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:47:20-06:00"
+     "fetched": "2026-12-05T14:19:13-06:00"
     },
     "calvin": {
      "games": [
@@ -2666,19 +2666,15 @@
        "conference": false,
        "location": "Grand Rapids, Mich., Van Noord Arena",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 67,
+       "pa": 77,
        "status": "",
        "links": {
-        "video": "https://www.youtube.com/@CalvinKnights",
-        "live_stats": "https://calvinknights.com/sidearmstats/mbball/summary"
+        "boxscore": "https://calvinknights.com/sports/mens-basketball/stats/2026-27/university-of-wisconsin-la-crosse/boxscore/9266"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/calvinu/mbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "calvin-mbb-9267",
@@ -3169,10 +3165,10 @@
        "label": "Points",
        "name": "Jordan Scott",
        "jersey": "12",
-       "gp": "7",
-       "total": "128",
-       "avg": "18.3",
-       "line": "18.3 per game, 128 total",
+       "gp": "8",
+       "total": "138",
+       "avg": "17.3",
+       "line": "17.3 per game, 138 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://calvinknights.com/images/2026/10/27/Scott__Jordan.jpg?width=200&quality=90"
@@ -3181,10 +3177,10 @@
        "label": "Points",
        "name": "Justin McIllwain",
        "jersey": "0",
-       "gp": "7",
-       "total": "67",
-       "avg": "9.6",
-       "line": "9.6 per game, 67 total",
+       "gp": "8",
+       "total": "71",
+       "avg": "8.9",
+       "line": "8.9 per game, 71 total",
        "position": "F",
        "year": "Junior",
        "headshot": "https://calvinknights.com/images/2026/10/27/McIllwain__Justin.jpg?width=200&quality=90"
@@ -3193,10 +3189,10 @@
        "label": "Rebounds",
        "name": "Jordan Scott",
        "jersey": "12",
-       "gp": "7",
-       "total": "40",
-       "avg": "5.7",
-       "line": "5.7 per game, 40 total",
+       "gp": "8",
+       "total": "43",
+       "avg": "5.4",
+       "line": "5.4 per game, 43 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://calvinknights.com/images/2026/10/27/Scott__Jordan.jpg?width=200&quality=90"
@@ -3205,10 +3201,10 @@
        "label": "Assists",
        "name": "Jordan Scott",
        "jersey": "12",
-       "gp": "7",
-       "total": "28",
+       "gp": "8",
+       "total": "32",
        "avg": "4.0",
-       "line": "4.0 per game, 28 total",
+       "line": "4.0 per game, 32 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://calvinknights.com/images/2026/10/27/Scott__Jordan.jpg?width=200&quality=90"
@@ -3217,10 +3213,10 @@
        "label": "Steals",
        "name": "Malachi Hooser II",
        "jersey": "1",
-       "gp": "7",
+       "gp": "8",
        "total": "12",
-       "avg": "1.7",
-       "line": "1.7 per game, 12 total",
+       "avg": "1.5",
+       "line": "1.5 per game, 12 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://calvinknights.com/images/2026/10/27/Hooser__Malachi.jpg?width=200&quality=90"
@@ -3229,10 +3225,10 @@
        "label": "Blocks",
        "name": "Jordan Scott",
        "jersey": "12",
-       "gp": "7",
+       "gp": "8",
        "total": "5",
-       "avg": "0.7",
-       "line": "0.7 per game, 5 total",
+       "avg": "0.6",
+       "line": "0.6 per game, 5 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://calvinknights.com/images/2026/10/27/Scott__Jordan.jpg?width=200&quality=90"
@@ -3240,16 +3236,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 7,
+     "played": 8,
      "wins": 4,
-     "losses": 3,
+     "losses": 4,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 545,
-     "pa": 525,
-     "record": "4-3",
+     "pf": 612,
+     "pa": 602,
+     "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:47:20-06:00"
+     "fetched": "2026-12-05T14:19:13-06:00"
     },
     "hope": {
      "games": [
@@ -4083,7 +4079,7 @@
      "pa": 327,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:47:20-06:00"
+     "fetched": "2026-12-05T14:19:13-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4924,7 +4920,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:47:20-06:00"
+     "fetched": "2026-12-05T14:19:13-06:00"
     },
     "olivet": {
      "games": [
@@ -5777,7 +5773,7 @@
      "pa": 495,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:47:20-06:00"
+     "fetched": "2026-12-05T14:19:13-06:00"
     },
     "trine": {
      "games": [
@@ -6560,7 +6556,7 @@
      "pa": 449,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:47:20-06:00"
+     "fetched": "2026-12-05T14:19:13-06:00"
     }
    },
    "poll": {
@@ -7541,20 +7537,16 @@
        "conference": true,
        "location": "Adrian, Mich., Merillat Sport and Fitness Center",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 62,
+       "pa": 78,
        "status": "",
        "links": {
-        "video": "https://www.youtube.com/@AdrianCollegeTV",
-        "live_stats": "https://adrianbulldogs.com/sidearmstats/wbball/summary",
-        "tickets": "https://adrianbulldogs.com/sports/2022/8/8/ticketing?&openTarget=system"
+        "boxscore": "https://adrianbulldogs.com/sports/womens-basketball/stats/2026-27/alma-college/boxscore/24116",
+        "recap": "https://adrianbulldogs.com/news/2026/12/5/womens-basketball-womens-basketball-shows-fight-in-second-half-against-alma.aspx"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/adrian/wbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "adrian-wbb-24117",
@@ -8085,34 +8077,34 @@
        "label": "Points",
        "name": "Hannah Lisch",
        "jersey": "1",
-       "gp": "6",
-       "total": "95",
-       "avg": "15.8",
-       "line": "15.8 per game, 95 total",
+       "gp": "7",
+       "total": "105",
+       "avg": "15.0",
+       "line": "15.0 per game, 105 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Hannah_Lisch.png?width=200&quality=90"
       },
       {
        "label": "Points",
-       "name": "Caitlin Griffin",
-       "jersey": "14",
-       "gp": "7",
-       "total": "66",
-       "avg": "9.4",
-       "line": "9.4 per game, 66 total",
-       "position": "F",
+       "name": "Sophia Bussell",
+       "jersey": "55",
+       "gp": "8",
+       "total": "76",
+       "avg": "9.5",
+       "line": "9.5 per game, 76 total",
+       "position": "G",
        "year": "Sophomore",
-       "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Caitlin_Griffin.png?width=200&quality=90"
+       "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Sophia_Bussell.png?width=200&quality=90"
       },
       {
        "label": "Rebounds",
        "name": "Caitlin Griffin",
        "jersey": "14",
-       "gp": "7",
-       "total": "40",
-       "avg": "5.7",
-       "line": "5.7 per game, 40 total",
+       "gp": "8",
+       "total": "41",
+       "avg": "5.1",
+       "line": "5.1 per game, 41 total",
        "position": "F",
        "year": "Sophomore",
        "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Caitlin_Griffin.png?width=200&quality=90"
@@ -8121,10 +8113,10 @@
        "label": "Assists",
        "name": "Ashlyn Moorehead",
        "jersey": "23",
-       "gp": "7",
-       "total": "18",
-       "avg": "2.6",
-       "line": "2.6 per game, 18 total",
+       "gp": "8",
+       "total": "20",
+       "avg": "2.5",
+       "line": "2.5 per game, 20 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Ashlyn_Moorehead.png?width=200&quality=90"
@@ -8133,10 +8125,10 @@
        "label": "Steals",
        "name": "Gabriella Yancura",
        "jersey": "20",
-       "gp": "7",
-       "total": "15",
-       "avg": "2.1",
-       "line": "2.1 per game, 15 total",
+       "gp": "8",
+       "total": "16",
+       "avg": "2.0",
+       "line": "2.0 per game, 16 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Gabriella_Yancura.png?width=200&quality=90"
@@ -8145,10 +8137,10 @@
        "label": "Blocks",
        "name": "Caitlin Griffin",
        "jersey": "14",
-       "gp": "7",
+       "gp": "8",
        "total": "5",
-       "avg": "0.7",
-       "line": "0.7 per game, 5 total",
+       "avg": "0.6",
+       "line": "0.6 per game, 5 total",
        "position": "F",
        "year": "Sophomore",
        "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Caitlin_Griffin.png?width=200&quality=90"
@@ -8156,16 +8148,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 7,
+     "played": 8,
      "wins": 3,
-     "losses": 4,
+     "losses": 5,
      "conf_wins": 1,
-     "conf_losses": 0,
-     "pf": 434,
-     "pa": 468,
-     "record": "3-4",
-     "conf_record": "1-0",
-     "fetched": "2026-12-05T13:47:20-06:00"
+     "conf_losses": 1,
+     "pf": 496,
+     "pa": 546,
+     "record": "3-5",
+     "conf_record": "1-1",
+     "fetched": "2026-12-05T14:19:13-06:00"
     },
     "albion": {
      "games": [
@@ -8947,7 +8939,7 @@
      "pa": 344,
      "record": "4-2",
      "conf_record": "0-1",
-     "fetched": "2026-12-05T13:47:20-06:00"
+     "fetched": "2026-12-05T14:19:13-06:00"
     },
     "alma": {
      "games": [
@@ -9156,20 +9148,15 @@
        "conference": true,
        "location": "Adrian, Michigan, Merillat Sport & Fitness Center",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "W",
+       "pf": 78,
+       "pa": 62,
        "status": "",
        "links": {
-        "video": "https://www.youtube.com/@AdrianCollegeTV",
-        "live_stats": "https://adrianbulldogs.com/sidearmstats/wbball/summary",
-        "tickets": "https://adrianbulldogs.com/sports/2022/8/8/ticketing?&openTarget=system"
+        "boxscore": "https://almascots.com/sports/womens-basketball/stats/2026-27/adrian/boxscore/14514"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/adrian/wbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "alma-wbb-14515",
@@ -9699,10 +9686,10 @@
        "label": "Points",
        "name": "Kate Starkey",
        "jersey": "0",
-       "gp": "7",
-       "total": "108",
-       "avg": "15.4",
-       "line": "15.4 per game, 108 total",
+       "gp": "8",
+       "total": "126",
+       "avg": "15.8",
+       "line": "15.8 per game, 126 total",
        "position": "Guard",
        "year": "Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Starkey_Kate2026.jpg?width=200&quality=90"
@@ -9711,10 +9698,10 @@
        "label": "Points",
        "name": "Makayla Porter",
        "jersey": "21",
-       "gp": "7",
-       "total": "61",
-       "avg": "8.7",
-       "line": "8.7 per game, 61 total",
+       "gp": "8",
+       "total": "73",
+       "avg": "9.1",
+       "line": "9.1 per game, 73 total",
        "position": "Forward",
        "year": "Redshirt Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Porter_Makayla2026.jpg?width=200&quality=90"
@@ -9723,10 +9710,10 @@
        "label": "Rebounds",
        "name": "Makayla Porter",
        "jersey": "21",
-       "gp": "7",
-       "total": "28",
-       "avg": "4.0",
-       "line": "4.0 per game, 28 total",
+       "gp": "8",
+       "total": "37",
+       "avg": "4.6",
+       "line": "4.6 per game, 37 total",
        "position": "Forward",
        "year": "Redshirt Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Porter_Makayla2026.jpg?width=200&quality=90"
@@ -9735,10 +9722,10 @@
        "label": "Assists",
        "name": "Kate Starkey",
        "jersey": "0",
-       "gp": "7",
-       "total": "17",
+       "gp": "8",
+       "total": "19",
        "avg": "2.4",
-       "line": "2.4 per game, 17 total",
+       "line": "2.4 per game, 19 total",
        "position": "Guard",
        "year": "Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Starkey_Kate2026.jpg?width=200&quality=90"
@@ -9747,39 +9734,39 @@
        "label": "Steals",
        "name": "Makayla Porter",
        "jersey": "21",
-       "gp": "7",
-       "total": "13",
+       "gp": "8",
+       "total": "15",
        "avg": "1.9",
-       "line": "1.9 per game, 13 total",
+       "line": "1.9 per game, 15 total",
        "position": "Forward",
        "year": "Redshirt Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Porter_Makayla2026.jpg?width=200&quality=90"
       },
       {
        "label": "Blocks",
-       "name": "Makayla Porter",
-       "jersey": "21",
-       "gp": "7",
+       "name": "Noelle Ebel",
+       "jersey": "3",
+       "gp": "6",
        "total": "1",
-       "avg": "0.1",
-       "line": "0.1 per game, 1 total",
-       "position": "Forward",
-       "year": "Redshirt Sophomore",
-       "headshot": "https://almascots.com/images/2026/10/30/Porter_Makayla2026.jpg?width=200&quality=90"
+       "avg": "0.2",
+       "line": "0.2 per game, 1 total",
+       "position": "Guard",
+       "year": "Junior",
+       "headshot": "https://almascots.com/images/2026/10/30/Ebel_Noelle2026.jpg?width=200&quality=90"
       }
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 7,
-     "wins": 5,
+     "played": 8,
+     "wins": 6,
      "losses": 2,
-     "conf_wins": 0,
+     "conf_wins": 1,
      "conf_losses": 0,
-     "pf": 487,
-     "pa": 434,
-     "record": "5-2",
-     "conf_record": "0-0",
-     "fetched": "2026-12-05T13:47:20-06:00"
+     "pf": 565,
+     "pa": 496,
+     "record": "6-2",
+     "conf_record": "1-0",
+     "fetched": "2026-12-05T14:19:13-06:00"
     },
     "calvin": {
      "games": [
@@ -10571,7 +10558,7 @@
      "pa": 411,
      "record": "5-3",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T13:47:20-06:00"
+     "fetched": "2026-12-05T14:19:13-06:00"
     },
     "hope": {
      "games": [
@@ -11396,7 +11383,7 @@
      "pa": 433,
      "record": "7-0",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:47:20-06:00"
+     "fetched": "2026-12-05T14:19:13-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12209,7 +12196,7 @@
      "pa": 352,
      "record": "1-4",
      "conf_record": "1-1",
-     "fetched": "2026-12-05T13:47:20-06:00"
+     "fetched": "2026-12-05T14:19:13-06:00"
     },
     "olivet": {
      "games": [
@@ -12419,19 +12406,16 @@
        "conference": true,
        "location": "Olivet, MI, Cutler Event Center",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 28,
+       "pa": 67,
        "status": "",
        "links": {
         "live_stats": "https://prestolivestats.com/9qop6oeabjj3n7bn/2abo7qzmutz7dk8r",
-        "video": "https://www.olivetcomets.com/links/v1ickm"
+        "boxscore": "https://www.olivetcomets.com/sports/wbkb/2026-27/boxscores/20261205_2abo.xml"
        },
-       "live_feed": {
-        "type": "presto",
-        "url": "https://data.prestolivestats.com/xml/9qop6oeabjj3n7bn/events/2abo7qzmutz7dk8r.xml"
-       }
+       "live_feed": null
       },
       {
        "id": "olivet-wbb-jwt5ryhsa2hgo9oo",
@@ -12963,10 +12947,10 @@
        "label": "Points",
        "name": "Reese Gohsman",
        "jersey": "21",
-       "gp": "8",
-       "total": "74",
-       "avg": "9.3",
-       "line": "9.3 per game, 74 total",
+       "gp": "9",
+       "total": "80",
+       "avg": "8.9",
+       "line": "8.9 per game, 80 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Reese_Gohsman.jpg?max_height=576&max_width=576&crop=1"
@@ -13029,16 +13013,16 @@
       }
      ],
      "stats_season": "2026-27",
-     "played": 7,
+     "played": 8,
      "wins": 0,
-     "losses": 7,
+     "losses": 8,
      "conf_wins": 0,
-     "conf_losses": 1,
-     "pf": 299,
-     "pa": 522,
-     "record": "0-7",
-     "conf_record": "0-1",
-     "fetched": "2026-12-05T13:47:20-06:00"
+     "conf_losses": 2,
+     "pf": 327,
+     "pa": 589,
+     "record": "0-8",
+     "conf_record": "0-2",
+     "fetched": "2026-12-05T14:19:13-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13912,7 +13896,7 @@
      "pa": 357,
      "record": "4-2",
      "conf_record": "0-1",
-     "fetched": "2026-12-05T13:47:20-06:00"
+     "fetched": "2026-12-05T14:19:13-06:00"
     },
     "trine": {
      "games": [
@@ -14711,7 +14695,7 @@
      "pa": 233,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:47:20-06:00"
+     "fetched": "2026-12-05T14:19:13-06:00"
     }
    },
    "poll": {
