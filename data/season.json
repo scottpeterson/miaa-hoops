@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T16:34:33-06:00",
+ "fetched_at": "2026-12-05T17:07:07-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -184,20 +184,16 @@
        "conference": false,
        "location": "Adrian, Mich., Merillat Sport and Fitness Center",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 72,
+       "pa": 76,
        "status": "",
        "links": {
-        "video": "https://www.youtube.com/channel/UC5R-AnML-8yPgzn3rwHqIbA",
-        "live_stats": "https://adrianbulldogs.com/sidearmstats/mbball/summary",
-        "tickets": "https://events.hometownticketing.com/boxoffice/adriancollege/L2VtYmVkL2V2ZW50LzkxNQ%3D%3D"
+        "boxscore": "https://adrianbulldogs.com/sports/mens-basketball/stats/2026-27/university-of-pittsburgh-at-greensburg/boxscore/24143",
+        "recap": "https://adrianbulldogs.com/news/2026/12/5/mens-basketball-gets-bested-by-pitt-greensburg.aspx"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/adrian/mbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "adrian-mbb-24144",
@@ -756,10 +752,10 @@
        "label": "Points",
        "name": "Isaiah Foster",
        "jersey": "4",
-       "gp": "6",
-       "total": "83",
-       "avg": "13.8",
-       "line": "13.8 per game, 83 total",
+       "gp": "7",
+       "total": "106",
+       "avg": "15.1",
+       "line": "15.1 per game, 106 total",
        "position": "W",
        "year": "Junior",
        "headshot": "https://adrianbulldogs.com/images/2026/10/20/Isaiah_Foster.jpg?width=200&quality=90"
@@ -768,10 +764,10 @@
        "label": "Points",
        "name": "Carson Lutz",
        "jersey": "12",
-       "gp": "6",
-       "total": "49",
-       "avg": "8.2",
-       "line": "8.2 per game, 49 total",
+       "gp": "7",
+       "total": "58",
+       "avg": "8.3",
+       "line": "8.3 per game, 58 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://adrianbulldogs.com/images/2026/10/20/Carson_Lutz.jpg?width=200&quality=90"
@@ -780,10 +776,10 @@
        "label": "Rebounds",
        "name": "Isaiah Foster",
        "jersey": "4",
-       "gp": "6",
-       "total": "18",
-       "avg": "3.0",
-       "line": "3.0 per game, 18 total",
+       "gp": "7",
+       "total": "26",
+       "avg": "3.7",
+       "line": "3.7 per game, 26 total",
        "position": "W",
        "year": "Junior",
        "headshot": "https://adrianbulldogs.com/images/2026/10/20/Isaiah_Foster.jpg?width=200&quality=90"
@@ -792,10 +788,10 @@
        "label": "Assists",
        "name": "Isaiah Foster",
        "jersey": "4",
-       "gp": "6",
-       "total": "19",
-       "avg": "3.2",
-       "line": "3.2 per game, 19 total",
+       "gp": "7",
+       "total": "23",
+       "avg": "3.3",
+       "line": "3.3 per game, 23 total",
        "position": "W",
        "year": "Junior",
        "headshot": "https://adrianbulldogs.com/images/2026/10/20/Isaiah_Foster.jpg?width=200&quality=90"
@@ -804,10 +800,10 @@
        "label": "Steals",
        "name": "Isaiah Foster",
        "jersey": "4",
-       "gp": "6",
-       "total": "9",
-       "avg": "1.5",
-       "line": "1.5 per game, 9 total",
+       "gp": "7",
+       "total": "10",
+       "avg": "1.4",
+       "line": "1.4 per game, 10 total",
        "position": "W",
        "year": "Junior",
        "headshot": "https://adrianbulldogs.com/images/2026/10/20/Isaiah_Foster.jpg?width=200&quality=90"
@@ -815,16 +811,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 6,
+     "played": 7,
      "wins": 1,
-     "losses": 5,
+     "losses": 6,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 436,
-     "pa": 471,
-     "record": "1-5",
+     "pf": 508,
+     "pa": 547,
+     "record": "1-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T16:34:33-06:00"
+     "fetched": "2026-12-05T17:07:07-06:00"
     },
     "albion": {
      "games": [
@@ -1610,7 +1606,7 @@
      "pa": 621,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T16:34:33-06:00"
+     "fetched": "2026-12-05T17:07:07-06:00"
     },
     "alma": {
      "games": [
@@ -2447,7 +2443,7 @@
      "pa": 604,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T16:34:33-06:00"
+     "fetched": "2026-12-05T17:07:07-06:00"
     },
     "calvin": {
      "games": [
@@ -3236,7 +3232,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T16:34:33-06:00"
+     "fetched": "2026-12-05T17:07:07-06:00"
     },
     "hope": {
      "games": [
@@ -4070,7 +4066,7 @@
      "pa": 327,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T16:34:33-06:00"
+     "fetched": "2026-12-05T17:07:07-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4911,7 +4907,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T16:34:33-06:00"
+     "fetched": "2026-12-05T17:07:07-06:00"
     },
     "olivet": {
      "games": [
@@ -5764,7 +5760,7 @@
      "pa": 495,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T16:34:33-06:00"
+     "fetched": "2026-12-05T17:07:07-06:00"
     },
     "trine": {
      "games": [
@@ -6547,7 +6543,7 @@
      "pa": 449,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T16:34:33-06:00"
+     "fetched": "2026-12-05T17:07:07-06:00"
     }
    },
    "poll": {
@@ -8148,7 +8144,7 @@
      "pa": 546,
      "record": "3-5",
      "conf_record": "1-1",
-     "fetched": "2026-12-05T16:34:33-06:00"
+     "fetched": "2026-12-05T17:07:07-06:00"
     },
     "albion": {
      "games": [
@@ -8926,7 +8922,7 @@
      "pa": 372,
      "record": "5-2",
      "conf_record": "1-1",
-     "fetched": "2026-12-05T16:34:33-06:00"
+     "fetched": "2026-12-05T17:07:07-06:00"
     },
     "alma": {
      "games": [
@@ -9753,7 +9749,7 @@
      "pa": 496,
      "record": "6-2",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T16:34:33-06:00"
+     "fetched": "2026-12-05T17:07:07-06:00"
     },
     "calvin": {
      "games": [
@@ -10542,7 +10538,7 @@
      "pa": 462,
      "record": "5-4",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T16:34:33-06:00"
+     "fetched": "2026-12-05T17:07:07-06:00"
     },
     "hope": {
      "games": [
@@ -11362,7 +11358,7 @@
      "pa": 473,
      "record": "8-0",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T16:34:33-06:00"
+     "fetched": "2026-12-05T17:07:07-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12176,7 +12172,7 @@
      "pa": 352,
      "record": "1-4",
      "conf_record": "1-1",
-     "fetched": "2026-12-05T16:34:33-06:00"
+     "fetched": "2026-12-05T17:07:07-06:00"
     },
     "olivet": {
      "games": [
@@ -13003,7 +12999,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-05T16:34:33-06:00"
+     "fetched": "2026-12-05T17:07:07-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13872,7 +13868,7 @@
      "pa": 433,
      "record": "4-3",
      "conf_record": "0-2",
-     "fetched": "2026-12-05T16:34:33-06:00"
+     "fetched": "2026-12-05T17:07:07-06:00"
     },
     "trine": {
      "games": [
@@ -14027,20 +14023,15 @@
        "conference": true,
        "location": "Kalamazoo, MI",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "W",
+       "pf": 85,
+       "pa": 57,
        "status": "",
        "links": {
-        "video": "https://www.youtube.com/khornets",
-        "live_stats": "https://hornets.kzoo.edu/sidearmstats/wbball/",
-        "tickets": "https://kzoo.universitytickets.com/"
+        "boxscore": "https://trinethunder.com/sports/womens-basketball/stats/2026-27/kalamazoo/boxscore/8675"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/kalamazoo/wbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "trine-wbb-8676",
@@ -14591,34 +14582,34 @@
        "label": "Points",
        "name": "Annika Southworth",
        "jersey": "2",
-       "gp": "5",
-       "total": "60",
-       "avg": "12.0",
-       "line": "12.0 per game, 60 total",
+       "gp": "6",
+       "total": "69",
+       "avg": "11.5",
+       "line": "11.5 per game, 69 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://trinethunder.com/images/2026/11/12/Southworth__Annika.jpg?width=200&quality=90"
       },
       {
        "label": "Points",
-       "name": "Aubri Korfhagen",
-       "jersey": "20",
-       "gp": "5",
-       "total": "37",
-       "avg": "7.4",
-       "line": "7.4 per game, 37 total",
+       "name": "Madison Wagner",
+       "jersey": "5",
+       "gp": "6",
+       "total": "57",
+       "avg": "9.5",
+       "line": "9.5 per game, 57 total",
        "position": "G",
-       "year": "First-year",
-       "headshot": "https://trinethunder.com/images/2026/11/12/Korfhagen__Aubri.jpg?width=200&quality=90"
+       "year": "Junior",
+       "headshot": "https://trinethunder.com/images/2026/11/12/Wagner__Madison.jpg?width=200&quality=90"
       },
       {
        "label": "Rebounds",
        "name": "Alivia Farnham",
        "jersey": "11",
-       "gp": "5",
-       "total": "16",
-       "avg": "3.2",
-       "line": "3.2 per game, 16 total",
+       "gp": "6",
+       "total": "23",
+       "avg": "3.8",
+       "line": "3.8 per game, 23 total",
        "position": "G/F",
        "year": "First-year",
        "headshot": "https://trinethunder.com/images/2026/11/12/Farnham__Alivia.jpg?width=200&quality=90"
@@ -14627,10 +14618,10 @@
        "label": "Assists",
        "name": "Callie Nichols",
        "jersey": "3",
-       "gp": "5",
-       "total": "14",
-       "avg": "2.8",
-       "line": "2.8 per game, 14 total",
+       "gp": "6",
+       "total": "18",
+       "avg": "3.0",
+       "line": "3.0 per game, 18 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://trinethunder.com/images/2026/11/12/Nichols__Callie.jpg?width=200&quality=90"
@@ -14639,10 +14630,10 @@
        "label": "Steals",
        "name": "Zoe Willems",
        "jersey": "30",
-       "gp": "5",
-       "total": "7",
-       "avg": "1.4",
-       "line": "1.4 per game, 7 total",
+       "gp": "6",
+       "total": "9",
+       "avg": "1.5",
+       "line": "1.5 per game, 9 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://trinethunder.com/images/2026/11/12/Willems__Zoe.jpg?width=200&quality=90"
@@ -14651,10 +14642,10 @@
        "label": "Blocks",
        "name": "Madison Wagner",
        "jersey": "5",
-       "gp": "5",
-       "total": "3",
-       "avg": "0.6",
-       "line": "0.6 per game, 3 total",
+       "gp": "6",
+       "total": "4",
+       "avg": "0.7",
+       "line": "0.7 per game, 4 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://trinethunder.com/images/2026/11/12/Wagner__Madison.jpg?width=200&quality=90"
@@ -14662,16 +14653,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 5,
-     "wins": 4,
+     "played": 6,
+     "wins": 5,
      "losses": 1,
-     "conf_wins": 0,
+     "conf_wins": 1,
      "conf_losses": 0,
-     "pf": 303,
-     "pa": 233,
-     "record": "4-1",
-     "conf_record": "0-0",
-     "fetched": "2026-12-05T16:34:33-06:00"
+     "pf": 388,
+     "pa": 290,
+     "record": "5-1",
+     "conf_record": "1-0",
+     "fetched": "2026-12-05T17:07:07-06:00"
     }
    },
    "poll": {
