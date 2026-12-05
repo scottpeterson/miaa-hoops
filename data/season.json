@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T21:16:02-06:00",
+ "fetched_at": "2026-12-04T21:44:00-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -824,7 +824,7 @@
      "pa": 471,
      "record": "1-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T21:16:02-06:00"
+     "fetched": "2026-12-04T21:44:00-06:00"
     },
     "albion": {
      "games": [
@@ -1615,7 +1615,7 @@
      "pa": 549,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T21:16:02-06:00"
+     "fetched": "2026-12-04T21:44:00-06:00"
     },
     "alma": {
      "games": [
@@ -2457,7 +2457,7 @@
      "pa": 516,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T21:16:02-06:00"
+     "fetched": "2026-12-04T21:44:00-06:00"
     },
     "calvin": {
      "games": [
@@ -3249,7 +3249,7 @@
      "pa": 525,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T21:16:02-06:00"
+     "fetched": "2026-12-04T21:44:00-06:00"
     },
     "hope": {
      "games": [
@@ -4083,7 +4083,7 @@
      "pa": 327,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T21:16:02-06:00"
+     "fetched": "2026-12-04T21:44:00-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4924,7 +4924,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T21:16:02-06:00"
+     "fetched": "2026-12-04T21:44:00-06:00"
     },
     "olivet": {
      "games": [
@@ -5113,7 +5113,8 @@
        "pa": 65,
        "status": "",
        "links": {
-        "video": "https://www.olivetcomets.com/links/nacn0q"
+        "boxscore": "https://www.olivetcomets.com/sports/mbkb/2026-27/boxscores/20261204_zy1r.xml",
+        "recap": "https://www.olivetcomets.com/sports/mbkb/2026-27/releases/20261204x68weo"
        },
        "live_feed": null
       },
@@ -5696,10 +5697,10 @@
        "label": "Points",
        "name": "Sean Shenker",
        "jersey": "11",
-       "gp": "5",
-       "total": "71",
-       "avg": "14.2",
-       "line": "14.2 per game, 71 total",
+       "gp": "6",
+       "total": "81",
+       "avg": "13.5",
+       "line": "13.5 per game, 81 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://www.olivetcomets.com/sports/mbkb/2026-27/photos/0001/hs_Sean_Shenker.jpg?max_height=576&max_width=576&crop=1"
@@ -5708,10 +5709,10 @@
        "label": "Points",
        "name": "Sam Howard",
        "jersey": "3",
-       "gp": "5",
-       "total": "64",
+       "gp": "6",
+       "total": "77",
        "avg": "12.8",
-       "line": "12.8 per game, 64 total",
+       "line": "12.8 per game, 77 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://www.olivetcomets.com/sports/mbkb/2026-27/photos/0001/hs_Sam_Howard.jpg?max_height=576&max_width=576&crop=1"
@@ -5720,10 +5721,10 @@
        "label": "Rebounds",
        "name": "Porter Kretschman",
        "jersey": "12",
-       "gp": "5",
-       "total": "52",
-       "avg": "10.4",
-       "line": "10.4 per game, 52 total",
+       "gp": "6",
+       "total": "66",
+       "avg": "11.0",
+       "line": "11.0 per game, 66 total",
        "position": "F",
        "year": "Junior",
        "headshot": "https://www.olivetcomets.com/sports/mbkb/2026-27/photos/0001/hs_Porter_Kretschman.jpg?max_height=576&max_width=576&crop=1"
@@ -5732,10 +5733,10 @@
        "label": "Assists",
        "name": "Sean Shenker",
        "jersey": "11",
-       "gp": "5",
-       "total": "10",
-       "avg": "2.0",
-       "line": "2.0 per game, 10 total",
+       "gp": "6",
+       "total": "11",
+       "avg": "1.8",
+       "line": "1.8 per game, 11 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://www.olivetcomets.com/sports/mbkb/2026-27/photos/0001/hs_Sean_Shenker.jpg?max_height=576&max_width=576&crop=1"
@@ -5744,10 +5745,10 @@
        "label": "Steals",
        "name": "Sean Shenker",
        "jersey": "11",
-       "gp": "5",
-       "total": "9",
-       "avg": "1.8",
-       "line": "1.8 per game, 9 total",
+       "gp": "6",
+       "total": "10",
+       "avg": "1.7",
+       "line": "1.7 per game, 10 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://www.olivetcomets.com/sports/mbkb/2026-27/photos/0001/hs_Sean_Shenker.jpg?max_height=576&max_width=576&crop=1"
@@ -5756,10 +5757,10 @@
        "label": "Blocks",
        "name": "Sam Howard",
        "jersey": "3",
-       "gp": "5",
+       "gp": "6",
        "total": "4",
-       "avg": "0.8",
-       "line": "0.8 per game, 4 total",
+       "avg": "0.7",
+       "line": "0.7 per game, 4 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://www.olivetcomets.com/sports/mbkb/2026-27/photos/0001/hs_Sam_Howard.jpg?max_height=576&max_width=576&crop=1"
@@ -5776,7 +5777,7 @@
      "pa": 495,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T21:16:02-06:00"
+     "fetched": "2026-12-04T21:44:00-06:00"
     },
     "trine": {
      "games": [
@@ -6559,7 +6560,7 @@
      "pa": 449,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T21:16:02-06:00"
+     "fetched": "2026-12-04T21:44:00-06:00"
     }
    },
    "poll": {
@@ -8164,7 +8165,7 @@
      "pa": 468,
      "record": "3-4",
      "conf_record": "1-0",
-     "fetched": "2026-12-04T21:16:02-06:00"
+     "fetched": "2026-12-04T21:44:00-06:00"
     },
     "albion": {
      "games": [
@@ -8946,7 +8947,7 @@
      "pa": 344,
      "record": "4-2",
      "conf_record": "0-1",
-     "fetched": "2026-12-04T21:16:02-06:00"
+     "fetched": "2026-12-04T21:44:00-06:00"
     },
     "alma": {
      "games": [
@@ -9778,7 +9779,7 @@
      "pa": 434,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T21:16:02-06:00"
+     "fetched": "2026-12-04T21:44:00-06:00"
     },
     "calvin": {
      "games": [
@@ -10570,7 +10571,7 @@
      "pa": 411,
      "record": "5-3",
      "conf_record": "1-0",
-     "fetched": "2026-12-04T21:16:02-06:00"
+     "fetched": "2026-12-04T21:44:00-06:00"
     },
     "hope": {
      "games": [
@@ -11395,7 +11396,7 @@
      "pa": 433,
      "record": "7-0",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T21:16:02-06:00"
+     "fetched": "2026-12-04T21:44:00-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12213,7 +12214,7 @@
      "pa": 267,
      "record": "1-3",
      "conf_record": "1-0",
-     "fetched": "2026-12-04T21:16:02-06:00"
+     "fetched": "2026-12-04T21:44:00-06:00"
     },
     "olivet": {
      "games": [
@@ -13043,7 +13044,7 @@
      "pa": 522,
      "record": "0-7",
      "conf_record": "0-1",
-     "fetched": "2026-12-04T21:16:02-06:00"
+     "fetched": "2026-12-04T21:44:00-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13917,7 +13918,7 @@
      "pa": 357,
      "record": "4-2",
      "conf_record": "0-1",
-     "fetched": "2026-12-04T21:16:02-06:00"
+     "fetched": "2026-12-04T21:44:00-06:00"
     },
     "trine": {
      "games": [
@@ -14716,7 +14717,7 @@
      "pa": 233,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-12-04T21:16:02-06:00"
+     "fetched": "2026-12-04T21:44:00-06:00"
     }
    },
    "poll": {
