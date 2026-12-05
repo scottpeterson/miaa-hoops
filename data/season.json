@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T13:15:40-06:00",
+ "fetched_at": "2026-12-05T13:47:20-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -824,7 +824,7 @@
      "pa": 471,
      "record": "1-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:15:40-06:00"
+     "fetched": "2026-12-05T13:47:20-06:00"
     },
     "albion": {
      "games": [
@@ -1615,7 +1615,7 @@
      "pa": 549,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:15:40-06:00"
+     "fetched": "2026-12-05T13:47:20-06:00"
     },
     "alma": {
      "games": [
@@ -2457,7 +2457,7 @@
      "pa": 516,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:15:40-06:00"
+     "fetched": "2026-12-05T13:47:20-06:00"
     },
     "calvin": {
      "games": [
@@ -3249,7 +3249,7 @@
      "pa": 525,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:15:40-06:00"
+     "fetched": "2026-12-05T13:47:20-06:00"
     },
     "hope": {
      "games": [
@@ -4083,7 +4083,7 @@
      "pa": 327,
      "record": "3-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:15:40-06:00"
+     "fetched": "2026-12-05T13:47:20-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4924,7 +4924,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:15:40-06:00"
+     "fetched": "2026-12-05T13:47:20-06:00"
     },
     "olivet": {
      "games": [
@@ -5777,7 +5777,7 @@
      "pa": 495,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:15:40-06:00"
+     "fetched": "2026-12-05T13:47:20-06:00"
     },
     "trine": {
      "games": [
@@ -6560,7 +6560,7 @@
      "pa": 449,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:15:40-06:00"
+     "fetched": "2026-12-05T13:47:20-06:00"
     }
    },
    "poll": {
@@ -8165,7 +8165,7 @@
      "pa": 468,
      "record": "3-4",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T13:15:40-06:00"
+     "fetched": "2026-12-05T13:47:20-06:00"
     },
     "albion": {
      "games": [
@@ -8947,7 +8947,7 @@
      "pa": 344,
      "record": "4-2",
      "conf_record": "0-1",
-     "fetched": "2026-12-05T13:15:40-06:00"
+     "fetched": "2026-12-05T13:47:20-06:00"
     },
     "alma": {
      "games": [
@@ -9779,7 +9779,7 @@
      "pa": 434,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:15:40-06:00"
+     "fetched": "2026-12-05T13:47:20-06:00"
     },
     "calvin": {
      "games": [
@@ -10571,7 +10571,7 @@
      "pa": 411,
      "record": "5-3",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T13:15:40-06:00"
+     "fetched": "2026-12-05T13:47:20-06:00"
     },
     "hope": {
      "games": [
@@ -11396,7 +11396,7 @@
      "pa": 433,
      "record": "7-0",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:15:40-06:00"
+     "fetched": "2026-12-05T13:47:20-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -11524,20 +11524,15 @@
        "conference": true,
        "location": "Kalamazoo, MI, Anderson Athletic Center",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 57,
+       "pa": 85,
        "status": "",
        "links": {
-        "video": "https://www.youtube.com/khornets",
-        "live_stats": "https://hornets.kzoo.edu/sidearmstats/wbball/",
-        "tickets": "https://kzoo.universitytickets.com/"
+        "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/trine/boxscore/6944"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/kalamazoo/wbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "kalamazoo-wbb-6945",
@@ -12132,36 +12127,36 @@
      "players": [
       {
        "label": "Points",
-       "name": "Sophia Moir",
-       "jersey": "2",
-       "gp": "4",
-       "total": "30",
-       "avg": "7.5",
-       "line": "7.5 per game, 30 total",
-       "position": "G/F",
-       "year": "Junior",
-       "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Moir__Sophia_CMoss261012-4B3A8193.png?width=200&quality=90"
-      },
-      {
-       "label": "Points",
        "name": "Elisabeth Wilks",
        "jersey": "4",
-       "gp": "4",
-       "total": "30",
-       "avg": "7.5",
-       "line": "7.5 per game, 30 total",
+       "gp": "5",
+       "total": "42",
+       "avg": "8.4",
+       "line": "8.4 per game, 42 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Wilks__Elisabeth_CMoss261012-4B3A8202.png?width=200&quality=90"
       },
       {
+       "label": "Points",
+       "name": "Sophia Moir",
+       "jersey": "2",
+       "gp": "5",
+       "total": "33",
+       "avg": "6.6",
+       "line": "6.6 per game, 33 total",
+       "position": "G/F",
+       "year": "Junior",
+       "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Moir__Sophia_CMoss261012-4B3A8193.png?width=200&quality=90"
+      },
+      {
        "label": "Rebounds",
        "name": "Elisabeth Wilks",
        "jersey": "4",
-       "gp": "4",
-       "total": "27",
-       "avg": "6.8",
-       "line": "6.8 per game, 27 total",
+       "gp": "5",
+       "total": "29",
+       "avg": "5.8",
+       "line": "5.8 per game, 29 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Wilks__Elisabeth_CMoss261012-4B3A8202.png?width=200&quality=90"
@@ -12170,34 +12165,34 @@
        "label": "Assists",
        "name": "Elisabeth Wilks",
        "jersey": "4",
-       "gp": "4",
-       "total": "19",
-       "avg": "4.8",
-       "line": "4.8 per game, 19 total",
+       "gp": "5",
+       "total": "20",
+       "avg": "4.0",
+       "line": "4.0 per game, 20 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Wilks__Elisabeth_CMoss261012-4B3A8202.png?width=200&quality=90"
       },
       {
        "label": "Steals",
-       "name": "Elisabeth Wilks",
-       "jersey": "4",
-       "gp": "4",
-       "total": "8",
+       "name": "Sophia Moir",
+       "jersey": "2",
+       "gp": "5",
+       "total": "10",
        "avg": "2.0",
-       "line": "2.0 per game, 8 total",
+       "line": "2.0 per game, 10 total",
        "position": "G/F",
        "year": "Junior",
-       "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Wilks__Elisabeth_CMoss261012-4B3A8202.png?width=200&quality=90"
+       "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Moir__Sophia_CMoss261012-4B3A8193.png?width=200&quality=90"
       },
       {
        "label": "Blocks",
        "name": "Elisabeth Wilks",
        "jersey": "4",
-       "gp": "4",
+       "gp": "5",
        "total": "3",
-       "avg": "0.8",
-       "line": "0.8 per game, 3 total",
+       "avg": "0.6",
+       "line": "0.6 per game, 3 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Wilks__Elisabeth_CMoss261012-4B3A8202.png?width=200&quality=90"
@@ -12205,16 +12200,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 4,
+     "played": 5,
      "wins": 1,
-     "losses": 3,
+     "losses": 4,
      "conf_wins": 1,
-     "conf_losses": 0,
-     "pf": 247,
-     "pa": 267,
-     "record": "1-3",
-     "conf_record": "1-0",
-     "fetched": "2026-12-05T13:15:40-06:00"
+     "conf_losses": 1,
+     "pf": 304,
+     "pa": 352,
+     "record": "1-4",
+     "conf_record": "1-1",
+     "fetched": "2026-12-05T13:47:20-06:00"
     },
     "olivet": {
      "games": [
@@ -13025,7 +13020,14 @@
        "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Hannah_Ralko.jpg?max_height=576&max_width=576&crop=1"
       }
      ],
-     "departed": [],
+     "departed": [
+      {
+       "name": "Hadijah Namyalo",
+       "reason": "not on the 2026-27 roster",
+       "line": "0.0 points per game",
+       "year": null
+      }
+     ],
      "stats_season": "2026-27",
      "played": 7,
      "wins": 0,
@@ -13036,7 +13038,7 @@
      "pa": 522,
      "record": "0-7",
      "conf_record": "0-1",
-     "fetched": "2026-12-05T13:15:40-06:00"
+     "fetched": "2026-12-05T13:47:20-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13910,7 +13912,7 @@
      "pa": 357,
      "record": "4-2",
      "conf_record": "0-1",
-     "fetched": "2026-12-05T13:15:40-06:00"
+     "fetched": "2026-12-05T13:47:20-06:00"
     },
     "trine": {
      "games": [
@@ -14709,7 +14711,7 @@
      "pa": 233,
      "record": "4-1",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T13:15:40-06:00"
+     "fetched": "2026-12-05T13:47:20-06:00"
     }
    },
    "poll": {
