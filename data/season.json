@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T18:41:56-06:00",
+ "fetched_at": "2026-12-05T19:13:39-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -820,7 +820,7 @@
      "pa": 547,
      "record": "1-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T18:41:56-06:00"
+     "fetched": "2026-12-05T19:13:39-06:00"
     },
     "albion": {
      "games": [
@@ -1606,7 +1606,7 @@
      "pa": 621,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T18:41:56-06:00"
+     "fetched": "2026-12-05T19:13:39-06:00"
     },
     "alma": {
      "games": [
@@ -2443,7 +2443,7 @@
      "pa": 604,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T18:41:56-06:00"
+     "fetched": "2026-12-05T19:13:39-06:00"
     },
     "calvin": {
      "games": [
@@ -3232,7 +3232,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T18:41:56-06:00"
+     "fetched": "2026-12-05T19:13:39-06:00"
     },
     "hope": {
      "games": [
@@ -3387,19 +3387,15 @@
        "conference": false,
        "location": "Platteville, WI",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "W",
+       "pf": 77,
+       "pa": 54,
        "status": "",
        "links": {
-        "video": "https://www.wiacnetwork.com/uwplatteville/",
-        "live_stats": "https://letsgopioneers.com/sidearmstats/mbball/summary"
+        "boxscore": "https://athletics.hope.edu/sports/mens-basketball/stats/2026-27/university-of-wisconsin-platteville/boxscore/18644"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/uwplatteville/mbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "hope-mbb-18645",
@@ -3986,10 +3982,10 @@
        "label": "Points",
        "name": "Brendan Cargill",
        "jersey": "2",
-       "gp": "5",
-       "total": "93",
-       "avg": "18.6",
-       "line": "18.6 per game, 93 total",
+       "gp": "6",
+       "total": "103",
+       "avg": "17.2",
+       "line": "17.2 per game, 103 total",
        "position": "Guard",
        "year": "Sophomore",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Cargill_Brendan.jpg?width=200&quality=90"
@@ -3998,10 +3994,10 @@
        "label": "Points",
        "name": "Orion Yant",
        "jersey": "13",
-       "gp": "5",
-       "total": "59",
-       "avg": "11.8",
-       "line": "11.8 per game, 59 total",
+       "gp": "6",
+       "total": "67",
+       "avg": "11.2",
+       "line": "11.2 per game, 67 total",
        "position": "Forward",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Yant_Orion.jpg?width=200&quality=90"
@@ -4010,10 +4006,10 @@
        "label": "Rebounds",
        "name": "Orion Yant",
        "jersey": "13",
-       "gp": "5",
-       "total": "44",
-       "avg": "8.8",
-       "line": "8.8 per game, 44 total",
+       "gp": "6",
+       "total": "57",
+       "avg": "9.5",
+       "line": "9.5 per game, 57 total",
        "position": "Forward",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Yant_Orion.jpg?width=200&quality=90"
@@ -4022,34 +4018,34 @@
        "label": "Assists",
        "name": "Orion Yant",
        "jersey": "13",
-       "gp": "5",
-       "total": "15",
-       "avg": "3.0",
-       "line": "3.0 per game, 15 total",
+       "gp": "6",
+       "total": "20",
+       "avg": "3.3",
+       "line": "3.3 per game, 20 total",
        "position": "Forward",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Yant_Orion.jpg?width=200&quality=90"
       },
       {
        "label": "Steals",
-       "name": "Orion Yant",
-       "jersey": "13",
-       "gp": "5",
+       "name": "Avery Sanchez",
+       "jersey": "1",
+       "gp": "6",
        "total": "7",
-       "avg": "1.4",
-       "line": "1.4 per game, 7 total",
-       "position": "Forward",
-       "year": "Junior",
-       "headshot": "https://athletics.hope.edu/images/2026/11/3/Yant_Orion.jpg?width=200&quality=90"
+       "avg": "1.2",
+       "line": "1.2 per game, 7 total",
+       "position": "Guard",
+       "year": "Sophomore",
+       "headshot": "https://athletics.hope.edu/images/2026/11/3/Sanchez_Avery.jpg?width=200&quality=90"
       },
       {
        "label": "Blocks",
        "name": "Orion Yant",
        "jersey": "13",
-       "gp": "5",
-       "total": "9",
-       "avg": "1.8",
-       "line": "1.8 per game, 9 total",
+       "gp": "6",
+       "total": "10",
+       "avg": "1.7",
+       "line": "1.7 per game, 10 total",
        "position": "Forward",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Yant_Orion.jpg?width=200&quality=90"
@@ -4057,16 +4053,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 5,
-     "wins": 3,
+     "played": 6,
+     "wins": 4,
      "losses": 2,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 374,
-     "pa": 327,
-     "record": "3-2",
+     "pf": 451,
+     "pa": 381,
+     "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T18:41:56-06:00"
+     "fetched": "2026-12-05T19:13:39-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4907,7 +4903,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T18:41:56-06:00"
+     "fetched": "2026-12-05T19:13:39-06:00"
     },
     "olivet": {
      "games": [
@@ -5756,7 +5752,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T18:41:56-06:00"
+     "fetched": "2026-12-05T19:13:39-06:00"
     },
     "trine": {
      "games": [
@@ -6536,7 +6532,7 @@
      "pa": 529,
      "record": "3-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T18:41:56-06:00"
+     "fetched": "2026-12-05T19:13:39-06:00"
     }
    },
    "poll": {
@@ -8137,7 +8133,7 @@
      "pa": 546,
      "record": "3-5",
      "conf_record": "1-1",
-     "fetched": "2026-12-05T18:41:56-06:00"
+     "fetched": "2026-12-05T19:13:39-06:00"
     },
     "albion": {
      "games": [
@@ -8325,7 +8321,8 @@
        "pa": 28,
        "status": "",
        "links": {
-        "boxscore": "https://gobrits.com/sports/womens-basketball/stats/2026-27/olivet/boxscore/7950"
+        "boxscore": "https://gobrits.com/sports/womens-basketball/stats/2026-27/olivet/boxscore/7950",
+        "recap": "https://gobrits.com/news/2026/12/5/womens-basketball-brits-blow-past-comets-in-67-28-victory.aspx"
        },
        "live_feed": null
       },
@@ -8915,7 +8912,7 @@
      "pa": 372,
      "record": "5-2",
      "conf_record": "1-1",
-     "fetched": "2026-12-05T18:41:56-06:00"
+     "fetched": "2026-12-05T19:13:39-06:00"
     },
     "alma": {
      "games": [
@@ -9742,7 +9739,7 @@
      "pa": 496,
      "record": "6-2",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T18:41:56-06:00"
+     "fetched": "2026-12-05T19:13:39-06:00"
     },
     "calvin": {
      "games": [
@@ -10531,7 +10528,7 @@
      "pa": 462,
      "record": "5-4",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T18:41:56-06:00"
+     "fetched": "2026-12-05T19:13:39-06:00"
     },
     "hope": {
      "games": [
@@ -11351,7 +11348,7 @@
      "pa": 473,
      "record": "8-0",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T18:41:56-06:00"
+     "fetched": "2026-12-05T19:13:39-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12165,7 +12162,7 @@
      "pa": 352,
      "record": "1-4",
      "conf_record": "1-1",
-     "fetched": "2026-12-05T18:41:56-06:00"
+     "fetched": "2026-12-05T19:13:39-06:00"
     },
     "olivet": {
      "games": [
@@ -12992,7 +12989,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-05T18:41:56-06:00"
+     "fetched": "2026-12-05T19:13:39-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13862,7 +13859,7 @@
      "pa": 433,
      "record": "4-3",
      "conf_record": "0-2",
-     "fetched": "2026-12-05T18:41:56-06:00"
+     "fetched": "2026-12-05T19:13:39-06:00"
     },
     "trine": {
      "games": [
@@ -14657,7 +14654,7 @@
      "pa": 290,
      "record": "5-1",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T18:41:56-06:00"
+     "fetched": "2026-12-05T19:13:39-06:00"
     }
    },
    "poll": {
