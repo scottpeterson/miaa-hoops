@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T21:28:48-06:00",
+ "fetched_at": "2026-12-06T07:10:40-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -1476,7 +1476,7 @@
    "roster": {
     "url": "https://www.olivetcomets.com/sports/wbkb/2026-27/roster",
     "season": "2026-27",
-    "players": 19,
+    "players": 18,
     "current": true
    },
    "leaders": [
