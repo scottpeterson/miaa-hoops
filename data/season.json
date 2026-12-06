@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T20:48:50-06:00",
+ "fetched_at": "2026-12-05T20:55:37-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -820,7 +820,7 @@
      "pa": 547,
      "record": "1-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T20:48:50-06:00"
+     "fetched": "2026-12-05T20:55:37-06:00"
     },
     "albion": {
      "games": [
@@ -1035,7 +1035,8 @@
        "pa": 72,
        "status": "",
        "links": {
-        "boxscore": "https://gobrits.com/sports/mens-basketball/stats/2026-27/case-western-reserve/boxscore/7893"
+        "boxscore": "https://gobrits.com/sports/mens-basketball/stats/2026-27/case-western-reserve/boxscore/7893",
+        "recap": "https://gobrits.com/news/2026/12/5/mens-basketball-late-spartan-surge-pushes-them-past-brits.aspx"
        },
        "live_feed": null
       },
@@ -1606,7 +1607,7 @@
      "pa": 621,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T20:48:50-06:00"
+     "fetched": "2026-12-05T20:55:37-06:00"
     },
     "alma": {
      "games": [
@@ -2444,7 +2445,7 @@
      "pa": 604,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T20:48:50-06:00"
+     "fetched": "2026-12-05T20:55:37-06:00"
     },
     "calvin": {
      "games": [
@@ -3233,7 +3234,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T20:48:50-06:00"
+     "fetched": "2026-12-05T20:55:37-06:00"
     },
     "hope": {
      "games": [
@@ -3394,6 +3395,7 @@
        "pa": 54,
        "status": "",
        "links": {
+        "recap": "https://athletics.hope.edu/news/2026/12/5/mens-basketball-unbelievable-post-play-launches-mens-basketball-past-wisconsin-platteville.aspx",
         "boxscore": "https://athletics.hope.edu/sports/mens-basketball/stats/2026-27/university-of-wisconsin-platteville/boxscore/18644"
        },
        "live_feed": null
@@ -4064,7 +4066,7 @@
      "pa": 381,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T20:48:50-06:00"
+     "fetched": "2026-12-05T20:55:37-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4905,7 +4907,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T20:48:50-06:00"
+     "fetched": "2026-12-05T20:55:37-06:00"
     },
     "olivet": {
      "games": [
@@ -5754,7 +5756,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T20:48:50-06:00"
+     "fetched": "2026-12-05T20:55:37-06:00"
     },
     "trine": {
      "games": [
@@ -6534,7 +6536,7 @@
      "pa": 529,
      "record": "3-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-05T20:48:50-06:00"
+     "fetched": "2026-12-05T20:55:37-06:00"
     }
    },
    "poll": {
@@ -8135,7 +8137,7 @@
      "pa": 546,
      "record": "3-5",
      "conf_record": "1-1",
-     "fetched": "2026-12-05T20:48:50-06:00"
+     "fetched": "2026-12-05T20:55:37-06:00"
     },
     "albion": {
      "games": [
@@ -8914,7 +8916,7 @@
      "pa": 372,
      "record": "5-2",
      "conf_record": "1-1",
-     "fetched": "2026-12-05T20:48:50-06:00"
+     "fetched": "2026-12-05T20:55:37-06:00"
     },
     "alma": {
      "games": [
@@ -9741,7 +9743,7 @@
      "pa": 496,
      "record": "6-2",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T20:48:50-06:00"
+     "fetched": "2026-12-05T20:55:37-06:00"
     },
     "calvin": {
      "games": [
@@ -10530,7 +10532,7 @@
      "pa": 462,
      "record": "5-4",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T20:48:50-06:00"
+     "fetched": "2026-12-05T20:55:37-06:00"
     },
     "hope": {
      "games": [
@@ -11351,7 +11353,7 @@
      "pa": 473,
      "record": "8-0",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T20:48:50-06:00"
+     "fetched": "2026-12-05T20:55:37-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12165,7 +12167,7 @@
      "pa": 352,
      "record": "1-4",
      "conf_record": "1-1",
-     "fetched": "2026-12-05T20:48:50-06:00"
+     "fetched": "2026-12-05T20:55:37-06:00"
     },
     "olivet": {
      "games": [
@@ -12992,7 +12994,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-05T20:48:50-06:00"
+     "fetched": "2026-12-05T20:55:37-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13862,7 +13864,7 @@
      "pa": 433,
      "record": "4-3",
      "conf_record": "0-2",
-     "fetched": "2026-12-05T20:48:50-06:00"
+     "fetched": "2026-12-05T20:55:37-06:00"
     },
     "trine": {
      "games": [
@@ -14657,7 +14659,7 @@
      "pa": 290,
      "record": "5-1",
      "conf_record": "1-0",
-     "fetched": "2026-12-05T20:48:50-06:00"
+     "fetched": "2026-12-05T20:55:37-06:00"
     }
    },
    "poll": {
