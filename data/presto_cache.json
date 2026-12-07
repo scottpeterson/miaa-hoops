@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T07:51:29-06:00",
+ "fetched_at": "2026-12-07T13:43:59-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -254,7 +254,7 @@
      "date": "2026-12-19T16:00:00Z",
      "time_tbd": false,
      "home": true,
-     "neutral": true,
+     "neutral": false,
      "opponent": {
       "name": "Buffalo State (N.Y.)",
       "short": "Buffalo State (N.Y.)",
@@ -281,7 +281,7 @@
      "date": "2026-12-20T18:00:00Z",
      "time_tbd": false,
      "home": true,
-     "neutral": true,
+     "neutral": false,
      "opponent": {
       "name": "Saint John's (Minn.)",
       "short": "Saint John's (Minn.)",
@@ -307,7 +307,7 @@
      "date": "2026-12-30T22:00:00Z",
      "time_tbd": false,
      "home": true,
-     "neutral": true,
+     "neutral": false,
      "opponent": {
       "name": "North Park (Ill.)",
       "short": "North Park (Ill.)",
@@ -854,7 +854,7 @@
      "date": "2026-11-14T17:00:00Z",
      "time_tbd": true,
      "home": true,
-     "neutral": true,
+     "neutral": false,
      "opponent": {
       "name": "Elmhurst (Ill.)",
       "short": "Elmhurst (Ill.)",
@@ -935,7 +935,7 @@
      "date": "2026-11-29T17:00:00Z",
      "time_tbd": true,
      "home": true,
-     "neutral": true,
+     "neutral": false,
      "opponent": {
       "name": "Simpson (Iowa)",
       "short": "Simpson (Iowa)",
