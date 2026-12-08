@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T17:41:33-06:00",
+ "fetched_at": "2026-12-07T18:13:15-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -254,7 +254,7 @@
      "date": "2026-12-19T16:00:00Z",
      "time_tbd": false,
      "home": true,
-     "neutral": false,
+     "neutral": true,
      "opponent": {
       "name": "Buffalo State (N.Y.)",
       "short": "Buffalo State (N.Y.)",
@@ -281,7 +281,7 @@
      "date": "2026-12-20T18:00:00Z",
      "time_tbd": false,
      "home": true,
-     "neutral": false,
+     "neutral": true,
      "opponent": {
       "name": "Saint John's (Minn.)",
       "short": "Saint John's (Minn.)",
@@ -307,7 +307,7 @@
      "date": "2026-12-30T22:00:00Z",
      "time_tbd": false,
      "home": true,
-     "neutral": false,
+     "neutral": true,
      "opponent": {
       "name": "North Park (Ill.)",
       "short": "North Park (Ill.)",
@@ -854,7 +854,7 @@
      "date": "2026-11-14T17:00:00Z",
      "time_tbd": true,
      "home": true,
-     "neutral": false,
+     "neutral": true,
      "opponent": {
       "name": "Elmhurst (Ill.)",
       "short": "Elmhurst (Ill.)",
@@ -935,7 +935,7 @@
      "date": "2026-11-29T17:00:00Z",
      "time_tbd": true,
      "home": true,
-     "neutral": false,
+     "neutral": true,
      "opponent": {
       "name": "Simpson (Iowa)",
       "short": "Simpson (Iowa)",
@@ -1555,7 +1555,14 @@
       "headshot": "https://www.olivetcomets.com/sports/wbkb/2026-27/photos/0001/hs_Hannah_Ralko.jpg?max_height=576&max_width=576&crop=1"
      }
     ],
-    []
+    [
+     {
+      "name": "Hadijah Namyalo",
+      "reason": "not on the 2026-27 roster",
+      "line": "0.0 points per game",
+      "year": null
+     }
+    ]
    ]
   }
  }
