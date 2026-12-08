@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T17:43:27-06:00",
+ "fetched_at": "2026-12-07T18:15:01-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -820,7 +820,7 @@
      "pa": 547,
      "record": "1-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-07T17:43:27-06:00"
+     "fetched": "2026-12-07T18:15:01-06:00"
     },
     "albion": {
      "games": [
@@ -1607,7 +1607,7 @@
      "pa": 621,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-07T17:43:27-06:00"
+     "fetched": "2026-12-07T18:15:01-06:00"
     },
     "alma": {
      "games": [
@@ -2445,7 +2445,7 @@
      "pa": 604,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-07T17:43:27-06:00"
+     "fetched": "2026-12-07T18:15:01-06:00"
     },
     "calvin": {
      "games": [
@@ -3234,7 +3234,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-07T17:43:27-06:00"
+     "fetched": "2026-12-07T18:15:01-06:00"
     },
     "hope": {
      "games": [
@@ -4066,7 +4066,7 @@
      "pa": 381,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-07T17:43:27-06:00"
+     "fetched": "2026-12-07T18:15:01-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4907,7 +4907,7 @@
      "pa": 307,
      "record": "2-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-07T17:43:27-06:00"
+     "fetched": "2026-12-07T18:15:01-06:00"
     },
     "olivet": {
      "games": [
@@ -5165,7 +5165,7 @@
        "date": "2026-12-19T16:00:00Z",
        "time_tbd": false,
        "home": true,
-       "neutral": false,
+       "neutral": true,
        "opponent": {
         "name": "Buffalo State (N.Y.)",
         "short": "Buffalo State (N.Y.)",
@@ -5173,7 +5173,7 @@
         "slug": null
        },
        "conference": false,
-       "location": "Olivet, Mich., Cutler Event Center",
+       "location": "",
        "note": "",
        "state": "pre",
        "result": null,
@@ -5195,7 +5195,7 @@
        "date": "2026-12-20T18:00:00Z",
        "time_tbd": false,
        "home": true,
-       "neutral": false,
+       "neutral": true,
        "opponent": {
         "name": "Saint John's (Minn.)",
         "short": "Saint John's (Minn.)",
@@ -5203,7 +5203,7 @@
         "slug": null
        },
        "conference": false,
-       "location": "Olivet, Mich., Cutler Event Center",
+       "location": "",
        "note": "",
        "state": "pre",
        "result": null,
@@ -5224,7 +5224,7 @@
        "date": "2026-12-30T22:00:00Z",
        "time_tbd": false,
        "home": true,
-       "neutral": false,
+       "neutral": true,
        "opponent": {
         "name": "North Park (Ill.)",
         "short": "North Park (Ill.)",
@@ -5232,7 +5232,7 @@
         "slug": null
        },
        "conference": false,
-       "location": "Olivet, Mich., Cutler Event Center",
+       "location": "",
        "note": "",
        "state": "pre",
        "result": null,
@@ -5759,7 +5759,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-07T17:43:27-06:00"
+     "fetched": "2026-12-07T18:15:01-06:00"
     },
     "trine": {
      "games": [
@@ -6553,7 +6553,7 @@
      "pa": 529,
      "record": "3-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-07T17:43:27-06:00"
+     "fetched": "2026-12-07T18:15:01-06:00"
     }
    },
    "poll": {
@@ -8154,7 +8154,7 @@
      "pa": 546,
      "record": "3-5",
      "conf_record": "1-1",
-     "fetched": "2026-12-07T17:43:27-06:00"
+     "fetched": "2026-12-07T18:15:01-06:00"
     },
     "albion": {
      "games": [
@@ -8933,7 +8933,7 @@
      "pa": 372,
      "record": "5-2",
      "conf_record": "1-1",
-     "fetched": "2026-12-07T17:43:27-06:00"
+     "fetched": "2026-12-07T18:15:01-06:00"
     },
     "alma": {
      "games": [
@@ -9761,7 +9761,7 @@
      "pa": 496,
      "record": "6-2",
      "conf_record": "1-0",
-     "fetched": "2026-12-07T17:43:27-06:00"
+     "fetched": "2026-12-07T18:15:01-06:00"
     },
     "calvin": {
      "games": [
@@ -10550,7 +10550,7 @@
      "pa": 462,
      "record": "5-4",
      "conf_record": "1-0",
-     "fetched": "2026-12-07T17:43:27-06:00"
+     "fetched": "2026-12-07T18:15:01-06:00"
     },
     "hope": {
      "games": [
@@ -11371,7 +11371,7 @@
      "pa": 473,
      "record": "8-0",
      "conf_record": "1-0",
-     "fetched": "2026-12-07T17:43:27-06:00"
+     "fetched": "2026-12-07T18:15:01-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12185,7 +12185,7 @@
      "pa": 352,
      "record": "1-4",
      "conf_record": "1-1",
-     "fetched": "2026-12-07T17:43:27-06:00"
+     "fetched": "2026-12-07T18:15:01-06:00"
     },
     "olivet": {
      "games": [
@@ -12250,7 +12250,7 @@
        "date": "2026-11-14T17:00:00Z",
        "time_tbd": true,
        "home": true,
-       "neutral": false,
+       "neutral": true,
        "opponent": {
         "name": "Elmhurst (Ill.)",
         "short": "Elmhurst (Ill.)",
@@ -12258,7 +12258,7 @@
         "slug": null
        },
        "conference": false,
-       "location": "Olivet, Mich., Cutler Event Center",
+       "location": "",
        "note": "",
        "state": "post",
        "result": "L",
@@ -12331,7 +12331,7 @@
        "date": "2026-11-29T17:00:00Z",
        "time_tbd": true,
        "home": true,
-       "neutral": false,
+       "neutral": true,
        "opponent": {
         "name": "Simpson (Iowa)",
         "short": "Simpson (Iowa)",
@@ -12339,7 +12339,7 @@
         "slug": null
        },
        "conference": false,
-       "location": "Olivet, Mich., Cutler Event Center",
+       "location": "",
        "note": "",
        "state": "post",
        "result": "L",
@@ -13012,7 +13012,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-07T17:43:27-06:00"
+     "fetched": "2026-12-07T18:15:01-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13882,7 +13882,7 @@
      "pa": 433,
      "record": "4-3",
      "conf_record": "0-2",
-     "fetched": "2026-12-07T17:43:27-06:00"
+     "fetched": "2026-12-07T18:15:01-06:00"
     },
     "trine": {
      "games": [
@@ -14677,7 +14677,7 @@
      "pa": 290,
      "record": "5-1",
      "conf_record": "1-0",
-     "fetched": "2026-12-07T17:43:27-06:00"
+     "fetched": "2026-12-07T18:15:01-06:00"
     }
    },
    "poll": {
