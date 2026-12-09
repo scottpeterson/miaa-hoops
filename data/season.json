@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T19:19:18-06:00",
+ "fetched_at": "2026-12-08T19:50:59-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -820,7 +820,7 @@
      "pa": 547,
      "record": "1-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-08T19:19:18-06:00"
+     "fetched": "2026-12-08T19:50:59-06:00"
     },
     "albion": {
      "games": [
@@ -1607,7 +1607,7 @@
      "pa": 621,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-08T19:19:18-06:00"
+     "fetched": "2026-12-08T19:50:59-06:00"
     },
     "alma": {
      "games": [
@@ -2445,7 +2445,7 @@
      "pa": 604,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-08T19:19:18-06:00"
+     "fetched": "2026-12-08T19:50:59-06:00"
     },
     "calvin": {
      "games": [
@@ -3234,7 +3234,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-08T19:19:18-06:00"
+     "fetched": "2026-12-08T19:50:59-06:00"
     },
     "hope": {
      "games": [
@@ -4066,7 +4066,7 @@
      "pa": 381,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-08T19:19:18-06:00"
+     "fetched": "2026-12-08T19:50:59-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4218,19 +4218,16 @@
        "conference": false,
        "location": "Crawfordsville, IN",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 48,
+       "pa": 69,
        "status": "",
        "links": {
-        "video": "https://sports.wabash.edu/sports/2021/10/28/wabash-college-video-network.aspx",
-        "live_stats": "https://www.statbroadcast.com/events/statbroadcast.php?gid=waba"
+        "boxscore": "https://hornets.kzoo.edu/sports/mens-basketball/stats/2026-27/wabash/boxscore/7118",
+        "recap": "https://hornets.kzoo.edu/news/2026/12/8/mens-basketball-drops-road-game-at-wabash.aspx"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/kalamazoo/mbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "kalamazoo-mbb-7119",
@@ -4827,34 +4824,34 @@
        "label": "Points",
        "name": "Jordan Harrison",
        "jersey": "1",
-       "gp": "4",
-       "total": "85",
-       "avg": "21.3",
-       "line": "21.3 per game, 85 total",
+       "gp": "5",
+       "total": "90",
+       "avg": "18.0",
+       "line": "18.0 per game, 90 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Harrison__Jordan_CMoss261012-4B3A7429.png?width=200&quality=90"
       },
       {
        "label": "Points",
-       "name": "Marvin Moore",
-       "jersey": "0",
+       "name": "Dylan Gross",
+       "jersey": "2",
        "gp": "4",
-       "total": "36",
-       "avg": "9.0",
-       "line": "9.0 per game, 36 total",
+       "total": "45",
+       "avg": "11.3",
+       "line": "11.3 per game, 45 total",
        "position": "G",
        "year": "First-year",
-       "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Moore__Marvin_CMoss261012-4B3A7415.png?width=200&quality=90"
+       "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Gross__Dylan_CMoss261012-4B3A7413.png?width=200&quality=90"
       },
       {
        "label": "Rebounds",
        "name": "Jordan Harrison",
        "jersey": "1",
-       "gp": "4",
+       "gp": "5",
        "total": "19",
-       "avg": "4.8",
-       "line": "4.8 per game, 19 total",
+       "avg": "3.8",
+       "line": "3.8 per game, 19 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Harrison__Jordan_CMoss261012-4B3A7429.png?width=200&quality=90"
@@ -4863,34 +4860,34 @@
        "label": "Assists",
        "name": "Nelson Sompa",
        "jersey": "3",
-       "gp": "4",
+       "gp": "5",
        "total": "15",
-       "avg": "3.8",
-       "line": "3.8 per game, 15 total",
+       "avg": "3.0",
+       "line": "3.0 per game, 15 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Sompa__Nelson_CMoss261012-4B3A7426.png?width=200&quality=90"
       },
       {
        "label": "Steals",
-       "name": "Jordan Harrison",
-       "jersey": "1",
-       "gp": "4",
-       "total": "8",
+       "name": "Nelson Sompa",
+       "jersey": "3",
+       "gp": "5",
+       "total": "10",
        "avg": "2.0",
-       "line": "2.0 per game, 8 total",
+       "line": "2.0 per game, 10 total",
        "position": "G",
-       "year": "First-year",
-       "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Harrison__Jordan_CMoss261012-4B3A7429.png?width=200&quality=90"
+       "year": "Junior",
+       "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Sompa__Nelson_CMoss261012-4B3A7426.png?width=200&quality=90"
       },
       {
        "label": "Blocks",
        "name": "Marvin Moore",
        "jersey": "0",
-       "gp": "4",
-       "total": "2",
-       "avg": "0.5",
-       "line": "0.5 per game, 2 total",
+       "gp": "5",
+       "total": "3",
+       "avg": "0.6",
+       "line": "0.6 per game, 3 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Moore__Marvin_CMoss261012-4B3A7415.png?width=200&quality=90"
@@ -4898,16 +4895,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 4,
+     "played": 5,
      "wins": 2,
-     "losses": 2,
+     "losses": 3,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 320,
-     "pa": 307,
-     "record": "2-2",
+     "pf": 368,
+     "pa": 376,
+     "record": "2-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-08T19:19:18-06:00"
+     "fetched": "2026-12-08T19:50:59-06:00"
     },
     "olivet": {
      "games": [
@@ -5759,7 +5756,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-08T19:19:18-06:00"
+     "fetched": "2026-12-08T19:50:59-06:00"
     },
     "trine": {
      "games": [
@@ -6553,7 +6550,7 @@
      "pa": 529,
      "record": "3-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-08T19:19:18-06:00"
+     "fetched": "2026-12-08T19:50:59-06:00"
     }
    },
    "poll": {
@@ -8154,7 +8151,7 @@
      "pa": 546,
      "record": "3-5",
      "conf_record": "1-1",
-     "fetched": "2026-12-08T19:19:18-06:00"
+     "fetched": "2026-12-08T19:50:59-06:00"
     },
     "albion": {
      "games": [
@@ -8933,7 +8930,7 @@
      "pa": 372,
      "record": "5-2",
      "conf_record": "1-1",
-     "fetched": "2026-12-08T19:19:18-06:00"
+     "fetched": "2026-12-08T19:50:59-06:00"
     },
     "alma": {
      "games": [
@@ -9761,7 +9758,7 @@
      "pa": 496,
      "record": "6-2",
      "conf_record": "1-0",
-     "fetched": "2026-12-08T19:19:18-06:00"
+     "fetched": "2026-12-08T19:50:59-06:00"
     },
     "calvin": {
      "games": [
@@ -10550,7 +10547,7 @@
      "pa": 462,
      "record": "5-4",
      "conf_record": "1-0",
-     "fetched": "2026-12-08T19:19:18-06:00"
+     "fetched": "2026-12-08T19:50:59-06:00"
     },
     "hope": {
      "games": [
@@ -11371,7 +11368,7 @@
      "pa": 473,
      "record": "8-0",
      "conf_record": "1-0",
-     "fetched": "2026-12-08T19:19:18-06:00"
+     "fetched": "2026-12-08T19:50:59-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12185,7 +12182,7 @@
      "pa": 352,
      "record": "1-4",
      "conf_record": "1-1",
-     "fetched": "2026-12-08T19:19:18-06:00"
+     "fetched": "2026-12-08T19:50:59-06:00"
     },
     "olivet": {
      "games": [
@@ -13012,7 +13009,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-08T19:19:18-06:00"
+     "fetched": "2026-12-08T19:50:59-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13882,7 +13879,7 @@
      "pa": 433,
      "record": "4-3",
      "conf_record": "0-2",
-     "fetched": "2026-12-08T19:19:18-06:00"
+     "fetched": "2026-12-08T19:50:59-06:00"
     },
     "trine": {
      "games": [
@@ -14683,7 +14680,7 @@
      "pa": 290,
      "record": "5-1",
      "conf_record": "1-0",
-     "fetched": "2026-12-08T19:19:18-06:00"
+     "fetched": "2026-12-08T19:50:59-06:00"
     }
    },
    "poll": {
@@ -14955,9 +14952,9 @@
       "median_record": "6-19"
      },
      "albion": {
-      "rank": 140,
+      "rank": 139,
       "npi": 51.149,
-      "rank_change": null,
+      "rank_change": 0,
       "bid": "AL-80",
       "record": "5-2 qualifying",
       "preseason_rank": 155,
@@ -14980,7 +14977,7 @@
      },
      "calvin": {
       "rank": 104,
-      "npi": 52.706,
+      "npi": 52.705,
       "rank_change": null,
       "bid": "AL-80",
       "record": "5-4 qualifying",
