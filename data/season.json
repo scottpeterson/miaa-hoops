@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T19:41:37-06:00",
+ "fetched_at": "2026-12-09T20:12:59-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -820,7 +820,7 @@
      "pa": 547,
      "record": "1-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-09T19:41:37-06:00"
+     "fetched": "2026-12-09T20:12:59-06:00"
     },
     "albion": {
      "games": [
@@ -1607,7 +1607,7 @@
      "pa": 621,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-09T19:41:37-06:00"
+     "fetched": "2026-12-09T20:12:59-06:00"
     },
     "alma": {
      "games": [
@@ -2445,7 +2445,7 @@
      "pa": 604,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-09T19:41:37-06:00"
+     "fetched": "2026-12-09T20:12:59-06:00"
     },
     "calvin": {
      "games": [
@@ -3234,7 +3234,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-09T19:41:37-06:00"
+     "fetched": "2026-12-09T20:12:59-06:00"
     },
     "hope": {
      "games": [
@@ -4066,7 +4066,7 @@
      "pa": 381,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-09T19:41:37-06:00"
+     "fetched": "2026-12-09T20:12:59-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4245,19 +4245,16 @@
        "conference": false,
        "location": "Richmond, IN",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "W",
+       "pf": 79,
+       "pa": 77,
        "status": "",
        "links": {
-        "video": "https://goearlham.com/sports/2022/4/20/live-video-homepage.aspx",
-        "live_stats": "https://goearlham.com/sidearmstats/mbball/summary"
+        "boxscore": "https://hornets.kzoo.edu/sports/mens-basketball/stats/2026-27/earlham/boxscore/7119",
+        "recap": "https://hornets.kzoo.edu/news/2026/12/9/mens-basketball-wins-in-comeback-fashion-at-earlham.aspx"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/earlham/mbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "kalamazoo-mbb-7120",
@@ -4824,10 +4821,10 @@
        "label": "Points",
        "name": "Jordan Harrison",
        "jersey": "1",
-       "gp": "5",
-       "total": "90",
-       "avg": "18.0",
-       "line": "18.0 per game, 90 total",
+       "gp": "6",
+       "total": "106",
+       "avg": "17.7",
+       "line": "17.7 per game, 106 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Harrison__Jordan_CMoss261012-4B3A7429.png?width=200&quality=90"
@@ -4836,10 +4833,10 @@
        "label": "Points",
        "name": "Dylan Gross",
        "jersey": "2",
-       "gp": "4",
-       "total": "45",
-       "avg": "11.3",
-       "line": "11.3 per game, 45 total",
+       "gp": "5",
+       "total": "56",
+       "avg": "11.2",
+       "line": "11.2 per game, 56 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Gross__Dylan_CMoss261012-4B3A7413.png?width=200&quality=90"
@@ -4848,10 +4845,10 @@
        "label": "Rebounds",
        "name": "Jordan Harrison",
        "jersey": "1",
-       "gp": "5",
-       "total": "19",
-       "avg": "3.8",
-       "line": "3.8 per game, 19 total",
+       "gp": "6",
+       "total": "24",
+       "avg": "4.0",
+       "line": "4.0 per game, 24 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Harrison__Jordan_CMoss261012-4B3A7429.png?width=200&quality=90"
@@ -4860,10 +4857,10 @@
        "label": "Assists",
        "name": "Nelson Sompa",
        "jersey": "3",
-       "gp": "5",
-       "total": "15",
+       "gp": "6",
+       "total": "18",
        "avg": "3.0",
-       "line": "3.0 per game, 15 total",
+       "line": "3.0 per game, 18 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Sompa__Nelson_CMoss261012-4B3A7426.png?width=200&quality=90"
@@ -4872,10 +4869,10 @@
        "label": "Steals",
        "name": "Nelson Sompa",
        "jersey": "3",
-       "gp": "5",
+       "gp": "6",
        "total": "10",
-       "avg": "2.0",
-       "line": "2.0 per game, 10 total",
+       "avg": "1.7",
+       "line": "1.7 per game, 10 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Sompa__Nelson_CMoss261012-4B3A7426.png?width=200&quality=90"
@@ -4884,10 +4881,10 @@
        "label": "Blocks",
        "name": "Marvin Moore",
        "jersey": "0",
-       "gp": "5",
+       "gp": "6",
        "total": "3",
-       "avg": "0.6",
-       "line": "0.6 per game, 3 total",
+       "avg": "0.5",
+       "line": "0.5 per game, 3 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Moore__Marvin_CMoss261012-4B3A7415.png?width=200&quality=90"
@@ -4895,16 +4892,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 5,
-     "wins": 2,
+     "played": 6,
+     "wins": 3,
      "losses": 3,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 368,
-     "pa": 376,
-     "record": "2-3",
+     "pf": 447,
+     "pa": 453,
+     "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-09T19:41:37-06:00"
+     "fetched": "2026-12-09T20:12:59-06:00"
     },
     "olivet": {
      "games": [
@@ -5756,7 +5753,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-09T19:41:37-06:00"
+     "fetched": "2026-12-09T20:12:59-06:00"
     },
     "trine": {
      "games": [
@@ -6550,7 +6547,7 @@
      "pa": 529,
      "record": "3-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-09T19:41:37-06:00"
+     "fetched": "2026-12-09T20:12:59-06:00"
     }
    },
    "poll": {
@@ -8151,7 +8148,7 @@
      "pa": 546,
      "record": "3-5",
      "conf_record": "1-1",
-     "fetched": "2026-12-09T19:41:37-06:00"
+     "fetched": "2026-12-09T20:12:59-06:00"
     },
     "albion": {
      "games": [
@@ -8930,7 +8927,7 @@
      "pa": 372,
      "record": "5-2",
      "conf_record": "1-1",
-     "fetched": "2026-12-09T19:41:37-06:00"
+     "fetched": "2026-12-09T20:12:59-06:00"
     },
     "alma": {
      "games": [
@@ -9758,7 +9755,7 @@
      "pa": 496,
      "record": "6-2",
      "conf_record": "1-0",
-     "fetched": "2026-12-09T19:41:37-06:00"
+     "fetched": "2026-12-09T20:12:59-06:00"
     },
     "calvin": {
      "games": [
@@ -10550,7 +10547,7 @@
      "pa": 462,
      "record": "5-4",
      "conf_record": "1-0",
-     "fetched": "2026-12-09T19:41:37-06:00"
+     "fetched": "2026-12-09T20:12:59-06:00"
     },
     "hope": {
      "games": [
@@ -10786,20 +10783,15 @@
        "conference": true,
        "location": "Holland, MI, DeVos Fieldhouse DeVette-VanWieren Court",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "W",
+       "pf": 87,
+       "pa": 53,
        "status": "",
        "links": {
-        "video": "https://youtube.com/hopeathletics",
-        "live_stats": "https://athletics.hope.edu/sidearmstats/wbball/summary",
-        "tickets": "http://hopecollege.vbotickets.com/event/womens_basketball_vs_kalamazoo/202416"
+        "boxscore": "https://athletics.hope.edu/sports/womens-basketball/stats/2026-27/kalamazoo-college/boxscore/18673"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/hopecollege/wbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "hope-wbb-18674",
@@ -11289,36 +11281,36 @@
      "players": [
       {
        "label": "Points",
-       "name": "Josie DeSmit",
-       "jersey": "11",
-       "gp": "8",
-       "total": "100",
-       "avg": "12.5",
-       "line": "12.5 per game, 100 total",
-       "position": "Guard",
-       "year": "Sophomore",
-       "headshot": "https://athletics.hope.edu/images/2026/11/3/DeSmit_Josie.jpg?width=200&quality=90"
-      },
-      {
-       "label": "Points",
        "name": "Anna Richards",
        "jersey": "10",
-       "gp": "8",
-       "total": "95",
-       "avg": "11.9",
-       "line": "11.9 per game, 95 total",
+       "gp": "9",
+       "total": "115",
+       "avg": "12.8",
+       "line": "12.8 per game, 115 total",
        "position": "Guard",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Richards_Anna.jpg?width=200&quality=90"
       },
       {
+       "label": "Points",
+       "name": "Josie DeSmit",
+       "jersey": "11",
+       "gp": "9",
+       "total": "114",
+       "avg": "12.7",
+       "line": "12.7 per game, 114 total",
+       "position": "Guard",
+       "year": "Sophomore",
+       "headshot": "https://athletics.hope.edu/images/2026/11/3/DeSmit_Josie.jpg?width=200&quality=90"
+      },
+      {
        "label": "Rebounds",
        "name": "Leah Richards",
        "jersey": "20",
-       "gp": "8",
-       "total": "67",
-       "avg": "8.4",
-       "line": "8.4 per game, 67 total",
+       "gp": "9",
+       "total": "70",
+       "avg": "7.8",
+       "line": "7.8 per game, 70 total",
        "position": "Forward/Center",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Richards_Leah.jpg?width=200&quality=90"
@@ -11327,10 +11319,10 @@
        "label": "Assists",
        "name": "Anna Richards",
        "jersey": "10",
-       "gp": "8",
-       "total": "24",
-       "avg": "3.0",
-       "line": "3.0 per game, 24 total",
+       "gp": "9",
+       "total": "30",
+       "avg": "3.3",
+       "line": "3.3 per game, 30 total",
        "position": "Guard",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Richards_Anna.jpg?width=200&quality=90"
@@ -11339,10 +11331,10 @@
        "label": "Steals",
        "name": "Leah Richards",
        "jersey": "20",
-       "gp": "8",
-       "total": "18",
-       "avg": "2.3",
-       "line": "2.3 per game, 18 total",
+       "gp": "9",
+       "total": "19",
+       "avg": "2.1",
+       "line": "2.1 per game, 19 total",
        "position": "Forward/Center",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Richards_Leah.jpg?width=200&quality=90"
@@ -11351,10 +11343,10 @@
        "label": "Blocks",
        "name": "Anna Richards",
        "jersey": "10",
-       "gp": "8",
-       "total": "5",
-       "avg": "0.6",
-       "line": "0.6 per game, 5 total",
+       "gp": "9",
+       "total": "6",
+       "avg": "0.7",
+       "line": "0.7 per game, 6 total",
        "position": "Guard",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Richards_Anna.jpg?width=200&quality=90"
@@ -11362,16 +11354,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 8,
-     "wins": 8,
+     "played": 9,
+     "wins": 9,
      "losses": 0,
-     "conf_wins": 1,
+     "conf_wins": 2,
      "conf_losses": 0,
-     "pf": 610,
-     "pa": 473,
-     "record": "8-0",
-     "conf_record": "1-0",
-     "fetched": "2026-12-09T19:41:37-06:00"
+     "pf": 697,
+     "pa": 526,
+     "record": "9-0",
+     "conf_record": "2-0",
+     "fetched": "2026-12-09T20:12:59-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -11531,7 +11523,10 @@
        "pf": 53,
        "pa": 87,
        "status": "",
-       "links": {},
+       "links": {
+        "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/hope/boxscore/6945",
+        "recap": "https://hornets.kzoo.edu/news/2026/12/9/womens-basketball-falls-at-2-hope.aspx"
+       },
        "live_feed": null
       },
       {
@@ -12099,10 +12094,10 @@
        "label": "Points",
        "name": "Elisabeth Wilks",
        "jersey": "4",
-       "gp": "5",
-       "total": "42",
-       "avg": "8.4",
-       "line": "8.4 per game, 42 total",
+       "gp": "6",
+       "total": "49",
+       "avg": "8.2",
+       "line": "8.2 per game, 49 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Wilks__Elisabeth_CMoss261012-4B3A8202.png?width=200&quality=90"
@@ -12111,10 +12106,10 @@
        "label": "Points",
        "name": "Sophia Moir",
        "jersey": "2",
-       "gp": "5",
-       "total": "33",
-       "avg": "6.6",
-       "line": "6.6 per game, 33 total",
+       "gp": "6",
+       "total": "36",
+       "avg": "6.0",
+       "line": "6.0 per game, 36 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Moir__Sophia_CMoss261012-4B3A8193.png?width=200&quality=90"
@@ -12123,10 +12118,10 @@
        "label": "Rebounds",
        "name": "Elisabeth Wilks",
        "jersey": "4",
-       "gp": "5",
-       "total": "29",
+       "gp": "6",
+       "total": "35",
        "avg": "5.8",
-       "line": "5.8 per game, 29 total",
+       "line": "5.8 per game, 35 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Wilks__Elisabeth_CMoss261012-4B3A8202.png?width=200&quality=90"
@@ -12135,10 +12130,10 @@
        "label": "Assists",
        "name": "Elisabeth Wilks",
        "jersey": "4",
-       "gp": "5",
-       "total": "20",
-       "avg": "4.0",
-       "line": "4.0 per game, 20 total",
+       "gp": "6",
+       "total": "22",
+       "avg": "3.7",
+       "line": "3.7 per game, 22 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Wilks__Elisabeth_CMoss261012-4B3A8202.png?width=200&quality=90"
@@ -12147,10 +12142,10 @@
        "label": "Steals",
        "name": "Sophia Moir",
        "jersey": "2",
-       "gp": "5",
-       "total": "10",
+       "gp": "6",
+       "total": "12",
        "avg": "2.0",
-       "line": "2.0 per game, 10 total",
+       "line": "2.0 per game, 12 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Moir__Sophia_CMoss261012-4B3A8193.png?width=200&quality=90"
@@ -12159,10 +12154,10 @@
        "label": "Blocks",
        "name": "Elisabeth Wilks",
        "jersey": "4",
-       "gp": "5",
-       "total": "3",
-       "avg": "0.6",
-       "line": "0.6 per game, 3 total",
+       "gp": "6",
+       "total": "4",
+       "avg": "0.7",
+       "line": "0.7 per game, 4 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Wilks__Elisabeth_CMoss261012-4B3A8202.png?width=200&quality=90"
@@ -12179,7 +12174,7 @@
      "pa": 439,
      "record": "1-5",
      "conf_record": "1-2",
-     "fetched": "2026-12-09T19:41:37-06:00"
+     "fetched": "2026-12-09T20:12:59-06:00"
     },
     "olivet": {
      "games": [
@@ -13006,7 +13001,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-09T19:41:37-06:00"
+     "fetched": "2026-12-09T20:12:59-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13876,7 +13871,7 @@
      "pa": 433,
      "record": "4-3",
      "conf_record": "0-2",
-     "fetched": "2026-12-09T19:41:37-06:00"
+     "fetched": "2026-12-09T20:12:59-06:00"
     },
     "trine": {
      "games": [
@@ -14677,7 +14672,7 @@
      "pa": 290,
      "record": "5-1",
      "conf_record": "1-0",
-     "fetched": "2026-12-09T19:41:37-06:00"
+     "fetched": "2026-12-09T20:12:59-06:00"
     }
    },
    "poll": {
