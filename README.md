@@ -27,6 +27,7 @@ python3 -m http.server 8000 --directory docs
 ## Rules the scripts follow
 
 - Games before Friday, November 6, 2026 are exhibitions. They appear in the schedule with an Exhibition tag and do not count in the records.
+- When a member plays at a non-member, the host's listing in Sidearm's hub feed sets the tipoff time and fills a missing watch link. The hub lists games from yesterday through tomorrow, so the correction appears within a day of the game. Hope's page listed its game at Whitman at 3:30 PM Pacific; Whitman's page and FloSports listed 4:00 (2026-12-11).
 - Games after February 21, 2027 are dropped. Some schools list placeholder rows for MIAA Tournament games.
 - A game between two members is a conference game when it falls in December, January, or February.
 - The roster link points at this season's roster when that roster page lists players. Otherwise it points at last season's roster and the card says so.

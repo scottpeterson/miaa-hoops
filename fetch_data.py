@@ -322,7 +322,7 @@ def sidearm_schedule(school, sport, cfg):
         links = {}
         for href, label in re.findall(r'<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', b, re.S):
             label_t = text(label).lower()
-            key = {"watch": "video", "video": "video", "live stats": "live_stats", "live stats (opens in new window)": "live_stats",
+            key = {"watch": "video", "video": "video", "flosports ($)": "video", "live stats": "live_stats", "live stats (opens in new window)": "live_stats",
                    "tickets": "tickets", "box score": "boxscore", "recap": "recap"}.get(label_t)
             if key and key not in links:
                 links[key] = absolute(href, base)
@@ -471,6 +471,44 @@ def hub_games():
     stamp = lambda d: d.isoformat().replace("+00:00", "Z")
     query = urllib.parse.urlencode({"start_date": stamp(start), "end_date": stamp(start + timedelta(days=3)), "livestats": 1})
     return [g for g in get(f"{HUB}?{query}", as_json=True).get("data") or [] if g.get("status") != "C"]
+
+
+def hub_host_listings(teams, sport, hub):
+    """Corrects road games at non-members from the host's own hub listing. Two schedule pages can disagree on a tipoff
+    time. Hope's page listed its game at Whitman at 3:30 PM Pacific, while Whitman's page and FloSports said 4:00
+    (2026-12-11). The host's listing wins, the same order tonightind3wbb.com uses. The listing also gives the video
+    link when the member's row has none. Members' own pages are read directly, so only non-member hosts apply.
+
+    A listing is the host's when its school is the home team. It matches a game when the sport agrees, its tipoff is
+    within 6 hours of the member's, the away side names the member, and the home side shares a word with the
+    opponent. Returns the number of tipoff times changed.
+    """
+    by_slug = {s["slug"]: s for s in SCHOOLS}
+    changed = 0
+    for slug, team in teams.items():
+        us = name_words(by_slug[slug]["name"])
+        for g in team["games"]:
+            if g["state"] == "post" or g["home"] or g["neutral"] or g["opponent"].get("slug") in MEMBERS[sport]:
+                continue
+            them = name_words(g["opponent"]["name"])
+            ours = datetime.fromisoformat(g["date"].replace("Z", "+00:00"))
+            for h in hub:
+                info, home, away = h.get("date_info") or {}, h.get("home_team") or {}, h.get("away_team") or {}
+                if (h.get("sport") or {}).get("shortname") != HUB_SPORT[sport] or h.get("school_id") != home.get("school_global_id"):
+                    continue
+                if not us <= name_words(away.get("name")) or not them & name_words(home.get("name")) or not info.get("datetime_utc"):
+                    continue
+                theirs = datetime.fromisoformat(info["datetime_utc"].replace("Z", "+00:00"))
+                if abs(theirs - ours) > timedelta(hours=6):
+                    continue
+                if not info.get("tbd") and theirs != ours:
+                    g["date"], g["time_tbd"] = info["datetime_utc"], False
+                    changed += 1
+                video = (h.get("media") or {}).get("video")
+                if video:
+                    g["links"].setdefault("video", video)
+                break
+    return changed
 
 
 def hub_feeds(teams, sport, hub):
@@ -1111,6 +1149,7 @@ def main():
         try:
             if hub is None:
                 hub = hub_games()
+            hub_host_listings(block["teams"], sport, hub)
             hub_feeds(block["teams"], sport, hub)
         except (urllib.error.URLError, TimeoutError, ValueError) as exc:
             out["errors"].append(f"Sidearm hub: {exc}")
