@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T17:43:37-06:00",
+ "fetched_at": "2026-12-11T17:47:31-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -820,7 +820,7 @@
      "pa": 547,
      "record": "1-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-11T17:43:37-06:00"
+     "fetched": "2026-12-11T17:47:31-06:00"
     },
     "albion": {
      "games": [
@@ -1607,7 +1607,7 @@
      "pa": 621,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-11T17:43:37-06:00"
+     "fetched": "2026-12-11T17:47:31-06:00"
     },
     "alma": {
      "games": [
@@ -1841,7 +1841,7 @@
         "slug": null
        },
        "conference": false,
-       "location": "Whitewater, Wisconsin, Kachel Gymnasium",
+       "location": "Whitewater, Wisconsin, Kachel Gymnasium, Kachel Gymnasium in Williams Center",
        "note": "",
        "state": "pre",
        "result": null,
@@ -2452,7 +2452,7 @@
      "pa": 604,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-11T17:43:37-06:00"
+     "fetched": "2026-12-11T17:47:31-06:00"
     },
     "calvin": {
      "games": [
@@ -3241,7 +3241,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-11T17:43:37-06:00"
+     "fetched": "2026-12-11T17:47:31-06:00"
     },
     "hope": {
      "games": [
@@ -3410,7 +3410,7 @@
       {
        "id": "hope-mbb-18645",
        "exhibition": false,
-       "date": "2026-12-11T23:30:00Z",
+       "date": "2026-12-12T00:00:00Z",
        "time_tbd": false,
        "home": false,
        "neutral": false,
@@ -3421,7 +3421,7 @@
         "slug": null
        },
        "conference": false,
-       "location": "Walla Walla, WA",
+       "location": "Walla Walla, WA, Sherwood Athletic Center",
        "note": "",
        "state": "pre",
        "result": null,
@@ -3429,6 +3429,7 @@
        "pa": null,
        "status": "",
        "links": {
+        "video": "https://www.flocollege.com/teams/6973437-whitman-mens-basketball",
         "live_stats": "https://whitmanblues.com/sidearmstats/mbball/summary",
         "tickets": "https://whitmanblues.com/sports/2024/7/3/box-office-and-ticketing.aspx"
        },
@@ -3451,7 +3452,7 @@
         "slug": null
        },
        "conference": false,
-       "location": "Spokane, WA",
+       "location": "Spokane, WA, Whitworth Fieldhouse",
        "note": "",
        "state": "pre",
        "result": null,
@@ -3459,6 +3460,7 @@
        "pa": null,
        "status": "",
        "links": {
+        "video": "https://go.flocollege.com/teams/whitworth-university?sp=conf-partner-k7p2&utm_medium=partner&utm_source=multiple&utm_content=school-landing-page&utm_term=whitworth-university",
         "live_stats": "https://whitworthpirates.com/sidearmstats/mbball/summary",
         "tickets": "https://whitworthpirates.com/sports/2021/10/25/hometown-ticketing.aspx?openTarget=system"
        },
@@ -4073,7 +4075,7 @@
      "pa": 381,
      "record": "4-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-11T17:43:37-06:00"
+     "fetched": "2026-12-11T17:47:31-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4908,7 +4910,7 @@
      "pa": 453,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-11T17:43:37-06:00"
+     "fetched": "2026-12-11T17:47:31-06:00"
     },
     "olivet": {
      "games": [
@@ -5760,7 +5762,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-11T17:43:37-06:00"
+     "fetched": "2026-12-11T17:47:31-06:00"
     },
     "trine": {
      "games": [
@@ -6554,7 +6556,7 @@
      "pa": 529,
      "record": "3-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-11T17:43:37-06:00"
+     "fetched": "2026-12-11T17:47:31-06:00"
     }
    },
    "poll": {
@@ -8155,7 +8157,7 @@
      "pa": 546,
      "record": "3-5",
      "conf_record": "1-1",
-     "fetched": "2026-12-11T17:43:37-06:00"
+     "fetched": "2026-12-11T17:47:31-06:00"
     },
     "albion": {
      "games": [
@@ -8934,7 +8936,7 @@
      "pa": 372,
      "record": "5-2",
      "conf_record": "1-1",
-     "fetched": "2026-12-11T17:43:37-06:00"
+     "fetched": "2026-12-11T17:47:31-06:00"
     },
     "alma": {
      "games": [
@@ -9762,7 +9764,7 @@
      "pa": 496,
      "record": "6-2",
      "conf_record": "1-0",
-     "fetched": "2026-12-11T17:43:37-06:00"
+     "fetched": "2026-12-11T17:47:31-06:00"
     },
     "calvin": {
      "games": [
@@ -10554,7 +10556,7 @@
      "pa": 462,
      "record": "5-4",
      "conf_record": "1-0",
-     "fetched": "2026-12-11T17:43:37-06:00"
+     "fetched": "2026-12-11T17:47:31-06:00"
     },
     "hope": {
      "games": [
@@ -11371,7 +11373,7 @@
      "pa": 526,
      "record": "9-0",
      "conf_record": "2-0",
-     "fetched": "2026-12-11T17:43:37-06:00"
+     "fetched": "2026-12-11T17:47:31-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12182,7 +12184,7 @@
      "pa": 439,
      "record": "1-5",
      "conf_record": "1-2",
-     "fetched": "2026-12-11T17:43:37-06:00"
+     "fetched": "2026-12-11T17:47:31-06:00"
     },
     "olivet": {
      "games": [
@@ -13009,7 +13011,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-11T17:43:37-06:00"
+     "fetched": "2026-12-11T17:47:31-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13879,7 +13881,7 @@
      "pa": 433,
      "record": "4-3",
      "conf_record": "0-2",
-     "fetched": "2026-12-11T17:43:37-06:00"
+     "fetched": "2026-12-11T17:47:31-06:00"
     },
     "trine": {
      "games": [
@@ -14680,7 +14682,7 @@
      "pa": 290,
      "record": "5-1",
      "conf_record": "1-0",
-     "fetched": "2026-12-11T17:43:37-06:00"
+     "fetched": "2026-12-11T17:47:31-06:00"
     }
    },
    "poll": {
