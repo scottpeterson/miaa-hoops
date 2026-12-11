@@ -477,7 +477,7 @@ def hub_host_listings(teams, sport, hub):
     """Corrects road games at non-members from the host's own hub listing. Two schedule pages can disagree on a tipoff
     time. Hope's page listed its game at Whitman at 3:30 PM Pacific, while Whitman's page and FloSports said 4:00
     (2026-12-11). The host's listing wins, the same order tonightind3wbb.com uses. The listing also gives the video
-    link when the member's row has none. Members' own pages are read directly, so only non-member hosts apply.
+    link when the member's row has none, and the gym (Sherwood Athletic Center) when the location lacks it. Members' own pages are read directly, so only non-member hosts apply.
 
     A listing is the host's when its school is the home team. It matches a game when the sport agrees, its tipoff is
     within 6 hours of the member's, the away side names the member, and the home side shares a word with the
@@ -507,6 +507,12 @@ def hub_host_listings(teams, sport, hub):
                 video = (h.get("media") or {}).get("video")
                 if video:
                     g["links"].setdefault("video", video)
+                place = h.get("location") or {}
+                if not g["location"]:
+                    g["location"] = (place.get("location") or "").strip()
+                facility = (place.get("facility") or "").strip()
+                if facility and facility.lower() not in g["location"].lower():
+                    g["location"] = f'{g["location"]}, {facility}' if g["location"] else facility
                 break
     return changed
 
