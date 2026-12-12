@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T15:27:03-06:00",
+ "fetched_at": "2026-12-12T16:00:13-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -845,7 +845,7 @@
      "pa": 547,
      "record": "1-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T15:27:03-06:00"
+     "fetched": "2026-12-12T16:00:13-06:00"
     },
     "albion": {
      "games": [
@@ -1670,7 +1670,7 @@
      "pa": 621,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T15:27:03-06:00"
+     "fetched": "2026-12-12T16:00:13-06:00"
     },
     "alma": {
      "games": [
@@ -1931,10 +1931,10 @@
        "line": {
         "favorite": "UW-Whitewater",
         "by": 14.5,
-        "total": 147.5,
+        "total": 147.0,
         "away": "Alma",
         "home": "UW-Whitewater",
-        "away_score": 67,
+        "away_score": 66,
         "home_score": 81,
         "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
        }
@@ -2549,7 +2549,7 @@
      "pa": 604,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T15:27:03-06:00"
+     "fetched": "2026-12-12T16:00:13-06:00"
     },
     "calvin": {
      "games": [
@@ -3377,7 +3377,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T15:27:03-06:00"
+     "fetched": "2026-12-12T16:00:13-06:00"
     },
     "hope": {
      "games": [
@@ -3609,11 +3609,11 @@
        },
        "line": {
         "favorite": "Hope",
-        "by": 13.5,
-        "total": 149.5,
+        "by": 15.5,
+        "total": 151.5,
         "away": "Hope",
         "home": "Whitworth",
-        "away_score": 82,
+        "away_score": 84,
         "home_score": 68,
         "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
        }
@@ -4243,7 +4243,7 @@
      "pa": 437,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T15:27:03-06:00"
+     "fetched": "2026-12-12T16:00:13-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -5118,7 +5118,7 @@
      "pa": 453,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T15:27:03-06:00"
+     "fetched": "2026-12-12T16:00:13-06:00"
     },
     "olivet": {
      "games": [
@@ -5384,7 +5384,7 @@
         "away": "Loras",
         "home": "Olivet",
         "away_score": 70,
-        "home_score": 80,
+        "home_score": 81,
         "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
        }
       },
@@ -6007,7 +6007,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T15:27:03-06:00"
+     "fetched": "2026-12-12T16:00:13-06:00"
     },
     "trine": {
      "games": [
@@ -6847,7 +6847,7 @@
      "pa": 529,
      "record": "3-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T15:27:03-06:00"
+     "fetched": "2026-12-12T16:00:13-06:00"
     }
    },
    "poll": {
@@ -8450,7 +8450,7 @@
      "pa": 621,
      "record": "3-6",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T15:27:03-06:00"
+     "fetched": "2026-12-12T16:00:13-06:00"
     },
     "albion": {
      "games": [
@@ -9244,7 +9244,7 @@
      "pa": 435,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T15:27:03-06:00"
+     "fetched": "2026-12-12T16:00:13-06:00"
     },
     "alma": {
      "games": [
@@ -10067,7 +10067,7 @@
      "pa": 574,
      "record": "6-3",
      "conf_record": "1-1",
-     "fetched": "2026-12-12T15:27:03-06:00"
+     "fetched": "2026-12-12T16:00:13-06:00"
     },
     "calvin": {
      "games": [
@@ -10870,7 +10870,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-12T15:27:03-06:00"
+     "fetched": "2026-12-12T16:00:13-06:00"
     },
     "hope": {
      "games": [
@@ -11689,7 +11689,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-12T15:27:03-06:00"
+     "fetched": "2026-12-12T16:00:13-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12512,7 +12512,7 @@
      "pa": 499,
      "record": "1-6",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T15:27:03-06:00"
+     "fetched": "2026-12-12T16:00:13-06:00"
     },
     "olivet": {
      "games": [
@@ -13341,7 +13341,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-12T15:27:03-06:00"
+     "fetched": "2026-12-12T16:00:13-06:00"
     },
     "saintmarys": {
      "games": [
@@ -14208,7 +14208,7 @@
      "pa": 505,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T15:27:03-06:00"
+     "fetched": "2026-12-12T16:00:13-06:00"
     },
     "trine": {
      "games": [
@@ -14977,9 +14977,9 @@
        "name": "Callie Nichols",
        "jersey": "3",
        "gp": "7",
-       "total": "20",
-       "avg": "2.9",
-       "line": "2.9 per game, 20 total",
+       "total": "21",
+       "avg": "3.0",
+       "line": "3.0 per game, 21 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://trinethunder.com/images/2026/11/12/Nichols__Callie.jpg?width=200&quality=90"
@@ -15020,7 +15020,7 @@
      "pa": 338,
      "record": "6-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-12T15:27:03-06:00"
+     "fetched": "2026-12-12T16:00:13-06:00"
     }
    },
    "poll": {
