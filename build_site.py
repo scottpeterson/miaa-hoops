@@ -278,6 +278,20 @@ def perspective(school, g, twin):
 
 # ---------------------------------------------------------------- sections
 
+def stale_pre(g):
+    """True for a game still marked "pre" after the page's live window has closed. The school played it without
+    posting a result, usually an exhibition (Kalamazoo at Western Michigan, 2026-11-05), so it is no longer anyone's
+    next game. The window matches inWindow() in the page script: 8 hours after tipoff, or through 3 a.m. Eastern
+    after a TBA game's date."""
+    return g["state"] == "pre" and NOW > live_window_end(g)
+
+
+def upcoming_games(team):
+    """The team's games in progress or still to play, in schedule order. The team card, the standings, and the
+    next-game cards all read "next" from this rule."""
+    return [g for g in team["games"] if g["state"] != "post" and not stale_pre(g)]
+
+
 def featured_games(sport):
     """One game per team: in progress, an upcoming game today (Eastern date), a final from today, the next game
     within 8 days, or the next game at all. A final from an earlier day never appears; the team's next game does."""
@@ -290,10 +304,7 @@ def featured_games(sport):
             continue
         for g in team["games"]:
             dt = parse(g["date"])
-            # A game still marked "pre" after the page's live window has closed was played without a posted
-            # result, usually an exhibition, so it is no longer anyone's next game. The window matches inWindow()
-            # in the page script: 8 hours after tipoff, or through 3 a.m. Eastern after a TBA game's date.
-            if g["state"] == "pre" and NOW > live_window_end(g):
+            if stale_pre(g):
                 continue
             if g["state"] == "in":
                 kind = "in"
@@ -362,6 +373,7 @@ def game_card(sport, school, g, twin, kind="pre"):
         if g["state"] == "post":
             opener += '<span class="chip">Not counted in the record</span>' 
     note = f'<dt>Note</dt><dd>{esc(g["note"])}</dd>' if g.get("note") else ""
+    line_row = line_text(g) if g["state"] in ("pre", "in") else ""
     return f'''<article class="game {status_class}" data-game="{esc(g["id"])}"{twin_attr} data-teams="{esc(team_slugs)}" data-date="{esc(g["date"])}"{' data-tbd="1"' if g.get("time_tbd") else ""} data-home="{1 if g["home"] else 0}" data-us="{esc(school["name"] + " " + school.get("full_name", ""))}" data-them="{esc(opp["name"] + " " + (opp.get("short") or ""))}"{feed_attrs}{progress_attr} style="--team:var(--c-{school["slug"]})">
 <header><img src="{esc(school["logo"])}" alt=""><div><div class="who">{my_rk}{esc(school["name"])} <span class="muted">{esc(mascot(school, sport))}</span></div><div class="what">{"vs" if g["home"] or g.get("neutral") else "at"} {rk}{esc(display_name(opp["name"]) if not opp.get("slug") else BY_SLUG[opp["slug"]]["name"] + " " + mascot(BY_SLUG[opp["slug"]], sport))}</div></div>{opp_img}</header>
 <div class="body">
@@ -370,10 +382,20 @@ def game_card(sport, school, g, twin, kind="pre"):
 <dl>
 <dt>Tipoff</dt><dd>{time_tag(g)} {countdown}</dd>
 <dt>Where</dt><dd>{esc(where)}{" · " + esc(g["location"]) if g.get("location") else ""}</dd>
-{links_row}{note}
+{line_row}{links_row}{note}
 </dl>
 <div class="chips">{conf}{opener}</div>
 </div></article>'''
+
+
+def line_text(g):
+    """The Line row of a game card: "Hope by 16.5, total 131 (D3 Datacast)". Empty when the game has no line."""
+    line = g.get("line")
+    if not line:
+        return ""
+    num = lambda v: f"{v:g}"
+    side = f'{esc(line["favorite"])} by {num(line["by"])}' if line.get("favorite") else "Even"
+    return f'<dt>Line</dt><dd>{side}, total {num(line["total"])} ({link(line["url"], "D3 Datacast")})</dd>'
 
 
 def progress(status, sport):
@@ -451,7 +473,7 @@ def npi_badges(sport, slug):
 
 def last_and_next(sport, team):
     played = [g for g in team["games"] if g["result"] and not g.get("exhibition")]
-    upcoming = [g for g in team["games"] if g["state"] != "post"]
+    upcoming = upcoming_games(team)
     parts = []
     if played:
         last = played[-1]
@@ -539,7 +561,7 @@ def standings_table(sport):
         poll_cell = f'#{r["rank"]}' if r else (f"RV ({rv})" if rv else "NR")
         npi_cell = f'#{n[s["slug"]]["rank"]}' if n.get(s["slug"], {}).get("rank") else "–"
         rating = n.get(s["slug"], {}).get("eff_rank" if sport == "mbb" else "preseason_rank")
-        upcoming = [g for g in t["games"] if g["state"] != "post"]
+        upcoming = upcoming_games(t)
         nxt = f'{opponent_label(upcoming[0], sport)}, {time_tag(upcoming[0])}' if upcoming else "Season over"
         margin = f'{t["pf"] - t["pa"]:+d}' if t["played"] else "–"
         rows.append(f'<tr data-teams="{s["slug"]}" data-keep="1">' + cells([

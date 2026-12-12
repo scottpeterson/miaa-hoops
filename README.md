@@ -27,7 +27,13 @@ python3 -m http.server 8000 --directory docs
 ## Rules the scripts follow
 
 - Games before Friday, November 6, 2026 are exhibitions. They appear in the schedule with an Exhibition tag and do not count in the records.
-- When a member plays at a non-member, the host's listing in Sidearm's hub feed sets the tipoff time and fills a missing watch link and gym name. The hub lists games from yesterday through tomorrow, so the correction appears within a day of the game. Hope's page listed its game at Whitman at 3:30 PM Pacific; Whitman's page and FloSports listed 4:00 (2026-12-11).
+- The host's listing sets the tipoff time, the gym, and a missing watch link for a road game. Two members' pages disagreed on 11 conference tipoffs on 2026-12-11; Hope's page listed its game at Whitman at 3:30 PM Pacific while Whitman and FloSports listed 4:00.
+  - At another member, the host's copy of the game wins (`cross_fill`).
+  - At a non-member, the host's listing in Sidearm's hub feed wins (`hub_host_listings`). The hub lists games from yesterday through tomorrow, so the correction appears within a day of the game. A non-Sidearm host is not corrected.
+- A member home row that lists only the city gets the gym from the member's other home rows in either sport (Trine's men's page lists "Angola, IN"; its women's page lists "Angola, IN, MTI Center").
+- A link label matches with or without a note in parentheses: "Watch ($)", "Watch (Paid)", "FloSports ($)".
+- A game still marked "pre" after its live window closed (a result never posted, such as Kalamazoo's Nov 5 exhibition) is never a team's next game, on the cards, the team card, or the standings.
+- Men's game cards for today show D3 Datacast's line and total from its score predictions tab (Google Sheet tab 788973009). Its Line column is from the away team's side; the card names the favorite. D3 Datacast publishes no women's predictions.
 - Games after February 21, 2027 are dropped. Some schools list placeholder rows for MIAA Tournament games.
 - A game between two members is a conference game when it falls in December, January, or February.
 - The roster link points at this season's roster when that roster page lists players. Otherwise it points at last season's roster and the card says so.
@@ -75,3 +81,7 @@ The card marks the result as an estimate.
 5. Run the Update site workflow once by hand to confirm it can push.
 
 Live at [www.themissingmiaahoopsdashboard.com](https://www.themissingmiaahoopsdashboard.com/).
+
+## D3hoops.com poll
+
+D3hoops.com answers every scripted read with an AWS WAF challenge, so `content/d3hoops_poll.json` supplies the poll. D3hoops.com publishes the Top 25 once a week, Sunday night or Monday. Each week, read both polls in Chrome (`/top25/men/` and `/top25/women/`) and write label, url, read_at, rows (rank, school with first-place votes, record, points, previous), and receiving_votes into the file. When the file predates the most recent Tuesday 00:00 Eastern, the fetch lists a warning in `errors`.

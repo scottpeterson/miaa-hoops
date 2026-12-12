@@ -12,6 +12,7 @@ Sources, all public and unauthenticated:
 Olivet runs PrestoSports instead of Sidearm, so it has its own parsers.
 """
 import csv
+from collections import Counter
 import html
 import io
 import json
@@ -48,7 +49,8 @@ TAG = re.compile(r"<[^>]+>")
 WARNINGS = []  # parser fallbacks worth a look; written to season.json["errors"] so the page footer shows them
 D3DATACAST_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vR1ycFpv6ciu3cCFcVptinzHtlVFaM4hmZpV0KZSmMCMlb9h39m3n4bByXz3i_SKuE0Me7tXmmhZHYT/pub?gid={gid}&single=true&output=csv"
 D3DATACAST = {
-    "mbb": {"npi_gid": "1357390615", "eff_gid": "201951160", "npi_url": "https://d3datacast.com/npi/mbb/", "eff_url": "https://d3datacast.com/efficiency-ratings/"},
+    "mbb": {"npi_gid": "1357390615", "eff_gid": "201951160", "npi_url": "https://d3datacast.com/npi/mbb/", "eff_url": "https://d3datacast.com/efficiency-ratings/",
+            "lines_gid": "788973009", "lines_url": "https://d3datacast.com/efficiency-ratings/score-predictions/"},
 }
 STATLAB = "https://thed3statlab.com"
 # Presto's CloudFront answers 405 to every GitHub runner and answers the Mac (Olivet's schedule, roster, and
@@ -202,8 +204,9 @@ def short_name(name):
 
 
 def strip_poll_marks(name):
-    """Drop the poll marks some schools print before an opponent: "#14/21 Baldwin Wallace", "RV/RV Calvin", "(RV) DePauw or (#20/RV) Illinois Wesleyan"."""
-    return re.sub(r"(^|\bor )\(?(?:#\d+|RV)(?:/(?:#?\d+|RV))*\)?\s+", r"\1", name or "").strip()
+    """Drop the poll marks some schools print before an opponent: "#14/21 Baldwin Wallace", "RV/RV Calvin",
+    "#RV/RV Ohio Wesleyan", "(RV) DePauw or (#20/RV) Illinois Wesleyan"."""
+    return re.sub(r"(^|\bor )\(?#?(?:\d+|RV)(?:/#?(?:\d+|RV))*\)?\s+", r"\1", name or "").strip()
 
 
 def game_record(school, sport, index, month_day, time_parts, home, neutral, opponent, opp_logo, location, links, result_text, note=""):
@@ -281,6 +284,13 @@ def game_blocks(page, start_pattern):
     return blocks
 
 
+def link_key(label, keys):
+    """The link type for a schedule link label, or None. Schools add a note in parentheses to a label: "Watch ($)",
+    "Watch (S)", "Watch (Paid)", "FloSports ($)", "Live Stats (opens in new window)". The label matches with or
+    without that note. Hope's "FloSports ($)" matched nothing until 2026-12-11, so its away games had no Watch link."""
+    return keys.get(label) or keys.get(re.sub(r"\s*\([^)]*\)\s*$", "", label))
+
+
 def sidearm_schedule(school, sport, cfg):
     page = get(cfg["schedule_url"])
     base = cfg["schedule_url"]
@@ -322,8 +332,8 @@ def sidearm_schedule(school, sport, cfg):
         links = {}
         for href, label in re.findall(r'<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', b, re.S):
             label_t = text(label).lower()
-            key = {"watch": "video", "video": "video", "flosports ($)": "video", "live stats": "live_stats", "live stats (opens in new window)": "live_stats",
-                   "tickets": "tickets", "box score": "boxscore", "recap": "recap"}.get(label_t)
+            key = link_key(label_t, {"watch": "video", "video": "video", "flosports": "video", "live stats": "live_stats",
+                                     "tickets": "tickets", "box score": "boxscore", "recap": "recap"})
             if key and key not in links:
                 links[key] = absolute(href, base)
         tourney = re.search(r'sidearm-schedule-game-tournament[^>]*>(.*?)</div>', b, re.S)
@@ -396,8 +406,8 @@ def presto_schedule(school, sport, cfg):
         links = {}
         for href, label in re.findall(r'<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', b, re.S):
             label_t = text(label).lower()
-            key = {"statview": "live_stats", "live stats": "live_stats", "watch": "video", "video": "video", "tickets": "tickets",
-                   "box score": "boxscore", "recap": "recap"}.get(label_t)
+            key = link_key(label_t, {"statview": "live_stats", "live stats": "live_stats", "watch": "video", "video": "video",
+                                     "flosports": "video", "tickets": "tickets", "box score": "boxscore", "recap": "recap"})
             if key and key not in links:
                 links[key] = absolute(href, base)
         g = game_record(school, sport, eid.group(1), month_day, time_parts, home, neutral, opponent, opp_logo, location, links, result_text)
@@ -464,12 +474,14 @@ def name_words(name):
 
 
 def hub_games():
-    """Every game a Sidearm school lists with a live stats link, yesterday through tomorrow, from the feed behind
-    sidearmstats.com/hub. The feed answers only for about that window. The list omits canceled games (status C).
+    """Every game a Sidearm school lists, yesterday through tomorrow, from the feed behind sidearmstats.com/hub. The
+    feed answers only for about that window. The list omits canceled games (status C). The query asks for all
+    listings, not only those with a live stats link (livestats=1), because hub_host_listings() reads the host's
+    tipoff and gym from listings without one: 1,419 basketball listings against 1,027 for 2026-12-11 to 12-13.
     """
     start = (now().astimezone(timezone.utc) - timedelta(days=1)).replace(hour=5, minute=0, second=0, microsecond=0)
     stamp = lambda d: d.isoformat().replace("+00:00", "Z")
-    query = urllib.parse.urlencode({"start_date": stamp(start), "end_date": stamp(start + timedelta(days=3)), "livestats": 1})
+    query = urllib.parse.urlencode({"start_date": stamp(start), "end_date": stamp(start + timedelta(days=3))})
     return [g for g in get(f"{HUB}?{query}", as_json=True).get("data") or [] if g.get("status") != "C"]
 
 
@@ -561,6 +573,30 @@ def attach_feeds(games, previous_games):
         g["live_feed"] = live_feed(g["links"].get("live_stats")) or (prev.get(g["id"]) or {}).get("live_feed")
 
 
+def eastern_day(g):
+    """The game's date in Eastern time, YYYY-MM-DD. A 7 PM Eastern tipoff is the next day in UTC."""
+    return datetime.fromisoformat(g["date"].replace("Z", "+00:00")).astimezone(EASTERN).strftime("%Y-%m-%d")
+
+
+def fill_home_gyms(sports):
+    """Adds the gym to member home games whose row lists only the city. Each member's gym is its most common home
+    location, in either sport, that names a gym ("Angola, IN, MTI Center" on Trine's women's page; its men's page
+    lists "Angola, IN"). A row in another city, such as a neutral or alternate site, keeps its own text."""
+    by_slug = {s["slug"]: s for s in SCHOOLS}
+    for slug in by_slug:
+        homes = [g["location"] for block in sports.values() for g in block["teams"].get(slug, {}).get("games", [])
+                 if g["home"] and not g["neutral"]]
+        named = Counter(loc for loc in homes if loc.count(",") >= 2)
+        venue = named.most_common(1)[0][0] if named else by_slug[slug].get("venue")
+        if not venue:
+            continue
+        city = venue.split(",")[0].strip().lower()
+        for block in sports.values():
+            for g in block["teams"].get(slug, {}).get("games", []):
+                if g["home"] and not g["neutral"] and g["location"].count(",") < 2 and (not g["location"] or g["location"].split(",")[0].strip().lower() == city):
+                    g["location"] = venue
+
+
 def cross_fill(teams, sport):
     """Copies feed and location between the two members' copies of a head-to-head game (same day, each listing the other)."""
     by_slug = {s["slug"]: s for s in SCHOOLS}
@@ -577,14 +613,23 @@ def cross_fill(teams, sport):
     index = {}
     for slug, team in teams.items():
         for g in team["games"]:
-            index[(slug, g["date"][:10], g["opponent"].get("slug"))] = g
+            index[(slug, eastern_day(g), g["opponent"].get("slug"))] = g
     for slug, team in teams.items():
         for g in team["games"]:
             opp = g["opponent"].get("slug")
-            twin = index.get((opp, g["date"][:10], slug)) if opp else None
+            twin = index.get((opp, eastern_day(g), slug)) if opp else None
             if twin:
                 if not g["live_feed"] and g["state"] != "post":
                     g["live_feed"] = twin["live_feed"]
+                # The host's copy wins for tipoff, gym, and stream, the same rule hub_host_listings() applies to
+                # non-member hosts. The away school's page often lists only the city.
+                host_copy = twin["home"] and not g["home"] and not g["neutral"]
+                if host_copy and g["state"] == "pre" and not twin["time_tbd"]:
+                    g["date"], g["time_tbd"] = twin["date"], False
+                if host_copy and twin["location"] and twin["location"].count(",") > g["location"].count(","):
+                    g["location"] = twin["location"]
+                if host_copy and twin["links"].get("video"):
+                    g["links"].setdefault("video", twin["links"]["video"])
                 if not g["location"]:
                     g["location"] = twin["location"]
             if not g["live_feed"] and g["state"] != "post" and not g["neutral"]:
@@ -877,6 +922,16 @@ def d3hoops_poll(sport, read_at):
     return poll_block(sport, label, final_url, cell_rows, text(rv_m.group(1)) if rv_m else "", read_at)
 
 
+def poll_overdue(read_at):
+    """True when a poll read at `read_at` predates this week's poll. D3hoops.com publishes the Top 25 once a week,
+    Sunday night or Monday, so a read before the most recent Tuesday 00:00 Eastern misses the newest poll. The site's
+    WAF challenges every scripted read, so the hand-read file went from Week 1 (2026-11-24) to Week 3 (2026-12-11)
+    with no notice."""
+    today = now().astimezone(EASTERN)
+    tuesday = (today - timedelta(days=(today.weekday() - 1) % 7)).replace(hour=0, minute=0, second=0, microsecond=0)
+    return datetime.fromisoformat(read_at).astimezone(EASTERN) < tuesday
+
+
 def manual_poll(sport):
     """The poll read by hand in a browser (content/d3hoops_poll.json), for when d3hoops.com blocks scripted requests."""
     path = BASE / "content" / "d3hoops_poll.json"
@@ -962,6 +1017,49 @@ def datacast_npi(sport, prev):
     # The efficiency table lists this season's Division III teams. build_site.py uses it to mark NPI games.
     return {"source": "D3 Datacast", "url": cfg["npi_url"], "eff_url": cfg["eff_url"], "updated": updated, "eff_updated": eff_updated,
             "count": count, "teams": teams, "d3_teams": sorted(r["Team"].strip() for r in eff)}
+
+
+def datacast_lines(teams, sport, prev_sport):
+    """Adds D3 Datacast's line and total to each of today's games (Eastern date). The score predictions tab lists
+    only the current day's games. Its Line column is from the away team's side: "+16.5" for Hope at Whitman
+    (2026-12-11) means Hope by 16.5. A row matches a game when one side is the member's Datacast name and the other
+    side shares a word with the opponent. A game in progress keeps the line from the previous run when the tab has
+    moved on to the next day. Returns the number of games with a line.
+    """
+    cfg = D3DATACAST.get(sport) or {}
+    if not cfg.get("lines_gid"):
+        return 0
+    rows = list(csv.reader(io.StringIO(get(D3DATACAST_CSV.format(gid=cfg["lines_gid"])))))
+    head_i = next(i for i, r in enumerate(rows) if [c.strip() for c in r[:4]] == ["Away", "Score", "Win %", "Home"])
+    preds = [r for r in rows[head_i + 1:] if len(r) >= 9 and r[0].strip() and r[3].strip()]
+    today = now().astimezone(EASTERN).strftime("%Y-%m-%d")
+    previous = {g["id"]: g.get("line") for t in prev_sport.get("teams", {}).values() for g in t.get("games", [])}
+    by_slug = {s["slug"]: s for s in SCHOOLS}
+    found = 0
+    for slug, team in teams.items():
+        ours = by_slug[slug]["npi_name"]
+        for g in team["games"]:
+            line = None
+            local_day = datetime.fromisoformat(g["date"].replace("Z", "+00:00")).astimezone(EASTERN).strftime("%Y-%m-%d")
+            if local_day == today:
+                them = name_words(g["opponent"]["name"])
+                for r in preds:
+                    away, home = r[0].strip(), r[3].strip()
+                    if ours not in (away, home) or not them & name_words(home if ours == away else away):
+                        continue
+                    try:
+                        spread, total = float(r[7]), float(r[8])
+                    except ValueError:
+                        break
+                    line = {"favorite": away if spread > 0 else home if spread < 0 else None, "by": abs(spread), "total": total,
+                            "away": away, "home": home, "away_score": as_int(r[1], None), "home_score": as_int(r[4], None),
+                            "url": cfg["lines_url"]}
+                    break
+            if not line and g["state"] == "in":
+                line = previous.get(g["id"])
+            g["line"] = line
+            found += bool(line)
+    return found
 
 
 def as_int(value, default=0):
@@ -1160,6 +1258,10 @@ def main():
         except (urllib.error.URLError, TimeoutError, ValueError) as exc:
             out["errors"].append(f"Sidearm hub: {exc}")
         try:
+            datacast_lines(block["teams"], sport, prev_sport)
+        except (urllib.error.URLError, TimeoutError, ValueError, StopIteration, IndexError) as exc:
+            out["errors"].append(f"D3 Datacast lines {sport}: {type(exc).__name__}: {exc}")
+        try:
             block["poll"] = d3hoops_poll(sport, out["fetched_at"])
         except (urllib.error.URLError, TimeoutError, ValueError) as exc:
             out["errors"].append(f"d3hoops {sport}: {exc}")
@@ -1168,6 +1270,8 @@ def main():
             manual = manual_poll(sport)
             if manual and manual["read_at"] >= carried.get("read_at", ""):
                 block["poll"] = manual
+                if poll_overdue(manual["read_at"]):
+                    WARNINGS.append(f"D3hoops.com {sport} poll: content/d3hoops_poll.json is from {manual['read_at'][:10]}, before this week's poll. Read the new poll in Chrome.")
             else:
                 block["poll"] = carried
                 if carried:
@@ -1180,6 +1284,7 @@ def main():
             if block["npi"]:
                 out["stale"][f"{sport}-npi"] = previous.get("fetched_at")
         out["sports"][sport] = block
+    fill_home_gyms(out["sports"])
     (DATA / "season.json").write_text(json.dumps(out, indent=1))
     for sport, block in out["sports"].items():
         summary = ", ".join(f'{k} {len(v["games"])}g {v["record"]} ({len(v["players"])} leaders)' for k, v in block["teams"].items())
