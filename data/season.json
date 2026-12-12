@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T17:11:21-06:00",
+ "fetched_at": "2026-12-12T17:42:43-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -845,7 +845,7 @@
      "pa": 547,
      "record": "1-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T17:11:21-06:00"
+     "fetched": "2026-12-12T17:42:43-06:00"
     },
     "albion": {
      "games": [
@@ -1670,7 +1670,7 @@
      "pa": 621,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T17:11:21-06:00"
+     "fetched": "2026-12-12T17:42:43-06:00"
     },
     "alma": {
      "games": [
@@ -1931,10 +1931,10 @@
        "line": {
         "favorite": "UW-Whitewater",
         "by": 14.5,
-        "total": 147.5,
+        "total": 147.0,
         "away": "Alma",
         "home": "UW-Whitewater",
-        "away_score": 67,
+        "away_score": 66,
         "home_score": 81,
         "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
        }
@@ -2549,7 +2549,7 @@
      "pa": 604,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T17:11:21-06:00"
+     "fetched": "2026-12-12T17:42:43-06:00"
     },
     "calvin": {
      "games": [
@@ -3377,7 +3377,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T17:11:21-06:00"
+     "fetched": "2026-12-12T17:42:43-06:00"
     },
     "hope": {
      "games": [
@@ -3609,11 +3609,11 @@
        },
        "line": {
         "favorite": "Hope",
-        "by": 13.5,
-        "total": 149.5,
+        "by": 15.5,
+        "total": 151.5,
         "away": "Hope",
         "home": "Whitworth",
-        "away_score": 82,
+        "away_score": 84,
         "home_score": 68,
         "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
        }
@@ -4243,7 +4243,7 @@
      "pa": 437,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T17:11:21-06:00"
+     "fetched": "2026-12-12T17:42:43-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -5118,7 +5118,7 @@
      "pa": 453,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T17:11:21-06:00"
+     "fetched": "2026-12-12T17:42:43-06:00"
     },
     "olivet": {
      "games": [
@@ -5384,7 +5384,7 @@
         "away": "Loras",
         "home": "Olivet",
         "away_score": 70,
-        "home_score": 80,
+        "home_score": 81,
         "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
        }
       },
@@ -6007,7 +6007,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T17:11:21-06:00"
+     "fetched": "2026-12-12T17:42:43-06:00"
     },
     "trine": {
      "games": [
@@ -6847,7 +6847,7 @@
      "pa": 529,
      "record": "3-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T17:11:21-06:00"
+     "fetched": "2026-12-12T17:42:43-06:00"
     }
    },
    "poll": {
@@ -8451,7 +8451,7 @@
      "pa": 621,
      "record": "3-6",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T17:11:21-06:00"
+     "fetched": "2026-12-12T17:42:43-06:00"
     },
     "albion": {
      "games": [
@@ -8666,7 +8666,8 @@
        "pa": 63,
        "status": "",
        "links": {
-        "boxscore": "https://gobrits.com/sports/womens-basketball/stats/2026-27/calvin/boxscore/7951"
+        "boxscore": "https://gobrits.com/sports/womens-basketball/stats/2026-27/calvin/boxscore/7951",
+        "recap": "https://gobrits.com/news/2026/12/12/womens-basketball-albion-womens-basketball-falls-to-calvin-in-miaa-home-opener.aspx"
        },
        "live_feed": null
       },
@@ -9245,7 +9246,7 @@
      "pa": 435,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T17:11:21-06:00"
+     "fetched": "2026-12-12T17:42:43-06:00"
     },
     "alma": {
      "games": [
@@ -10069,7 +10070,7 @@
      "pa": 574,
      "record": "6-3",
      "conf_record": "1-1",
-     "fetched": "2026-12-12T17:11:21-06:00"
+     "fetched": "2026-12-12T17:42:43-06:00"
     },
     "calvin": {
      "games": [
@@ -10872,7 +10873,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-12T17:11:21-06:00"
+     "fetched": "2026-12-12T17:42:43-06:00"
     },
     "hope": {
      "games": [
@@ -11691,7 +11692,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-12T17:11:21-06:00"
+     "fetched": "2026-12-12T17:42:43-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12514,7 +12515,7 @@
      "pa": 499,
      "record": "1-6",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T17:11:21-06:00"
+     "fetched": "2026-12-12T17:42:43-06:00"
     },
     "olivet": {
      "games": [
@@ -13343,7 +13344,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-12T17:11:21-06:00"
+     "fetched": "2026-12-12T17:42:43-06:00"
     },
     "saintmarys": {
      "games": [
@@ -14210,7 +14211,7 @@
      "pa": 505,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T17:11:21-06:00"
+     "fetched": "2026-12-12T17:42:43-06:00"
     },
     "trine": {
      "games": [
@@ -14398,7 +14399,8 @@
        "pa": 48,
        "status": "",
        "links": {
-        "boxscore": "https://trinethunder.com/sports/womens-basketball/stats/2026-27/olivet/boxscore/8676"
+        "boxscore": "https://trinethunder.com/sports/womens-basketball/stats/2026-27/olivet/boxscore/8676",
+        "recap": "https://trinethunder.com/news/2026/12/12/womens-basketball-12-thunder-wallop-comets-in-home-opener.aspx"
        },
        "live_feed": null
       },
@@ -15022,7 +15024,7 @@
      "pa": 338,
      "record": "6-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-12T17:11:21-06:00"
+     "fetched": "2026-12-12T17:42:43-06:00"
     }
    },
    "poll": {
