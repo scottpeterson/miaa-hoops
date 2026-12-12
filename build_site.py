@@ -865,7 +865,7 @@ def sport_section(sport):
 {this_week(sport)}
 
 <h2 id="{sport}-standings">Standings</h2>
-<p class="small">Before the first game, the table sorts by {"D3 Datacast's preseason efficiency rank" if sport == "mbb" else "The D3 Stat Lab's preseason rank"}. The NPI rank is last season's final rank until this season's games count. {massey_note(sport)}Official standings: {link("https://miaa.org/standings.aspx?path=" + ("mbball" if sport == "mbb" else "wbball"), "miaa.org")}. Tournament dates and the tiebreaker evidence are <a href="#tournament">near the bottom of the page</a>.</p>
+<p class="small">Teams with the same MIAA and overall winning percentages are listed by {"D3 Datacast's preseason efficiency rank" if sport == "mbb" else "The D3 Stat Lab's preseason rank"}. The NPI rank is last season's final rank until this season's games count. {massey_note(sport)}Official standings: {link("https://miaa.org/standings.aspx?path=" + ("mbball" if sport == "mbb" else "wbball"), "miaa.org")}. Tournament dates and the tiebreaker evidence are <a href="#tournament">near the bottom of the page</a>.</p>
 {standings_table(sport)}
 
 <h2 id="{sport}-teams">The {count} teams</h2>
