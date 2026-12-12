@@ -39,6 +39,13 @@ jobs:
           if [ -n "$(git status --porcelain)" ]; then
             git add -A
             git commit -m "Update $(date -u '+%Y-%m-%d %H:%M UTC')"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            # A push to main can land between the pull and the push (2026-12-12 22:00 UTC).
+            # Pull and push again, up to three times. On a conflict, the run's own data wins;
+            # the next run rebuilds the page from the newest generator.
+            for attempt in 1 2 3; do
+              git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+              echo "push attempt $attempt failed; retrying"
+              sleep $((attempt * 5))
+            done
+            exit 1
           fi
