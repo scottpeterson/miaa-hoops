@@ -1024,6 +1024,9 @@ def datacast_npi(sport, prev):
         npi_keys = ("rank", "record", "npi", "bid", "at_large_rank", "seed")
         teams = {slug: {k: t[k] for k in npi_keys if k in t} for slug, t in prev.get("teams", {}).items() if "rank" in t}
         updated, count, data = prev.get("updated"), prev.get("count", 0), []
+        last_season = True
+    else:
+        last_season = False
     for s in SCHOOLS:
         if sport not in s["sports"] or s["slug"] in teams:
             continue
@@ -1042,7 +1045,9 @@ def datacast_npi(sport, prev):
             teams[s["slug"]].update({"eff_rank": int(c[0]), "adj_em": c[4], "eff_updated": eff_updated})
     # The efficiency table lists this season's Division III teams. build_site.py uses it to mark NPI games.
     return {"source": "D3 Datacast", "url": cfg["npi_url"], "eff_url": cfg["eff_url"], "updated": updated, "eff_updated": eff_updated,
-            "count": count, "teams": teams, "d3_teams": sorted(r["Team"].strip() for r in eff)}
+            "count": count, "teams": teams, "d3_teams": sorted(r["Team"].strip() for r in eff),
+            # True while the NPI fields are last season's (see above). build_site.py says so only then.
+            "last_season": last_season}
 
 
 def datacast_lines(teams, sport, prev_sport):

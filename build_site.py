@@ -593,8 +593,8 @@ def numbers_section(sport):
                 "#" + str(d["at_large_rank"]) if str(d.get("at_large_rank") or "").isdigit() else esc(d.get("at_large_rank", "–")),
                 "#" + str(d["eff_rank"]) if d.get("eff_rank") else "–", esc(d.get("adj_em", "–"))], text_cols=text_cols) + "</tr>")
         intro = (f'<p class="small">{link("https://d3datacast.com/", "D3 Datacast")} updated the {link(n["url"], "men\'s NPI table")} on {esc(when_updated(n.get("updated", "")))} '
-                 f'and the {link(n["eff_url"], "efficiency ratings")} on {esc(when_updated(n.get("eff_updated", "")))}. '
-                 f'The NPI stays on last season\'s final numbers until this season\'s games count.</p>')
+                 f'and the {link(n["eff_url"], "efficiency ratings")} on {esc(when_updated(n.get("eff_updated", "")))}.'
+                 + (" The NPI stays on last season's final numbers until this season's games count." if n.get("last_season") else "") + '</p>')
     else:
         head = "<tr>" + cells(["Team", "NPI rank", "NPI", "Record in the NPI table", "Bid", "Preseason rank", "Returning Scoring", "Tournament %", "Auto Bid %", "Median record"], "th", text_cols) + "</tr>"
         for s in sorted(members(sport), key=lambda s: safe_int(t.get(s["slug"], {}).get("rank"))):
@@ -606,8 +606,7 @@ def numbers_section(sport):
                 esc(d["record"]), esc(d["bid"]), "#" + str(d["preseason_rank"]) if d.get("preseason_rank") else "–",
                 esc(pct_text(d.get("returning", "–"))), esc(pct_text(d.get("tourney_pct", "–"), chance=True)),
                 esc(pct_text(d.get("aq_pct", "–"), chance=True)), esc(d.get("median_record", "–"))], text_cols=text_cols) + "</tr>")
-        intro = (f'<p class="small">The NPI stays on last season\'s final numbers until this season\'s games count. '
-                 f'The {link(n["url"], "women\'s NPI table")}, {link(n["preseason_url"], "preseason rankings")}, and {link(n["sims_url"], "season simulations")} are on {link("https://thed3statlab.com/", "The D3 Stat Lab")}.</p>')
+        intro = (f'<p class="small">The {link(n["url"], "women\'s NPI table")}, {link(n["preseason_url"], "preseason rankings")}, and {link(n["sims_url"], "season simulations")} are on {link("https://thed3statlab.com/", "The D3 Stat Lab")}.</p>')
     return intro + f'<div class="tablewrap"><table class="ratings"><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table></div>'
 
 
@@ -862,7 +861,7 @@ def sport_section(sport):
 {this_week(sport)}
 
 <h2 id="{sport}-standings">Standings</h2>
-<p class="small">Teams with the same MIAA and overall winning percentages are listed by {"D3 Datacast's preseason efficiency rank" if sport == "mbb" else "The D3 Stat Lab's preseason rank"}. The NCAA Power Index (NPI) rank is last season's final rank until this season's games count. {massey_note(sport)}The official standings are on {link("https://miaa.org/standings.aspx?path=" + ("mbball" if sport == "mbb" else "wbball"), "miaa.org")}.</p>
+<p class="small">Teams with the same MIAA and overall winning percentages are listed by {"D3 Datacast's preseason efficiency rank" if sport == "mbb" else "The D3 Stat Lab's preseason rank"}. {"The NCAA Power Index (NPI) rank is last season's final rank until this season's games count. " if npi(sport).get("last_season") else "The NCAA Power Index (NPI) is the NCAA's ranking for selecting Division III tournament teams. "}{massey_note(sport)}The official standings are on {link("https://miaa.org/standings.aspx?path=" + ("mbball" if sport == "mbb" else "wbball"), "miaa.org")}.</p>
 {standings_table(sport)}
 
 <h2 id="{sport}-teams">Teams</h2>
