@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T14:55:11-06:00",
+ "fetched_at": "2026-12-12T15:27:03-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -845,7 +845,7 @@
      "pa": 547,
      "record": "1-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T14:55:11-06:00"
+     "fetched": "2026-12-12T15:27:03-06:00"
     },
     "albion": {
      "games": [
@@ -1670,7 +1670,7 @@
      "pa": 621,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T14:55:11-06:00"
+     "fetched": "2026-12-12T15:27:03-06:00"
     },
     "alma": {
      "games": [
@@ -2549,7 +2549,7 @@
      "pa": 604,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T14:55:11-06:00"
+     "fetched": "2026-12-12T15:27:03-06:00"
     },
     "calvin": {
      "games": [
@@ -3377,7 +3377,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T14:55:11-06:00"
+     "fetched": "2026-12-12T15:27:03-06:00"
     },
     "hope": {
      "games": [
@@ -4243,7 +4243,7 @@
      "pa": 437,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T14:55:11-06:00"
+     "fetched": "2026-12-12T15:27:03-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -5118,7 +5118,7 @@
      "pa": 453,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T14:55:11-06:00"
+     "fetched": "2026-12-12T15:27:03-06:00"
     },
     "olivet": {
      "games": [
@@ -6007,7 +6007,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T14:55:11-06:00"
+     "fetched": "2026-12-12T15:27:03-06:00"
     },
     "trine": {
      "games": [
@@ -6847,7 +6847,7 @@
      "pa": 529,
      "record": "3-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T14:55:11-06:00"
+     "fetched": "2026-12-12T15:27:03-06:00"
     }
    },
    "poll": {
@@ -7860,19 +7860,16 @@
        "conference": true,
        "location": "Notre Dame, Ind.",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 72,
+       "pa": 75,
        "status": "",
        "links": {
-        "video": "https://www.miaasportsnetwork.com/smcbelles/",
-        "live_stats": "https://belles.saintmarys.edu/sidearmstats/wbball/summary"
+        "boxscore": "https://adrianbulldogs.com/sports/womens-basketball/stats/2026-27/saint-marys-college-in-/boxscore/24117",
+        "recap": "https://adrianbulldogs.com/news/2026/12/12/womens-basketball-womens-basketball-comes-up-just-short-in-nail-biter-at-saint-mary-s.aspx"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/smcind/wbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "adrian-wbb-24617",
@@ -8373,10 +8370,10 @@
        "label": "Points",
        "name": "Hannah Lisch",
        "jersey": "1",
-       "gp": "7",
-       "total": "105",
-       "avg": "15.0",
-       "line": "15.0 per game, 105 total",
+       "gp": "8",
+       "total": "125",
+       "avg": "15.6",
+       "line": "15.6 per game, 125 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Hannah_Lisch.png?width=200&quality=90"
@@ -8385,10 +8382,10 @@
        "label": "Points",
        "name": "Sophia Bussell",
        "jersey": "55",
-       "gp": "8",
-       "total": "76",
-       "avg": "9.5",
-       "line": "9.5 per game, 76 total",
+       "gp": "9",
+       "total": "87",
+       "avg": "9.7",
+       "line": "9.7 per game, 87 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Sophia_Bussell.png?width=200&quality=90"
@@ -8397,10 +8394,10 @@
        "label": "Rebounds",
        "name": "Caitlin Griffin",
        "jersey": "14",
-       "gp": "8",
-       "total": "41",
-       "avg": "5.1",
-       "line": "5.1 per game, 41 total",
+       "gp": "9",
+       "total": "42",
+       "avg": "4.7",
+       "line": "4.7 per game, 42 total",
        "position": "F",
        "year": "Sophomore",
        "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Caitlin_Griffin.png?width=200&quality=90"
@@ -8409,10 +8406,10 @@
        "label": "Assists",
        "name": "Ashlyn Moorehead",
        "jersey": "23",
-       "gp": "8",
-       "total": "20",
-       "avg": "2.5",
-       "line": "2.5 per game, 20 total",
+       "gp": "9",
+       "total": "21",
+       "avg": "2.3",
+       "line": "2.3 per game, 21 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Ashlyn_Moorehead.png?width=200&quality=90"
@@ -8421,10 +8418,10 @@
        "label": "Steals",
        "name": "Gabriella Yancura",
        "jersey": "20",
-       "gp": "8",
-       "total": "16",
-       "avg": "2.0",
-       "line": "2.0 per game, 16 total",
+       "gp": "9",
+       "total": "17",
+       "avg": "1.9",
+       "line": "1.9 per game, 17 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Gabriella_Yancura.png?width=200&quality=90"
@@ -8433,7 +8430,7 @@
        "label": "Blocks",
        "name": "Caitlin Griffin",
        "jersey": "14",
-       "gp": "8",
+       "gp": "9",
        "total": "5",
        "avg": "0.6",
        "line": "0.6 per game, 5 total",
@@ -8444,16 +8441,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 8,
+     "played": 9,
      "wins": 3,
-     "losses": 5,
+     "losses": 6,
      "conf_wins": 1,
-     "conf_losses": 1,
-     "pf": 496,
-     "pa": 546,
-     "record": "3-5",
-     "conf_record": "1-1",
-     "fetched": "2026-12-12T14:55:11-06:00"
+     "conf_losses": 2,
+     "pf": 568,
+     "pa": 621,
+     "record": "3-6",
+     "conf_record": "1-2",
+     "fetched": "2026-12-12T15:27:03-06:00"
     },
     "albion": {
      "games": [
@@ -9247,7 +9244,7 @@
      "pa": 435,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T14:55:11-06:00"
+     "fetched": "2026-12-12T15:27:03-06:00"
     },
     "alma": {
      "games": [
@@ -9483,20 +9480,15 @@
        "conference": true,
        "location": "Alma, Michigan, Art Smith Arena",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 41,
+       "pa": 78,
        "status": "",
        "links": {
-        "video": "https://www.miaasportsnetwork.com/acscots/",
-        "live_stats": "https://almascots.com/sidearmstats/wbball/summary",
-        "tickets": "https://events.hometownticketing.com/boxoffice/alma/L2VtYmVkL2V2ZW50LzY2MD9zaW5nbGU9MQ%3D%3D"
+        "boxscore": "https://almascots.com/sports/womens-basketball/stats/2026-27/hope/boxscore/14515"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/alma/wbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "alma-wbb-14516",
@@ -9995,10 +9987,10 @@
        "label": "Points",
        "name": "Kate Starkey",
        "jersey": "0",
-       "gp": "8",
-       "total": "126",
-       "avg": "15.8",
-       "line": "15.8 per game, 126 total",
+       "gp": "9",
+       "total": "130",
+       "avg": "14.4",
+       "line": "14.4 per game, 130 total",
        "position": "Guard",
        "year": "Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Starkey_Kate2026.jpg?width=200&quality=90"
@@ -10007,10 +9999,10 @@
        "label": "Points",
        "name": "Makayla Porter",
        "jersey": "21",
-       "gp": "8",
-       "total": "73",
-       "avg": "9.1",
-       "line": "9.1 per game, 73 total",
+       "gp": "9",
+       "total": "81",
+       "avg": "9.0",
+       "line": "9.0 per game, 81 total",
        "position": "Forward",
        "year": "Redshirt Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Porter_Makayla2026.jpg?width=200&quality=90"
@@ -10019,10 +10011,10 @@
        "label": "Rebounds",
        "name": "Makayla Porter",
        "jersey": "21",
-       "gp": "8",
-       "total": "37",
-       "avg": "4.6",
-       "line": "4.6 per game, 37 total",
+       "gp": "9",
+       "total": "42",
+       "avg": "4.7",
+       "line": "4.7 per game, 42 total",
        "position": "Forward",
        "year": "Redshirt Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Porter_Makayla2026.jpg?width=200&quality=90"
@@ -10031,10 +10023,10 @@
        "label": "Assists",
        "name": "Kate Starkey",
        "jersey": "0",
-       "gp": "8",
-       "total": "19",
-       "avg": "2.4",
-       "line": "2.4 per game, 19 total",
+       "gp": "9",
+       "total": "20",
+       "avg": "2.2",
+       "line": "2.2 per game, 20 total",
        "position": "Guard",
        "year": "Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Starkey_Kate2026.jpg?width=200&quality=90"
@@ -10043,39 +10035,39 @@
        "label": "Steals",
        "name": "Makayla Porter",
        "jersey": "21",
-       "gp": "8",
-       "total": "15",
-       "avg": "1.9",
-       "line": "1.9 per game, 15 total",
+       "gp": "9",
+       "total": "19",
+       "avg": "2.1",
+       "line": "2.1 per game, 19 total",
        "position": "Forward",
        "year": "Redshirt Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Porter_Makayla2026.jpg?width=200&quality=90"
       },
       {
        "label": "Blocks",
-       "name": "Noelle Ebel",
-       "jersey": "3",
-       "gp": "6",
-       "total": "1",
+       "name": "Makayla Porter",
+       "jersey": "21",
+       "gp": "9",
+       "total": "2",
        "avg": "0.2",
-       "line": "0.2 per game, 1 total",
-       "position": "Guard",
-       "year": "Junior",
-       "headshot": "https://almascots.com/images/2026/10/30/Ebel_Noelle2026.jpg?width=200&quality=90"
+       "line": "0.2 per game, 2 total",
+       "position": "Forward",
+       "year": "Redshirt Sophomore",
+       "headshot": "https://almascots.com/images/2026/10/30/Porter_Makayla2026.jpg?width=200&quality=90"
       }
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 8,
+     "played": 9,
      "wins": 6,
-     "losses": 2,
+     "losses": 3,
      "conf_wins": 1,
-     "conf_losses": 0,
-     "pf": 565,
-     "pa": 496,
-     "record": "6-2",
-     "conf_record": "1-0",
-     "fetched": "2026-12-12T14:55:11-06:00"
+     "conf_losses": 1,
+     "pf": 606,
+     "pa": 574,
+     "record": "6-3",
+     "conf_record": "1-1",
+     "fetched": "2026-12-12T15:27:03-06:00"
     },
     "calvin": {
      "games": [
@@ -10878,7 +10870,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-12T14:55:11-06:00"
+     "fetched": "2026-12-12T15:27:03-06:00"
     },
     "hope": {
      "games": [
@@ -11148,8 +11140,7 @@
        "status": "",
        "links": {
         "recap": "https://athletics.hope.edu/news/2026/12/12/womens-basketball-stingy-on-defense-wins-at-six-win-alma.aspx",
-        "boxscore": "https://athletics.hope.edu/sports/womens-basketball/stats/2026-27/alma-college/boxscore/18674",
-        "video": "https://www.miaasportsnetwork.com/acscots/"
+        "boxscore": "https://athletics.hope.edu/sports/womens-basketball/stats/2026-27/alma-college/boxscore/18674"
        },
        "live_feed": null
       },
@@ -11698,7 +11689,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-12T14:55:11-06:00"
+     "fetched": "2026-12-12T15:27:03-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12521,7 +12512,7 @@
      "pa": 499,
      "record": "1-6",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T14:55:11-06:00"
+     "fetched": "2026-12-12T15:27:03-06:00"
     },
     "olivet": {
      "games": [
@@ -13350,7 +13341,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-12T14:55:11-06:00"
+     "fetched": "2026-12-12T15:27:03-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13619,7 +13610,8 @@
        "pa": 72,
        "status": "",
        "links": {
-        "boxscore": "https://belles.saintmarys.edu/sports/womens-basketball/stats/2026-27/adrian/boxscore/2449"
+        "boxscore": "https://belles.saintmarys.edu/sports/womens-basketball/stats/2026-27/adrian/boxscore/2449",
+        "recap": "https://belles.saintmarys.edu/news/2026/12/12/basketball-belles-hold-off-bulldogs-for-first-miaa-win.aspx"
        },
        "live_feed": null
       },
@@ -14216,7 +14208,7 @@
      "pa": 505,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T14:55:11-06:00"
+     "fetched": "2026-12-12T15:27:03-06:00"
     },
     "trine": {
      "games": [
@@ -15028,7 +15020,7 @@
      "pa": 338,
      "record": "6-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-12T14:55:11-06:00"
+     "fetched": "2026-12-12T15:27:03-06:00"
     }
    },
    "poll": {
@@ -15287,8 +15279,8 @@
     "count": 411,
     "teams": {
      "adrian": {
-      "rank": 277,
-      "npi": 45,
+      "rank": 279,
+      "npi": 44.994,
       "rank_change": null,
       "bid": "AL-80",
       "record": "3-4 qualifying",
@@ -15299,8 +15291,8 @@
       "median_record": "6-19"
      },
      "albion": {
-      "rank": 159,
-      "npi": 50.049,
+      "rank": 158,
+      "npi": 50.059,
       "rank_change": null,
       "bid": "AL-80",
       "record": "5-3 qualifying",
@@ -15311,8 +15303,8 @@
       "median_record": "14-12"
      },
      "alma": {
-      "rank": 100,
-      "npi": 53.104,
+      "rank": 98,
+      "npi": 53.111,
       "rank_change": null,
       "bid": "AL-72",
       "record": "6-3 qualifying",
@@ -15323,9 +15315,9 @@
       "median_record": "17-10"
      },
      "calvin": {
-      "rank": 86,
-      "npi": 53.479,
-      "rank_change": 19,
+      "rank": 87,
+      "npi": 53.528,
+      "rank_change": 18,
       "bid": "AL-80",
       "record": "6-4 qualifying",
       "preseason_rank": 36,
@@ -15335,9 +15327,9 @@
       "median_record": "15-12"
      },
      "hope": {
-      "rank": 6,
-      "npi": 60.896,
-      "rank_change": 0,
+      "rank": 5,
+      "npi": 60.908,
+      "rank_change": 1,
       "bid": "AL-04",
       "record": "10-0 qualifying",
       "preseason_rank": 5,
@@ -15347,8 +15339,8 @@
       "median_record": "24-3"
      },
      "kalamazoo": {
-      "rank": 301,
-      "npi": 43.702,
+      "rank": 309,
+      "npi": 43.413,
       "rank_change": null,
       "bid": "AL-80",
       "record": "1-3 qualifying",
@@ -15359,8 +15351,8 @@
       "median_record": "8-18"
      },
      "olivet": {
-      "rank": 385,
-      "npi": 36,
+      "rank": 386,
+      "npi": 35.995,
       "rank_change": null,
       "bid": "AL-80",
       "record": "0-1 qualifying",
@@ -15371,9 +15363,9 @@
       "median_record": "0-25"
      },
      "saintmarys": {
-      "rank": 108,
-      "npi": 52.599,
-      "rank_change": 9,
+      "rank": 105,
+      "npi": 52.673,
+      "rank_change": 12,
       "bid": "AL-80",
       "record": "5-3 qualifying",
       "preseason_rank": 271,
@@ -15384,7 +15376,7 @@
      },
      "trine": {
       "rank": 34,
-      "npi": 56.605,
+      "npi": 56.586,
       "rank_change": null,
       "bid": "AQ",
       "record": "6-1 qualifying",
