@@ -592,9 +592,9 @@ def numbers_section(sport):
                 esc(d.get("record", "–")), esc(d.get("bid", "–")),
                 "#" + str(d["at_large_rank"]) if str(d.get("at_large_rank") or "").isdigit() else esc(d.get("at_large_rank", "–")),
                 "#" + str(d["eff_rank"]) if d.get("eff_rank") else "–", esc(d.get("adj_em", "–"))], text_cols=text_cols) + "</tr>")
-        intro = (f'<p class="small">From {link("https://d3datacast.com/", "D3 Datacast")}: the {link(n["url"], "men\'s NPI table")}, updated {esc(when_updated(n.get("updated", "")))}. The '
-                 f'{link(n["eff_url"], "efficiency ratings")}, updated {esc(when_updated(n.get("eff_updated", "")))}. The NPI stays on last season\'s final numbers until this season\'s games count. '
-                 f'The {link("https://d3datacast.com/conference-ratings/miaa/", "MIAA conference page")} has every MIAA team\'s ratings.</p>')
+        intro = (f'<p class="small">{link("https://d3datacast.com/", "D3 Datacast")} updated the {link(n["url"], "men\'s NPI table")} on {esc(when_updated(n.get("updated", "")))} '
+                 f'and the {link(n["eff_url"], "efficiency ratings")} on {esc(when_updated(n.get("eff_updated", "")))}. '
+                 f'The NPI stays on last season\'s final numbers until this season\'s games count.</p>')
     else:
         head = "<tr>" + cells(["Team", "NPI rank", "NPI", "Record in the NPI table", "Bid", "Preseason rank", "Returning Scoring", "Tournament %", "Auto Bid %", "Median record"], "th", text_cols) + "</tr>"
         for s in sorted(members(sport), key=lambda s: safe_int(t.get(s["slug"], {}).get("rank"))):
@@ -606,9 +606,8 @@ def numbers_section(sport):
                 esc(d["record"]), esc(d["bid"]), "#" + str(d["preseason_rank"]) if d.get("preseason_rank") else "–",
                 esc(pct_text(d.get("returning", "–"))), esc(pct_text(d.get("tourney_pct", "–"), chance=True)),
                 esc(pct_text(d.get("aq_pct", "–"), chance=True)), esc(d.get("median_record", "–"))], text_cols=text_cols) + "</tr>")
-        intro = (f'<p class="small">From {link("https://thed3statlab.com/", "The D3 Stat Lab")}: the {link(n["url"], "women\'s NPI table")}, '
-                 f'{link(n["preseason_url"], "preseason rankings")} with Returning Scoring, and {link(n["sims_url"], "season simulations")} with tournament chances and the median simulated record. '
-                 f'The NPI stays on last season\'s final numbers until this season\'s games count.</p>')
+        intro = (f'<p class="small">The NPI stays on last season\'s final numbers until this season\'s games count. '
+                 f'The {link(n["url"], "women\'s NPI table")}, {link(n["preseason_url"], "preseason rankings")}, and {link(n["sims_url"], "season simulations")} are on {link("https://thed3statlab.com/", "The D3 Stat Lab")}.</p>')
     return intro + f'<div class="tablewrap"><table class="ratings"><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table></div>'
 
 
@@ -634,7 +633,7 @@ def poll_section(sport):
             esc(r["record"]), esc(r["points"]), esc(r.get("prev") or "")], lead_cols=2) + "</tr>"
         for r in p.get("top25", []))
     others = ", ".join(f'{esc(display_name(k))} {v}' for k, v in rv.items())
-    return (f'<p class="small">{esc(p["label"])}. Source: {link(p["url"], "D3hoops.com")}. Teams in bold are MIAA members. First-place votes in parentheses.</p>{miaa}'
+    return (f'<p class="small">Teams in bold are MIAA members. Numbers in parentheses are first-place votes. The poll is on {link(p["url"], "D3hoops.com")}.</p>{miaa}'
             f'<details class="poll"><summary>Full Top 25</summary><div class="tablewrap"><table class="poll"><thead><tr>{cells(["#", "Team", "Record", "Points", "Prev"], "th", lead_cols=2)}</tr></thead><tbody>{rows}</tbody></table></div>'
             f'{"<p class=small>Others receiving votes: " + others + "</p>" if others else ""}</details>')
 
@@ -780,12 +779,10 @@ def npi_status(sport, g):
 
 
 def npi_note(sport):
-    return (f'<p class="small">The NPI game column shows whether a game counts toward the NCAA Power Index (NPI). '
-            f'A game counts when the opponent is a Division III member. '
-            f'The {link(NPI_RULES["reference"], "D3 Stat Lab reference")} lists each school\'s stage.</p>\n'
-            f'<p class="small">Games against third-year provisional and third-year reclassifying members count. '
+    return (f'<p class="small">A game counts toward the NPI when the opponent is a Division III member. '
+            f'Games against third-year provisional and third-year reclassifying members count. '
             f'Games against first- and second-year members, schools reclassifying out of Division III, and exploratory schools do not. '
-            f'Exhibitions never count.</p>\n')
+            f'Exhibitions never count. The {link(NPI_RULES["reference"], "D3 Stat Lab reference")} lists each school\'s stage.</p>\n')
 
 
 def npi_cell(sport, g):
@@ -860,28 +857,28 @@ def sport_section(sport):
 {filter_bar(sport)}
 
 <h2 id="{sport}-week">Next game for each team</h2>
-<p class="small"><span class="tznote">Tipoff times are in your device's time zone.</span> Use the Eastern, Central, and Device buttons at the top to switch.</p>
-<p class="small">Scores refresh every minute while a game is in progress, from each school's live stats feed. At halftime a card shows which team has the possession arrow. The page infers the arrow from the play-by-play, so the card labels it an estimate. <span class="livestamp"></span></p>
+<p class="small"><span class="tznote">Tipoff times are in your device's time zone.</span></p>
+<p class="small">Scores refresh every minute while a game is in progress. At halftime a card shows which team has the possession arrow. The page estimates the arrow from the play-by-play. <span class="livestamp"></span></p>
 {this_week(sport)}
 
 <h2 id="{sport}-standings">Standings</h2>
-<p class="small">Teams with the same MIAA and overall winning percentages are listed by {"D3 Datacast's preseason efficiency rank" if sport == "mbb" else "The D3 Stat Lab's preseason rank"}. The NPI rank is last season's final rank until this season's games count. {massey_note(sport)}Official standings: {link("https://miaa.org/standings.aspx?path=" + ("mbball" if sport == "mbb" else "wbball"), "miaa.org")}. Tournament dates and the tiebreaker evidence are <a href="#tournament">near the bottom of the page</a>.</p>
+<p class="small">Teams with the same MIAA and overall winning percentages are listed by {"D3 Datacast's preseason efficiency rank" if sport == "mbb" else "The D3 Stat Lab's preseason rank"}. The NCAA Power Index (NPI) rank is last season's final rank until this season's games count. {massey_note(sport)}The official standings are on {link("https://miaa.org/standings.aspx?path=" + ("mbball" if sport == "mbb" else "wbball"), "miaa.org")}.</p>
 {standings_table(sport)}
 
-<h2 id="{sport}-teams">The {count} teams</h2>
-<p class="small">One card per team with the links you need. The links are schedule, roster, statistics, live stats, the school's stream, and tickets where the school lists them. The NPI badge opens {link(npi_url, npi_source + "'s " + label + " NPI table")}. The {esc(poll_label)} badge opens the poll. Use Focus to show one team everywhere on the page.</p>
+<h2 id="{sport}-teams">Teams</h2>
+<p class="small">Focus shows only that team in every section of the page.</p>
 <div class="teams">
 {"".join(team_card(sport, s) for s in ordered(sport))}
 </div>
 
-<h2 id="{sport}-poll">{esc(poll_label.split(",")[0])}</h2>
+<h2 id="{sport}-poll">{esc(poll_label)}</h2>
 {poll_section(sport)}
 
 <h2 id="{sport}-numbers">NPI and ratings</h2>
 {numbers_section(sport)}
 
 <h2 id="{sport}-players">Players to know</h2>
-<p class="small">For each team: the top two in points per game and the leader in rebounds, assists, steals, and blocks. The numbers come from the school's official statistics page. The list skips last season's seniors and graduates. It also skips players who transferred or who are missing from a posted {esc(SEASON["season"])} roster, and lists them under the team.</p>
+<p class="small">Players who transferred or are not on the school's posted {esc(SEASON["season"])} roster are listed under the team.</p>
 {players_section(sport)}
 
 <h2 id="{sport}-schedules">Schedules and results</h2>
@@ -907,14 +904,14 @@ def tournament_section():
     calvin24w = link("https://calvinknights.com/news/2024/2/18/calvin-womens-basketball-gains-no-2-seed-and-first-round-bye-for-miaa-tournament.aspx", "Calvin release, February 18, 2024")
     return f'''<section class="rules" id="tournament">
 <h2>2027 MIAA Tournaments</h2>
-<p class="small">Checked October 3, 2026. The MIAA lists no 2027 tournament dates, brackets, or hosts yet. This section gives last season's format and a projection from it.</p>
+<p class="small">As of October 3, 2026, the MIAA lists no 2027 tournament dates, brackets, or hosts.</p>
 <div class="rulegrid">
 <article class="rule">
 <h3>Format, from the 2025-26 tournaments</h3>
 <ul>
-<li>Six teams qualify. The top two seeds skip the first round. The higher seed hosts each first-round game.</li>
+<li>The top six teams in the MIAA standings qualify for the tournament. The top two seeds skip the first round. The higher seed hosts each first-round game.</li>
 <li>The #1 seed hosts the semifinals and the final, and keeps hosting the final after a semifinal loss. In 2026 Olivet, the men's #1 seed, lost its semifinal to Trine. Hope beat Trine in the final at Olivet the next night.</li>
-<li>Men: first round on Tuesday, semifinals on Friday, final on Saturday. Women: first round on Wednesday, semifinals on Friday, final on Saturday.</li>
+<li>The first round is on Tuesday for the men and Wednesday for the women. The semifinals are on Friday. The finals are on Saturday.</li>
 <li>The regular-season champion is the team with the best MIAA won-loss record. The tournament champion gets the conference's automatic bid to the NCAA Division III Championship.</li>
 </ul>
 <p class="small">Sources: the MIAA's {det}, {champs}, {tc_m}, and {tc_w}. Also {olivet26} and {hope26}.</p>
@@ -923,10 +920,10 @@ def tournament_section():
 <h3>Projected 2027 dates</h3>
 <p>The schedules on this page end on Saturday, February 20 and Sunday, February 21, 2027. If the MIAA keeps the 2026 pattern, the tournaments fall on these days. None of these dates is official.</p>
 <ul>
-<li>Men: first round on Tuesday, February 23. Semifinals on Friday, February 26. Final on Saturday, February 27, 2027.</li>
-<li>Women: first round on Wednesday, February 24. Semifinals on Friday, February 26. Final on Saturday, February 27, 2027.</li>
+<li>Men: the first round is on Tuesday, February 23, the semifinals are on Friday, February 26, and the final is on Saturday, February 27, 2027.</li>
+<li>Women: the first round is on Wednesday, February 24. The semifinals and the final are on the same days as the men's.</li>
 </ul>
-<p class="small">The MIAA posts one tournament page per sport. The {tc_m} and {tc_w} list every game with the score, a box score, and each school's recap. They also link to tickets, the program, standings, and statistics. The 2027 pages will probably appear in the last week of the regular season, in the same form. Tickets go through the {tickets}.</p>
+<p class="small">The {tc_m} and {tc_w} have the scores, box scores, and recaps. The 2027 pages will probably appear in the last week of the regular season. Tickets go through the {tickets}.</p>
 </article>
 </div>
 
@@ -934,11 +931,9 @@ def tournament_section():
 <p><b>The MIAA does not publish its basketball tiebreaker rules.</b> As of October 3, 2026, miaa.org has no handbook, bylaws, sport regulations, or tiebreaker procedure for men's or women's basketball. The conference's {det} says that the champion is the team with the best MIAA won-loss record. It says that the tournament champion gets the NCAA bid. It does not say how the MIAA orders teams with the same record.</p>
 <p>These rules decide seeds, first-round byes, home games, and in a tie for first place the regular-season title. They affect every team, player, and fan in the conference, and the conference should post them where anyone can read them.</p>
 <p>Peer Division III leagues do. The College Conference of Illinois and Wisconsin (CCIW), for example, posts its {cciw} on its public site.</p>
-<p>This page will link to the MIAA's document the day it appears. Until then, the best available evidence is the school releases and fan posts below.</p>
-<p class="small">Documents at miaa.net belong to the Mid-America Intercollegiate Athletics Association, a Division II league, and do not apply here.</p>
 <article class="rule">
 <h3>Evidence for each tiebreaker</h3>
-<p>This order is an inference from the three ties below and the fan posts. The MIAA does not publish it. Each step says how much evidence backs it.</p>
+<p>This order is an inference from the three ties below and the fan posts.</p>
 <ol>
 <li><b>Head-to-head record among the tied teams.</b> Every source lists this first. In all three verified ties the teams split, so it decided nothing.</li>
 <li><b>Record against the other teams, one at a time, from the top of the standings down.</b> Confirmed by the 2024 men's race. Trine and Calvin split, Trine went 2-0 against third-place Hope, and Calvin went 1-1. Trine got the #1 seed even though Calvin had the better second-half record, 6-1 to 5-2. So this step comes before the second-half step.</li>
@@ -955,7 +950,7 @@ def tournament_section():
 <tr><td class="lead">Women 2023-24, Calvin and Trine, 12-4</td><td>1-1</td><td>Both 0-2 vs. Hope, both 1-1 vs. Albion, both 2-0 vs. everyone else</td><td>6-2 each</td><td>Calvin 6-2, Trine 5-3</td><td>Calvin #2 seed</td></tr>
 <tr><td class="lead">Men 2023-24, Trine and Calvin, 12-2</td><td>1-1</td><td>Trine 2-0 vs. Hope, Calvin 1-1 vs. Hope</td><td>6-1 each</td><td>Trine 5-2, Calvin 6-1</td><td>Trine #1 seed</td></tr>
 </tbody></table></div>
-<p class="small">The records come from the schools' schedule pages for those seasons. Second half means each team's last eight (women) or seven (men) conference games, which were the second meetings with each opponent in each case.</p>
+<p class="small">Second half means each team's last eight (women) or seven (men) conference games, which were the second meetings with each opponent in each case.</p>
 </details>
 </article>
 <div class="rulegrid">
@@ -969,7 +964,7 @@ def tournament_section():
 </article>
 <article class="rule">
 <h3>Fan posts on d3boards.com</h3>
-<p class="small">These are forum posts. The posters disagree with each other on the order of the steps. None of it is official. Each quote shows the poster and the date. The quotes do not link to the d3boards.com threads.</p>
+<p class="small">The posters disagree with each other on the order of the steps. None of it is official.</p>
 <ul>
 <li><b>HOPEful</b>, quoted by deiscanton, d3boards.com, January 28, 2022. The MIAA order is head to head, then results against the other teams in descending order of the standings, then record in road league games.</li>
 <li><b>deiscanton</b>, d3boards.com, January 28, 2022. The post says the fourth MIAA step "apparently is best record/winning pct in the second half of the double round robin." The fifth is a coin flip. The same post says that the conference does not publish the list on its website.</li>
@@ -1404,7 +1399,7 @@ def main():
 <meta name="theme-color" content="#f4f3ef" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#15181d" media="(prefers-color-scheme: dark)">
 <title>{esc(SITE_NAME)}</title>
-<meta name="ste-allow" content="ET,PM,AM,MI,IN,OH,FL,TBA,D3,NCAA,II,III,SUNY,WPI,RPI,TCNJ,second half">
+<meta name="ste-allow" content="ET,PM,AM,MI,IN,OH,FL,WI,WA,MTI,TBA,D3,NCAA,II,III,SUNY,WPI,RPI,TCNJ,second half">
 <meta name="description" content="MIAA Division III basketball, men's and women's, on one page: schedules, live scores, records, standings, D3hoops.com poll, NPI rank, rosters, stats, and where to watch.">
 <link rel="icon" href="assets/miaa.png"><link rel="apple-touch-icon" href="assets/miaa.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
