@@ -4,7 +4,7 @@
 # eight evening runs between 22:00 and 01:30 UTC started. Olivet's game at Wheaton (Ill.) never reached the
 # page. A dispatched run starts within seconds.
 #
-# A run is due in two cases. Inside the workflow's evening windows, it is due when the newest run started more
+# Inside the workflow's evening windows, a run is due when the newest run started more
 # than 25 minutes ago. The windows are 22:00 to 05:59 UTC in season, plus Saturday 16:00 to 21:59 UTC. At any
 # other time it is due after 5 hours 50 minutes (the four-times-a-day cron). The workflow takes one run at a
 # time, so the script skips when a run is already queued or running.

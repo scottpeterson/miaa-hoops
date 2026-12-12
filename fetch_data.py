@@ -489,9 +489,11 @@ def hub_games():
 def hub_host_listings(teams, sport, hub):
     """Corrects road games at non-members from the host's own hub listing. Two schedule pages can disagree on a tipoff
     time. On 2026-12-11, Hope's page listed its game at Whitman at 3:30 PM Pacific. Whitman's page and FloSports
-    said 4:00. The host's listing wins, as on tonightind3wbb.com. If the member's row has no video link, the
-    listing gives one. If the location names no gym, the listing gives it (Sherwood Athletic Center). The fetcher
-    reads members' own pages directly, so this function corrects only games at non-member hosts.
+    said 4:00. The host's listing wins, as on tonightind3wbb.com.
+
+    If the member's row has no video link, the listing gives one. If the location names no gym, the listing gives
+    it (Sherwood Athletic Center). The fetcher reads members' own pages directly, so this function corrects only
+    games at non-member hosts.
 
     A listing is the host's when its school is the home team. A listing matches a game when all four are true:
     - The listing's sport matches the game's.
@@ -946,7 +948,7 @@ def manual_poll(sport):
 
 
 def massey_ranks(sport):
-    """Each member's Massey D3 rank from content/massey_ranks.json.
+    """Return each member's Massey D3 rank from content/massey_ranks.json.
 
     Massey's Cloudflare check refuses requests from Actions. The d3-bball-npi
     morning run (7:55 AM Eastern) reads both Massey pages in Chrome and pushes

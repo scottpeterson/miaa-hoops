@@ -294,9 +294,9 @@ def upcoming_games(team):
 
 
 def featured_games(sport):
-    """One game per team. The function takes the first of these that exists: a game in progress, an upcoming game
-    today (Eastern date), a final from today, the next game within 8 days, or the next game on the schedule. A final from an earlier day never appears.
-    The team's next game takes its place."""
+    """Return one game per team. The function takes a game in progress first. Next come an upcoming game today
+    (Eastern date), then a final from today. After those come the next game within 8 days, then the next game on
+    the schedule. A final from an earlier day never appears. The team's next game takes its place."""
     best = {}
     rank = {"in": 0, "today": 1, "post": 2, "pre": 3, "far": 4}
     today = NOW.astimezone(EASTERN).date()
@@ -535,7 +535,7 @@ def team_card(sport, school):
 def cells(values, tag="td", text_cols=(), lead_cols=1):
     """Return the cells of one table row. The first `lead_cols` columns (rank, team) are
     left-aligned (class lead). Columns in `text_cols` are text and also left-aligned. Every other
-    column is numeric (class num), right-aligned with its header, so place values line up.
+    column is numeric (class num). Its cells and its header are right-aligned, so place values line up.
     A value is an HTML string, or an (html, extra_class) pair."""
     out = []
     for i, v in enumerate(values):
@@ -1216,7 +1216,7 @@ function bonusText(ctx,H,V){
 // 3. In a quarters game, each quarter start after the first uses it.
 const arrows=new Map();
 function arrowFrom(plays,regulation){
-  // plays: oldest first, each {team, period, text}. team is 'H' or 'V'.
+  // plays is in order, oldest first. Each play has team, period, and text fields. team is 'H' or 'V'.
   const first=plays.find(p=>p.team&&!/^(START|END|SUBS?|COMMERCIAL|TIMEOUT|FULL|SHORT|MEDIA)$/i.test(p.type||''));
   if(!first)return null;
   let holder=first.team==='H'?'V':'H';

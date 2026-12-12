@@ -739,7 +739,7 @@ function bonusText(ctx,H,V){
 // 3. In a quarters game, each quarter start after the first uses it.
 const arrows=new Map();
 function arrowFrom(plays,regulation){
-  // plays: oldest first, each {team, period, text}. team is 'H' or 'V'.
+  // plays is in order, oldest first. Each play has team, period, and text fields. team is 'H' or 'V'.
   const first=plays.find(p=>p.team&&!/^(START|END|SUBS?|COMMERCIAL|TIMEOUT|FULL|SHORT|MEDIA)$/i.test(p.type||''));
   if(!first)return null;
   let holder=first.team==='H'?'V':'H';
