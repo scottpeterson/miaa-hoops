@@ -861,7 +861,7 @@ def sport_section(sport):
 
 <h2 id="{sport}-week">Next game for each team</h2>
 <p class="small"><span class="tznote">Tipoff times are in your device's time zone.</span> Use the Eastern, Central, and Device buttons at the top to switch.</p>
-<p class="small">Scores refresh every minute while a game is in progress, from each school's live stats feed. During a game a card shows the clock, the score, the bonus, and the last play. At halftime it shows which team holds the possession arrow. The page infers the arrow from the play-by-play, so the card labels it an estimate. <span class="livestamp"></span></p>
+<p class="small">Scores refresh every minute while a game is in progress, from each school's live stats feed. At halftime a card shows which team has the possession arrow. The page infers the arrow from the play-by-play, so the card labels it an estimate. <span class="livestamp"></span></p>
 {this_week(sport)}
 
 <h2 id="{sport}-standings">Standings</h2>
