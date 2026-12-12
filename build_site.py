@@ -23,14 +23,15 @@ SITE_NAME = "MIAA Hoops Dashboard"
 
 
 # Canonical team names. The D3 Stat Lab, tonightind3wbb.com, School Report Cards,
-# and the team PDFs all show the Display name from the master school mapping
-# (d3-bball-npi "D3 Schools Name Mapping.csv"), published as the d3-schools
-# package. Schedule pages and D3hoops.com use their own spellings ("Wis.-La
-# Crosse", "Washington U."), so every non-member name a reader sees goes through
+# and the team PDFs show the Display name from the master school mapping
+# (d3-bball-npi "D3 Schools Name Mapping.csv"). The d3-schools package publishes it.
+# Schedule pages and D3hoops.com use their own spellings ("Wis.-La Crosse",
+# "Washington U."), so every non-member name a reader sees goes through
 # display_name(). Matching keeps the source spellings: only the text changes.
 # A name the package does not know (NAIA and junior colleges) shows as written.
-# A build without the package used to fall back to source names silently, and a
-# local build pushed raw names to the live page on 2026-11-17. Stop instead.
+#
+# A build without the package once fell back to source names with no warning.
+# On 2026-11-17 a local build pushed raw names to the live page. Stop instead.
 try:
     from d3_schools import SchoolRegistry
 except ImportError:
@@ -279,8 +280,8 @@ def perspective(school, g, twin):
 # ---------------------------------------------------------------- sections
 
 def stale_pre(g):
-    """True for a game still marked "pre" after the page's live window has closed. The school played it without
-    posting a result, usually an exhibition (Kalamazoo at Western Michigan, 2026-11-05), so it is no longer anyone's
+    """True for a game whose state is still "pre" after the page's live window closed. The school played it without
+    posting a result, usually an exhibition (Kalamazoo at Western Michigan, 2026-11-05). It is no longer anyone's
     next game. The window matches inWindow() in the page script: 8 hours after tipoff, or through 3 a.m. Eastern
     after a TBA game's date."""
     return g["state"] == "pre" and NOW > live_window_end(g)
@@ -293,8 +294,9 @@ def upcoming_games(team):
 
 
 def featured_games(sport):
-    """One game per team: in progress, an upcoming game today (Eastern date), a final from today, the next game
-    within 8 days, or the next game at all. A final from an earlier day never appears; the team's next game does."""
+    """One game per team, the first that exists: in progress, an upcoming game today (Eastern date), a final from
+    today, the next game within 8 days, or the next game on the schedule. A final from an earlier day never appears.
+    The team's next game takes its place."""
     best = {}
     rank = {"in": 0, "today": 1, "post": 2, "pre": 3, "far": 4}
     today = NOW.astimezone(EASTERN).date()
@@ -532,9 +534,9 @@ def team_card(sport, school):
 
 def cells(values, tag="td", text_cols=(), lead_cols=1):
     """Return the cells of one table row. The first `lead_cols` columns (rank, team) are
-    left-aligned (class lead), columns in `text_cols` hold text (left-aligned), and every
-    other column is numeric (class num, right-aligned, header included) so place values
-    line up. A value is an HTML string, or an (html, extra_class) pair."""
+    left-aligned (class lead). Columns in `text_cols` are text, left-aligned. Every other
+    column is numeric (class num), right-aligned with its header, so place values line up.
+    A value is an HTML string, or an (html, extra_class) pair."""
     out = []
     for i, v in enumerate(values):
         html, extra = v if isinstance(v, tuple) else (v, "")
@@ -658,8 +660,8 @@ def when_updated(raw):
 
 def pct_text(raw, chance=False):
     """'41.33%' -> '41%'. Percentages show as whole numbers (TERMINOLOGY.md formats).
-    With chance=True the value is a simulation chance: one that rounds to 0 or 100 shows as <1% or >99%,
-    because a simulated 0.0% does not mean the team is eliminated. Text that is not a percentage passes through."""
+    With chance=True the value is a simulation chance. A simulated 0.0% does not mean the team is eliminated,
+    so a chance that rounds to 0 or 100 shows as <1% or >99%. Other text passes through unchanged."""
     m = re.fullmatch(r"\s*(-?\d+(?:\.\d+)?)\s*%\s*", str(raw or ""))
     if not m:
         return raw
@@ -668,7 +670,7 @@ def pct_text(raw, chance=False):
         return "<1%"
     if chance and v >= 99.5:
         return ">99%"
-    # Round half up (70.5% -> 71%); Python's round() would send 70.5 to the even 70.
+    # Round half up (70.5% -> 71%). Python's round() sends 70.5 to the even 70.
     return f"{math.floor(v + 0.5)}%"
 
 
@@ -713,7 +715,8 @@ def players_section(sport):
 
 
 def _plain(name):
-    """Comparable form of a team name: no parentheses, school words, or punctuation; Wisconsin campuses as UW."""
+    """Comparable form of a team name, with no parentheses, school words, or punctuation.
+    Wisconsin campuses become "uw-" (University of Wisconsin)."""
     n = re.sub(r"\([^)]*\)", " ", name.lower())
     n = re.sub(r"\b(university of wisconsin|wisconsin|wis\.)-", "uw-", n)
     n = re.sub(r"^the |\b(university|college) of |\b(university|college)\b", " ", n)
@@ -1075,7 +1078,8 @@ document.querySelectorAll('.th').forEach(b=>b.addEventListener('click',()=>{root
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',paintTheme);
 paintTheme();
 
-// Sport and team live in the hash (#wbb or #wbb/hope) so a view can be shared; the last sport is also remembered.
+// The URL hash keeps the sport and team (#wbb or #wbb/hope), so a reader can share a view.
+// localStorage keeps the last sport.
 let sport='mbb',team='';
 function readHash(){const h=location.hash.replace(/^#/,'');const m=/^(mbb|wbb)(?:\/([a-z]+))?$/.exec(h);if(m){sport=m[1];team=m[2]||'';return true;}return false;}
 if(!readHash()){const s=load('miaa-sport');if(s==='wbb'||s==='mbb')sport=s;}
@@ -1087,7 +1091,7 @@ function paintSport(){
 }
 document.querySelectorAll('.sp').forEach(b=>b.addEventListener('click',()=>{sport=b.dataset.sport;team='';paintSport();paintFilter();writeHash();}));
 
-// Team filter: hide everything that is not about the team; tables and tabs keep their rows and dim the others.
+// Team filter: hide every element that is not about the team. Tables and tabs keep all rows and dim the others.
 function paintFilter(){
   const sec=document.querySelector('.sport[data-sport="'+sport+'"]');if(!sec)return;
   document.querySelectorAll('.sport').forEach(s=>s.classList.remove('filtered'));
@@ -1118,7 +1122,7 @@ document.querySelectorAll('.search input').forEach(inp=>{
 window.addEventListener('hashchange',()=>{if(readHash()){paintSport();paintFilter();}});
 paintSport();paintFilter();writeHash();
 
-// Tipoff times in the chosen time zone: Eastern, Central, or the device's own.
+// Tipoff times in the chosen time zone (Eastern, Central, or the device's time zone).
 const deviceTz=Intl.DateTimeFormat().resolvedOptions().timeZone||'America/Detroit';
 const tzNames={'America/Detroit':'Eastern time','America/Chicago':'Central time'};
 let tzChoice=load('miaa-tz')||'local';
@@ -1154,9 +1158,9 @@ tick();setInterval(tick,60000);
 const cards=[...document.querySelectorAll('.game[data-game]')];
 function etParts(iso){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Detroit',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date(iso));const g=k=>p.find(x=>x.type===k).value;return {y:g('year'),m:g('month'),d:g('day')};}
 function mdy(iso){const t=etParts(iso);return t.m+'/'+t.d+'/'+t.y;}
-// A game with a feed is read until the feed calls it final. A timed game: from 30 minutes before tipoff to 8 hours
-// after, which covers delays and the late game of a doubleheader. A TBA game carries a placeholder time, so it is
-// read all of its scheduled day in Eastern time, through 3 a.m. the next morning.
+// The page reads a game's feed until the feed calls it final. For a game with a time, the window runs from
+// 30 minutes before tipoff to 8 hours after, to cover delays and the late game of a doubleheader. A TBA game
+// has a placeholder time. The page reads it all of its scheduled day in Eastern time, through 3 a.m. the next day.
 function inWindow(c,now){
   if(c.classList.contains('live'))return true;
   if(c.dataset.tbd)return mdy(new Date(now-3*3600000).toISOString())===mdy(c.dataset.date);
@@ -1165,11 +1169,12 @@ function inWindow(c,now){
 function windowOpen(){const now=Date.now();return cards.some(c=>inWindow(c,now));}
 function escHtml(t){return String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function ordinal(n){return ['','1st','2nd','3rd','4th'][n]||'';}
-// Crews write players as "Last,First" or "LAST,FIRST"; readers want "First Last".
+// Stat crews write players as "Last,First" or "LAST,FIRST". The page shows "First Last".
 function fixNames(t){return String(t||'').replace(/\b([A-Z][\w'\-]+(?:,? (?:Jr|Sr|II|III|IV)\.?)?),([A-Z][\w'\-.]+)\b/g,(m,a,b)=>cap(b)+' '+cap(a));}
 function cap(s){return s.length>3&&s===s.toUpperCase()?s.charAt(0)+s.slice(1).toLowerCase():s;}
 function fmtClock(sec){sec=Math.max(0,+sec||0);return Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0');}
-// Period labels: two 20-minute halves for the men, four 10-minute quarters for the women, then OT.
+// Period labels. The men play two 20-minute halves ("1st half"). The women play four 10-minute quarters
+// ("1st quarter"). Overtime periods show as OT, OT2, and so on.
 function periodLabel(period,regulation){
   if(period>regulation)return 'OT'+(period-regulation>1?period-regulation:'');
   return regulation===2?ordinal(period)+' half':ordinal(period)+' quarter';
@@ -1205,11 +1210,13 @@ function bonusText(ctx,H,V){
   const out=[];String(ctx||'').split(';').forEach(tok=>{const m=/^\s*(.+?)\s+BONUS(2?)\s*$/i.exec(tok);if(m)out.push(m[1]+(m[2]?' in the double bonus':' in the bonus'));});
   return out.join(', ');
 }
-// Possession arrow. No feed publishes it, so the page infers it: the team that did not get the opening possession
-// has the arrow first, each held ball flips it, and in a quarters game each quarter start after the first uses it.
+// Possession arrow. No feed publishes it, so the page infers it from the play-by-play:
+// 1. The team that did not get the opening possession has the arrow first.
+// 2. Each held ball flips it.
+// 3. In a quarters game, each quarter start after the first uses it.
 const arrows=new Map();
 function arrowFrom(plays,regulation){
-  // plays: oldest first, each {team, period, text}; team is 'H' or 'V'.
+  // plays: oldest first, each {team, period, text}. team is 'H' or 'V'.
   const first=plays.find(p=>p.team&&!/^(START|END|SUBS?|COMMERCIAL|TIMEOUT|FULL|SHORT|MEDIA)$/i.test(p.type||''));
   if(!first)return null;
   let holder=first.team==='H'?'V':'H';
@@ -1232,7 +1239,8 @@ function prestoArrow(x,regulation){
   const plays=[];x.querySelectorAll('plays period').forEach(per=>{const n=+per.getAttribute('number')||0;per.querySelectorAll('play').forEach(p=>plays.push({team:p.getAttribute('vh'),period:n,type:p.getAttribute('action'),text:(p.getAttribute('action')||'')+' '+(p.getAttribute('type')||'')}));});
   return arrowFrom(plays,regulation);
 }
-// Share of regulation played: halves of 20 minutes for the men, quarters of 10 for the women, 5-minute overtimes.
+// Share of regulation played. The men play two 20-minute halves, the women four 10-minute quarters.
+// Each overtime is 5 minutes.
 function progressOf(period,clockSec,regulation){
   const len=regulation===2?1200:600,total=regulation*len;
   if(period<=regulation)return((period-1)*len+(len-clockSec))/total;
@@ -1255,13 +1263,13 @@ function sortCards(){
     items.forEach(c=>box.appendChild(c));
   });
 }
-// Team-name match between a card and a feed side. A neutral-site host's feed shows whatever game the crew is
-// working, often the host's own, so a feed counts only when one side names our team.
+// Team-name match between a card and a feed side. A neutral-site host's feed shows the game its crew is working,
+// often the host's own. A feed counts only when one side names our team.
 const GENERIC=new Set(['university','college','of','the','at','and','state','st','u','univ']);
 function nameTokens(s){return new Set(String(s||'').toLowerCase().replace(/[^a-z0-9 ]+/g,' ').split(' ').filter(w=>w.length>1&&!GENERIC.has(w)));}
 function overlap(a,b){const A=nameTokens(a);let n=0;nameTokens(b).forEach(w=>{if(A.has(w))n++;});return n;}
-// Returns the feed oriented to the card: 'home' is the card's home side (our team when data-home is 1), or null
-// when neither side of the feed is our team.
+// Returns the feed oriented to the card, with 'home' as the card's home side (our team when data-home is 1).
+// Returns null when neither side of the feed is our team.
 function orient(el,f,hName,vName){
   const usH=overlap(el.dataset.us,hName),usV=overlap(el.dataset.us,vName);
   if(!usH&&!usV)return null;
@@ -1269,10 +1277,10 @@ function orient(el,f,hName,vName){
   if(weAreFeedHome!==(el.dataset.home==='1'))[f.home,f.away]=[f.away,f.home];
   return f;
 }
-// A Sidearm host runs one feed per court (wbball, wbball2, wbball3). A schedule page links the first court even
-// when the game is on the second (Calvin vs DePauw at Hope, 2026-11-13: the wbball feed still showed Hope's game
-// from Nov 7 while wbball2 carried Calvin). After tipoff, a feed that does not show the game sends the page to the
-// host's other courts, once every PROBE_MS; the court that shows the game becomes the card's feed.
+// A Sidearm host runs one feed per court (wbball, wbball2, wbball3). A schedule page can link the first court for
+// a game on the second. On 2026-11-13, for Calvin vs DePauw at Hope, the wbball feed still showed Hope's game from
+// Nov 7, and wbball2 had Calvin. After tipoff, if a feed does not show the game, the page tries the host's other
+// courts once every PROBE_MS. The court that shows the game becomes the card's feed.
 const SIBLING_COURTS=2,PROBE_MS=10*60000;
 function siblingFeeds(url){
   const m=/^(https:\/\/sidearmstats\.com\/[^/]+\/)([a-z]+?)(\d*)\/game\.json$/.exec(url||'');
@@ -1280,8 +1288,8 @@ function siblingFeeds(url){
   const folders=[m[2]];for(let n=2;n<=SIBLING_COURTS+1;n++)folders.push(m[2]+n);
   return folders.filter(x=>x!==m[2]+m[3]).map(x=>m[1]+x+'/game.json');
 }
-// One read of a Sidearm feed, oriented to the card, or null when the feed has not started, shows another day, or
-// names neither team.
+// One read of a Sidearm feed, oriented to the card. Returns null when the feed is not started, shows another
+// day, or names neither team.
 async function sidearmState(el,url,day){
   const r=await fetch(url,{cache:'no-store'});if(!r.ok)return null;
   const g=(await r.json()).Game;
@@ -1370,7 +1378,7 @@ document.querySelectorAll('.sport').forEach(sec=>{
   sec.querySelectorAll('.tablink').forEach(a=>a.addEventListener('click',()=>showTab(sec,a.dataset.tab)));
 });
 })();
-// Sortable tables: click a header to sort by that column; click again to reverse.
+// Sortable tables. A click on a header sorts by that column. A second click reverses the order.
 (function(){
 function cellKey(td){if(!td)return '';const t=td.querySelector('time[datetime]');const raw=td.dataset.sort!==undefined?td.dataset.sort:t?t.getAttribute('datetime'):td.textContent.trim();const n=parseFloat(String(raw).replace(/[,%#$]/g,''));return isNaN(n)||!/^[-+#$]?[\d.,]+%?$/.test(String(raw).replace(/\s/g,''))?String(raw).toLowerCase():n;}
 document.querySelectorAll('table').forEach(t=>{
@@ -1387,8 +1395,8 @@ document.querySelectorAll('table').forEach(t=>{
 
 
 def main():
-    # Update line in the approved format "Updated November 12, 2026, 7:14 AM ET", from the time the school data
-    # was fetched: that is the age of what the reader sees. Live scores carry their own "checked" time.
+    # Update line in the approved format "Updated November 12, 2026, 7:14 AM ET". The time is when the fetch read
+    # the school data, which is the age of what the reader sees. Live scores have their own "checked" time.
     fetched = datetime.fromisoformat(SEASON["fetched_at"]).astimezone(EASTERN).strftime("%B %-d, %Y, %-I:%M %p")
     css = CSS.replace("__LIGHT__", color_vars(light_variant)).replace("__DARK__", color_vars(dark_variant))
     page = f"""<!doctype html>

@@ -601,7 +601,8 @@ document.querySelectorAll('.th').forEach(b=>b.addEventListener('click',()=>{root
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',paintTheme);
 paintTheme();
 
-// Sport and team live in the hash (#wbb or #wbb/hope) so a view can be shared; the last sport is also remembered.
+// The URL hash keeps the sport and team (#wbb or #wbb/hope), so a reader can share a view.
+// localStorage keeps the last sport.
 let sport='mbb',team='';
 function readHash(){const h=location.hash.replace(/^#/,'');const m=/^(mbb|wbb)(?:\/([a-z]+))?$/.exec(h);if(m){sport=m[1];team=m[2]||'';return true;}return false;}
 if(!readHash()){const s=load('miaa-sport');if(s==='wbb'||s==='mbb')sport=s;}
@@ -613,7 +614,7 @@ function paintSport(){
 }
 document.querySelectorAll('.sp').forEach(b=>b.addEventListener('click',()=>{sport=b.dataset.sport;team='';paintSport();paintFilter();writeHash();}));
 
-// Team filter: hide everything that is not about the team; tables and tabs keep their rows and dim the others.
+// Team filter: hide every element that is not about the team. Tables and tabs keep all rows and dim the others.
 function paintFilter(){
   const sec=document.querySelector('.sport[data-sport="'+sport+'"]');if(!sec)return;
   document.querySelectorAll('.sport').forEach(s=>s.classList.remove('filtered'));
@@ -644,7 +645,7 @@ document.querySelectorAll('.search input').forEach(inp=>{
 window.addEventListener('hashchange',()=>{if(readHash()){paintSport();paintFilter();}});
 paintSport();paintFilter();writeHash();
 
-// Tipoff times in the chosen time zone: Eastern, Central, or the device's own.
+// Tipoff times in the chosen time zone (Eastern, Central, or the device's time zone).
 const deviceTz=Intl.DateTimeFormat().resolvedOptions().timeZone||'America/Detroit';
 const tzNames={'America/Detroit':'Eastern time','America/Chicago':'Central time'};
 let tzChoice=load('miaa-tz')||'local';
@@ -680,9 +681,9 @@ tick();setInterval(tick,60000);
 const cards=[...document.querySelectorAll('.game[data-game]')];
 function etParts(iso){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Detroit',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date(iso));const g=k=>p.find(x=>x.type===k).value;return {y:g('year'),m:g('month'),d:g('day')};}
 function mdy(iso){const t=etParts(iso);return t.m+'/'+t.d+'/'+t.y;}
-// A game with a feed is read until the feed calls it final. A timed game: from 30 minutes before tipoff to 8 hours
-// after, which covers delays and the late game of a doubleheader. A TBA game carries a placeholder time, so it is
-// read all of its scheduled day in Eastern time, through 3 a.m. the next morning.
+// The page reads a game's feed until the feed calls it final. For a game with a time, the window runs from
+// 30 minutes before tipoff to 8 hours after, to cover delays and the late game of a doubleheader. A TBA game
+// has a placeholder time. The page reads it all of its scheduled day in Eastern time, through 3 a.m. the next day.
 function inWindow(c,now){
   if(c.classList.contains('live'))return true;
   if(c.dataset.tbd)return mdy(new Date(now-3*3600000).toISOString())===mdy(c.dataset.date);
@@ -691,11 +692,12 @@ function inWindow(c,now){
 function windowOpen(){const now=Date.now();return cards.some(c=>inWindow(c,now));}
 function escHtml(t){return String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function ordinal(n){return ['','1st','2nd','3rd','4th'][n]||'';}
-// Crews write players as "Last,First" or "LAST,FIRST"; readers want "First Last".
+// Stat crews write players as "Last,First" or "LAST,FIRST". The page shows "First Last".
 function fixNames(t){return String(t||'').replace(/\b([A-Z][\w'\-]+(?:,? (?:Jr|Sr|II|III|IV)\.?)?),([A-Z][\w'\-.]+)\b/g,(m,a,b)=>cap(b)+' '+cap(a));}
 function cap(s){return s.length>3&&s===s.toUpperCase()?s.charAt(0)+s.slice(1).toLowerCase():s;}
 function fmtClock(sec){sec=Math.max(0,+sec||0);return Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0');}
-// Period labels: two 20-minute halves for the men, four 10-minute quarters for the women, then OT.
+// Period labels. The men play two 20-minute halves ("1st half"). The women play four 10-minute quarters
+// ("1st quarter"). Overtime periods show as OT, OT2, and so on.
 function periodLabel(period,regulation){
   if(period>regulation)return 'OT'+(period-regulation>1?period-regulation:'');
   return regulation===2?ordinal(period)+' half':ordinal(period)+' quarter';
@@ -731,11 +733,13 @@ function bonusText(ctx,H,V){
   const out=[];String(ctx||'').split(';').forEach(tok=>{const m=/^\s*(.+?)\s+BONUS(2?)\s*$/i.exec(tok);if(m)out.push(m[1]+(m[2]?' in the double bonus':' in the bonus'));});
   return out.join(', ');
 }
-// Possession arrow. No feed publishes it, so the page infers it: the team that did not get the opening possession
-// has the arrow first, each held ball flips it, and in a quarters game each quarter start after the first uses it.
+// Possession arrow. No feed publishes it, so the page infers it from the play-by-play:
+// 1. The team that did not get the opening possession has the arrow first.
+// 2. Each held ball flips it.
+// 3. In a quarters game, each quarter start after the first uses it.
 const arrows=new Map();
 function arrowFrom(plays,regulation){
-  // plays: oldest first, each {team, period, text}; team is 'H' or 'V'.
+  // plays: oldest first, each {team, period, text}. team is 'H' or 'V'.
   const first=plays.find(p=>p.team&&!/^(START|END|SUBS?|COMMERCIAL|TIMEOUT|FULL|SHORT|MEDIA)$/i.test(p.type||''));
   if(!first)return null;
   let holder=first.team==='H'?'V':'H';
@@ -758,7 +762,8 @@ function prestoArrow(x,regulation){
   const plays=[];x.querySelectorAll('plays period').forEach(per=>{const n=+per.getAttribute('number')||0;per.querySelectorAll('play').forEach(p=>plays.push({team:p.getAttribute('vh'),period:n,type:p.getAttribute('action'),text:(p.getAttribute('action')||'')+' '+(p.getAttribute('type')||'')}));});
   return arrowFrom(plays,regulation);
 }
-// Share of regulation played: halves of 20 minutes for the men, quarters of 10 for the women, 5-minute overtimes.
+// Share of regulation played. The men play two 20-minute halves, the women four 10-minute quarters.
+// Each overtime is 5 minutes.
 function progressOf(period,clockSec,regulation){
   const len=regulation===2?1200:600,total=regulation*len;
   if(period<=regulation)return((period-1)*len+(len-clockSec))/total;
@@ -781,13 +786,13 @@ function sortCards(){
     items.forEach(c=>box.appendChild(c));
   });
 }
-// Team-name match between a card and a feed side. A neutral-site host's feed shows whatever game the crew is
-// working, often the host's own, so a feed counts only when one side names our team.
+// Team-name match between a card and a feed side. A neutral-site host's feed shows the game its crew is working,
+// often the host's own. A feed counts only when one side names our team.
 const GENERIC=new Set(['university','college','of','the','at','and','state','st','u','univ']);
 function nameTokens(s){return new Set(String(s||'').toLowerCase().replace(/[^a-z0-9 ]+/g,' ').split(' ').filter(w=>w.length>1&&!GENERIC.has(w)));}
 function overlap(a,b){const A=nameTokens(a);let n=0;nameTokens(b).forEach(w=>{if(A.has(w))n++;});return n;}
-// Returns the feed oriented to the card: 'home' is the card's home side (our team when data-home is 1), or null
-// when neither side of the feed is our team.
+// Returns the feed oriented to the card, with 'home' as the card's home side (our team when data-home is 1).
+// Returns null when neither side of the feed is our team.
 function orient(el,f,hName,vName){
   const usH=overlap(el.dataset.us,hName),usV=overlap(el.dataset.us,vName);
   if(!usH&&!usV)return null;
@@ -795,10 +800,10 @@ function orient(el,f,hName,vName){
   if(weAreFeedHome!==(el.dataset.home==='1'))[f.home,f.away]=[f.away,f.home];
   return f;
 }
-// A Sidearm host runs one feed per court (wbball, wbball2, wbball3). A schedule page links the first court even
-// when the game is on the second (Calvin vs DePauw at Hope, 2026-11-13: the wbball feed still showed Hope's game
-// from Nov 7 while wbball2 carried Calvin). After tipoff, a feed that does not show the game sends the page to the
-// host's other courts, once every PROBE_MS; the court that shows the game becomes the card's feed.
+// A Sidearm host runs one feed per court (wbball, wbball2, wbball3). A schedule page can link the first court for
+// a game on the second. On 2026-11-13, for Calvin vs DePauw at Hope, the wbball feed still showed Hope's game from
+// Nov 7, and wbball2 had Calvin. After tipoff, if a feed does not show the game, the page tries the host's other
+// courts once every PROBE_MS. The court that shows the game becomes the card's feed.
 const SIBLING_COURTS=2,PROBE_MS=10*60000;
 function siblingFeeds(url){
   const m=/^(https:\/\/sidearmstats\.com\/[^/]+\/)([a-z]+?)(\d*)\/game\.json$/.exec(url||'');
@@ -806,8 +811,8 @@ function siblingFeeds(url){
   const folders=[m[2]];for(let n=2;n<=SIBLING_COURTS+1;n++)folders.push(m[2]+n);
   return folders.filter(x=>x!==m[2]+m[3]).map(x=>m[1]+x+'/game.json');
 }
-// One read of a Sidearm feed, oriented to the card, or null when the feed has not started, shows another day, or
-// names neither team.
+// One read of a Sidearm feed, oriented to the card. Returns null when the feed is not started, shows another
+// day, or names neither team.
 async function sidearmState(el,url,day){
   const r=await fetch(url,{cache:'no-store'});if(!r.ok)return null;
   const g=(await r.json()).Game;
@@ -896,7 +901,7 @@ document.querySelectorAll('.sport').forEach(sec=>{
   sec.querySelectorAll('.tablink').forEach(a=>a.addEventListener('click',()=>showTab(sec,a.dataset.tab)));
 });
 })();
-// Sortable tables: click a header to sort by that column; click again to reverse.
+// Sortable tables. A click on a header sorts by that column. A second click reverses the order.
 (function(){
 function cellKey(td){if(!td)return '';const t=td.querySelector('time[datetime]');const raw=td.dataset.sort!==undefined?td.dataset.sort:t?t.getAttribute('datetime'):td.textContent.trim();const n=parseFloat(String(raw).replace(/[,%#$]/g,''));return isNaN(n)||!/^[-+#$]?[\d.,]+%?$/.test(String(raw).replace(/\s/g,''))?String(raw).toLowerCase():n;}
 document.querySelectorAll('table').forEach(t=>{

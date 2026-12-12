@@ -13,8 +13,8 @@ A scheduled workflow refreshes it.
 - Structure like almamatersaturday.com. The sections are This week cards, team cards, rankings and ratings,
   top players, schedules and results, and a footer.
 - Toggles for men's or women's, for time zone, and for light or dark. Team filter or search for one team.
-- Links: men's NPI to d3datacast.com, women's NPI to thed3statlab.com. Every team card links
-  to roster and schedule. All outbound links open in a new tab.
+- Links: men's NPI to d3datacast.com, women's NPI to thed3statlab.com. Each team card must
+  link to the roster and schedule. All outbound links open in a new tab.
 - Game cards like football. At halftime, show which team has the possession arrow.
 - Rosters: some 2026-27 rosters are posted and some are not. Handle both.
 - d3hoops.com Top 25 (men and women).
@@ -29,7 +29,7 @@ A scheduled workflow refreshes it.
 
 1. [x] Reconnaissance with five agents. They covered membership and URLs, d3datacast, thed3statlab,
        rankings and live feeds, and domain names.
-2. [x] schools.json: one entry per school. Each entry holds per-sport URLs (schedule, roster,
+2. [x] schools.json: one entry per school. Each entry has per-sport URLs (schedule, roster,
        stats, live stats), colors, logo, and external ids (ESPN, Massey, d3hoops, NPI pages).
 3. [x] fetch_data.py fetches schedules from school pages or ESPN. It also fetches records and d3hoops poll ranks. NPI
        rank and value per team (one number each, from d3datacast and thed3statlab). Live stats
@@ -49,8 +49,8 @@ A scheduled workflow refreshes it.
 
 - Page order: NPI rank within the chosen sport, best first (fallback alphabetical before data).
 - Players section stays (user, 2026-10-03): top 2 in points per game and top 1 in rebounds,
-  assists, steals, and blocks. Per team and sport, from the school stats page. Before the first
-  game the section says stats appear after the opener.
+  assists, steals, and blocks. Per team and sport, from the school stats page. Before each team's first
+  game of the season, the section says stats appear after the opener.
 - Before the season: This week shows each team's first game. Roster link
   says "2026-27 roster" or "2025-26 roster (new one not posted yet)" based on the page's season label.
 

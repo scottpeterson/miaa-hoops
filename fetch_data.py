@@ -31,8 +31,8 @@ DATA = BASE / "data"
 SCHOOLS = json.loads((BASE / "schools.json").read_text())
 SEASON = "2026-27"
 SEASON_START_YEAR = 2026
-FIRST_GAME_DAY = "2026-11-06"  # NCAA Division III opening day; anything earlier is an exhibition
-LAST_GAME_DAY = "2027-02-21"  # last regular-season day; later rows are placeholders for MIAA Tournament games
+FIRST_GAME_DAY = "2026-11-06"  # NCAA Division III opening day. A game before it is an exhibition.
+LAST_GAME_DAY = "2027-02-21"  # Last regular-season day. Later rows are placeholders for MIAA Tournament games.
 DEPARTURES = json.loads((BASE / "departures.json").read_text()) if (BASE / "departures.json").exists() else {}
 GONE_YEARS = {"Senior", "Graduate", "Redshirt Senior", "Fifth Year"}
 SPORTS = {"mbb": "Men's Basketball", "wbb": "Women's Basketball"}
@@ -46,7 +46,7 @@ ZONES = {"ET": EASTERN, "EST": EASTERN, "EDT": EASTERN, "EASTERN": EASTERN,
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128 Safari/537.36 (MIAA dashboard)",
       "Accept": "text/html,application/json,text/csv;q=0.9,*/*;q=0.8", "Accept-Language": "en-US,en;q=0.9"}
 TAG = re.compile(r"<[^>]+>")
-WARNINGS = []  # parser fallbacks worth a look; written to season.json["errors"] so the page footer shows them
+WARNINGS = []  # Parser fallbacks to review. They go into season.json["errors"]. The page footer shows them.
 D3DATACAST_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vR1ycFpv6ciu3cCFcVptinzHtlVFaM4hmZpV0KZSmMCMlb9h39m3n4bByXz3i_SKuE0Me7tXmmhZHYT/pub?gid={gid}&single=true&output=csv"
 D3DATACAST = {
     "mbb": {"npi_gid": "1357390615", "eff_gid": "201951160", "npi_url": "https://d3datacast.com/npi/mbb/", "eff_url": "https://d3datacast.com/efficiency-ratings/",
@@ -71,7 +71,7 @@ def now():
 
 
 def pace(url):
-    """Hold a Presto request until PRESTO_PACE seconds pass after the last one."""
+    """Wait to send a Presto request until PRESTO_PACE seconds pass after the last one."""
     global _presto_last
     if PRESTO_HOSTS.search(url):
         wait = _presto_last + PRESTO_PACE - time.monotonic()
@@ -81,7 +81,7 @@ def pace(url):
 
 
 def waf_challenged(resp, body):
-    """True when the AWS WAF (web application firewall) answered with its JavaScript challenge instead of the page.
+    """True when the Amazon Web Services (AWS) web application firewall answered with its JavaScript challenge instead of the page.
     Presto's CloudFront does this after about six requests a minute from one address. The signs are status 202,
     an x-amzn-waf-action header, or a short page that loads the challenge script.
     """
@@ -204,7 +204,7 @@ def short_name(name):
 
 
 def strip_poll_marks(name):
-    """Drop the poll marks some schools print before an opponent: "#14/21 Baldwin Wallace", "RV/RV Calvin",
+    """Drop the poll ranks some schools print before an opponent: "#14/21 Baldwin Wallace", "RV/RV Calvin",
     "#RV/RV Ohio Wesleyan", "(RV) DePauw or (#20/RV) Illinois Wesleyan"."""
     return re.sub(r"(^|\bor )\(?#?(?:\d+|RV)(?:/#?(?:\d+|RV))*\)?\s+", r"\1", name or "").strip()
 
@@ -303,7 +303,7 @@ def sidearm_schedule(school, sport, cfg):
         home = "sidearm-schedule-home-game" in cls
         neutral = "sidearm-schedule-neutral-game" in cls
         gid = re.search(r'data-game-id="(\d+)"', b)
-        # The date cell holds the date and the time in separate HTML elements. The markup varies by school: Hope
+        # The date cell has the date and the time in separate HTML elements. The markup varies by school: Hope
         # puts a stray closing tag and a "/" separator between them. Read the time from the whole cell, not from
         # a fixed element position.
         date_m = re.search(r'sidearm-schedule-game-opponent-date[^>]*>(.*?)</div>', b, re.S)
@@ -475,9 +475,9 @@ def name_words(name):
 
 def hub_games():
     """Every game a Sidearm school lists, yesterday through tomorrow, from the feed behind sidearmstats.com/hub. The
-    feed answers only for about that window. The list omits canceled games (status C). The query asks for all
-    listings, not only those with a live stats link (livestats=1), because hub_host_listings() reads the host's
-    tipoff and gym from listings without one: 1,419 basketball listings against 1,027 for 2026-12-11 to 12-13.
+    feed answers only for about that window. The list omits canceled games (status C). hub_host_listings() reads the host's tipoff and gym from
+    listings with no live stats link, so the query omits livestats=1. For 2026-12-11 to 12-13 the feed
+    listed 1,419 basketball games, and 1,027 of them had a live stats link.
     """
     start = (now().astimezone(timezone.utc) - timedelta(days=1)).replace(hour=5, minute=0, second=0, microsecond=0)
     stamp = lambda d: d.isoformat().replace("+00:00", "Z")
@@ -487,13 +487,16 @@ def hub_games():
 
 def hub_host_listings(teams, sport, hub):
     """Corrects road games at non-members from the host's own hub listing. Two schedule pages can disagree on a tipoff
-    time. Hope's page listed its game at Whitman at 3:30 PM Pacific, while Whitman's page and FloSports said 4:00
-    (2026-12-11). The host's listing wins, the same order tonightind3wbb.com uses. The listing also gives the video
-    link when the member's row has none, and the gym (Sherwood Athletic Center) when the location lacks it. Members' own pages are read directly, so only non-member hosts apply.
+    time. On 2026-12-11, Hope's page listed its game at Whitman at 3:30 PM Pacific. Whitman's page and FloSports
+    said 4:00. The host's listing wins, as on tonightind3wbb.com. If the member's row has no video link, the
+    listing gives one. If the location names no gym, the listing gives it (Sherwood Athletic Center). The fetcher
+    reads members' own pages directly, so this function corrects only games at non-member hosts.
 
-    A listing is the host's when its school is the home team. It matches a game when the sport agrees, its tipoff is
-    within 6 hours of the member's, the away side names the member, and the home side shares a word with the
-    opponent. Returns the number of tipoff times changed.
+    A listing is the host's when its school is the home team. A listing matches a game when all four are true:
+    - The sport agrees.
+    - Its tipoff is within 6 hours of the member's.
+    - The away side names the member.
+    - The home side shares a word with the opponent. Returns the number of tipoff times changed.
     """
     by_slug = {s["slug"]: s for s in SCHOOLS}
     changed = 0
@@ -580,8 +583,8 @@ def eastern_day(g):
 
 def fill_home_gyms(sports):
     """Adds the gym to member home games whose row lists only the city. Each member's gym is its most common home
-    location, in either sport, that names a gym ("Angola, IN, MTI Center" on Trine's women's page; its men's page
-    lists "Angola, IN"). A row in another city, such as a neutral or alternate site, keeps its own text."""
+    location, in either sport, that names a gym. Trine's women's page lists "Angola, IN, MTI Center". Its men's
+    page lists "Angola, IN". A row in another city, such as a neutral or alternate site, keeps its own text."""
     by_slug = {s["slug"]: s for s in SCHOOLS}
     for slug in by_slug:
         homes = [g["location"] for block in sports.values() for g in block["teams"].get(slug, {}).get("games", [])
@@ -836,7 +839,7 @@ def leaders(school, cfg, roster, sport):
     """Top players from the latest statistics page, minus the ones who are not back this season.
 
     The list drops last season's seniors and graduates and the players in departures.json. If the school posted
-    this season's roster, it also drops anyone who is not on it. The second list holds the players dropped for the
+    this season's roster, it also drops anyone who is not on it. The second list has the players dropped for the
     last two reasons, so the page can say who is gone.
     """
     people = sidearm_roster_people if school["vendor"] == "sidearm" else presto_roster_people
@@ -924,9 +927,9 @@ def d3hoops_poll(sport, read_at):
 
 def poll_overdue(read_at):
     """True when a poll read at `read_at` predates this week's poll. D3hoops.com publishes the Top 25 once a week,
-    Sunday night or Monday, so a read before the most recent Tuesday 00:00 Eastern misses the newest poll. The site's
-    WAF challenges every scripted read, so the hand-read file went from Week 1 (2026-11-24) to Week 3 (2026-12-11)
-    with no notice."""
+    Sunday night or Monday. A read before the most recent Tuesday 00:00 Eastern misses the newest poll. The site's
+    web application firewall (WAF) challenges every scripted read, so a person reads the poll by hand. The file went
+    from Week 1 (2026-11-24) to Week 3 (2026-12-11) with no warning."""
     today = now().astimezone(EASTERN)
     tuesday = (today - timedelta(days=(today.weekday() - 1) % 7)).replace(hour=0, minute=0, second=0, microsecond=0)
     return datetime.fromisoformat(read_at).astimezone(EASTERN) < tuesday
@@ -1054,8 +1057,8 @@ def datacast_lines(teams, sport, prev_sport):
     """Adds D3 Datacast's line and total to each of today's games (Eastern date). The score predictions tab lists
     only the current day's games. Its Line column is from the away team's side: "+16.5" for Hope at Whitman
     (2026-12-11) means Hope by 16.5. A row matches a game when one side is the member's Datacast name and the other
-    side shares a word with the opponent. A game in progress keeps the line from the previous run when the tab has
-    moved on to the next day. Returns the number of games with a line.
+    side shares a word with the opponent. When the tab moves on to the next day, a game in progress keeps the line
+    from this script's previous run. Returns the number of games with a line.
     """
     cfg = D3DATACAST.get(sport) or {}
     if not cfg.get("lines_gid"):
@@ -1094,7 +1097,8 @@ def datacast_lines(teams, sport, prev_sport):
 
 
 def as_int(value, default=0):
-    """An int from a JSON cell that may hold a number, a numeric string, or a placeholder such as '#N/A'. Returns default otherwise."""
+    """An int from a JSON cell that has a number, a numeric string, or a placeholder such as '#N/A'.
+    Returns default for a placeholder."""
     try:
         return int(float(value))
     except (TypeError, ValueError):
@@ -1124,8 +1128,8 @@ def statlab_npi():
             teams[s["slug"]].update({"tourney_pct": sim.get("Tourn%"), "aq_pct": sim.get("AQ%"), "median_record": f'{sim.get("MedW")}-{sim.get("MedL")}'})
     return {"source": "The D3 Stat Lab", "url": f"{STATLAB}/npi.html", "preseason_url": f"{STATLAB}/preseason_rankings.html",
             "sims_url": f"{STATLAB}/season_simulations.html", "count": len(npi), "teams": teams,
-            # Every women's team in the NPI table. build_site.py uses this list to mark NPI games for
-            # schools that D3 Datacast lists no men's team for.
+            # The women's teams in the NPI table. build_site.py uses this list to decide which games count
+            # toward the NPI for schools with no men's team in D3 Datacast's list.
             "d3_teams": sorted(r["Team"].strip() for r in npi if r.get("Team"))}
 
 
@@ -1163,8 +1167,8 @@ def cache_old(read_at):
 
 def presto_snapshot():
     """The Mac's run. Read the schedule, roster, and statistics pages of every Presto school. Parse them and
-    write data/presto_cache.json for the next run on GitHub. The pages are large (0.5 megabytes each) and the
-    parsed results are small, so the cache holds the results.
+    write data/presto_cache.json for the next run on GitHub. The pages are large (0.5 megabytes each), and the
+    parsed results are small, so the cache stores the results.
     """
     DATA.mkdir(exist_ok=True)
     out = {"fetched_at": now().isoformat(timespec="seconds"), "teams": {}}
