@@ -85,3 +85,13 @@ Live at [www.themissingmiaahoopsdashboard.com](https://www.themissingmiaahoopsda
 ## D3hoops.com poll
 
 D3hoops.com answers every scripted read with an AWS WAF challenge, so `content/d3hoops_poll.json` supplies the poll. D3hoops.com publishes the Top 25 once a week, Sunday night or Monday. Each week, read both polls in Chrome (`/top25/men/` and `/top25/women/`) and write label, url, read_at, rows (rank, school with first-place votes, record, points, previous), and receiving_votes into the file. When the file predates the most recent Tuesday 00:00 Eastern, the fetch lists a warning in `errors`.
+
+## Massey rank
+
+Massey's Cloudflare check refuses requests from Actions, so the fetch reads
+`content/massey_ranks.json` instead. The d3-bball-npi morning run (7:55 AM
+Eastern) reads the men's and women's Massey D3 pages in Chrome, then
+`scripts/publish_miaa_massey.sh` in that repo writes this file and pushes it.
+The file keys each sport's ranks by Massey's team name, which `schools.json`
+stores as `massey_name` (Olivet is "Olivet MI"). The fetch adds a warning to the
+page footer when a member has no rank or the ranks are more than 2 days old.

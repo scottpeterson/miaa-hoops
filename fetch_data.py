@@ -941,6 +941,32 @@ def manual_poll(sport):
     return poll_block(sport, entry["label"], entry["url"], entry["rows"], entry["receiving_votes"], entry["read_at"])
 
 
+def massey_ranks(sport):
+    """Each member's Massey D3 rank from content/massey_ranks.json.
+
+    Massey's Cloudflare check refuses requests from Actions. The d3-bball-npi
+    morning run (7:55 AM Eastern) reads both Massey pages in Chrome and pushes
+    this file. Ranks are keyed by Massey's team name, schools.json massey_name.
+    """
+    path = BASE / "content" / "massey_ranks.json"
+    entry = json.loads(path.read_text()).get(sport) if path.exists() else None
+    if not entry:
+        WARNINGS.append(f"Massey {sport}: content/massey_ranks.json has no {sport} ranks")
+        return {}
+    ranks = {}
+    for school in SCHOOLS:
+        if sport not in school["sports"]:
+            continue
+        rank = entry["ranks"].get(school["massey_name"])
+        if rank is None:
+            WARNINGS.append(f"Massey {sport}: no rank for {school['massey_name']!r} in content/massey_ranks.json")
+        else:
+            ranks[school["slug"]] = rank
+    if (now().astimezone(EASTERN).date() - datetime.fromisoformat(entry["updated"]).date()).days > 2:
+        WARNINGS.append(f"Massey {sport}: ranks are from {entry['updated']}; check the d3-bball-npi morning run")
+    return {"updated": entry["updated"], "url": entry["url"], "ranks": ranks}
+
+
 def poll_block(sport, label, url, cell_rows, receiving_text, read_at):
     """Build the poll from table rows ([rank, "School (first-place votes)", record, points, previous]) and the receiving-votes text."""
     m = re.search(r"/top25/\w+/(20\d\d-\d\d)/([a-z0-9]+)", url)
@@ -1276,6 +1302,7 @@ def main():
                 block["poll"] = carried
                 if carried:
                     out["stale"][f"{sport}-poll"] = previous.get("fetched_at")
+        block["massey"] = massey_ranks(sport)
         try:
             block["npi"] = datacast_npi(sport, prev_sport.get("npi", {})) if sport == "mbb" else statlab_npi()
         except (urllib.error.URLError, TimeoutError, ValueError, KeyError, StopIteration, TypeError, IndexError, AttributeError) as exc:

@@ -553,7 +553,8 @@ def standings_table(sport):
         -pct(teams(sport)[s["slug"]]["wins"], teams(sport)[s["slug"]]["losses"]),
         rating_rank(sport, s["slug"]), s["name"]))
     n = npi(sport).get("teams", {})
-    text_cols = (7,)  # Next: opponent and tip time
+    text_cols = (8,)  # Next: opponent and tip time
+    massey = SEASON["sports"].get(sport, {}).get("massey", {}).get("ranks", {})
     for s in members_sorted:
         t = teams(sport)[s["slug"]]
         r = poll(sport).get("ranks", {}).get(s["slug"])
@@ -566,9 +567,10 @@ def standings_table(sport):
         margin = f'{t["pf"] - t["pa"]:+d}' if t["played"] else "–"
         rows.append(f'<tr data-teams="{s["slug"]}" data-keep="1">' + cells([
             f'<img src="{esc(s["logo"])}" alt=""> {esc(s["name"])}', esc(t["conf_record"]), esc(t["record"]), margin, poll_cell, npi_cell,
-            "#" + str(rating) if rating else "–", (nxt, "next")], text_cols=text_cols) + "</tr>")
+            "#" + str(rating) if rating else "–", f'#{massey[s["slug"]]}' if s["slug"] in massey else "–",
+            (nxt, "next")], text_cols=text_cols) + "</tr>")
     rating_head = "Efficiency rank" if sport == "mbb" else "Preseason rank"
-    head = cells(["Team", "MIAA", "Overall", "Margin", "D3hoops.com", "NPI rank", rating_head, "Next"], "th", text_cols)
+    head = cells(["Team", "MIAA", "Overall", "Margin", "D3hoops.com", "NPI rank", rating_head, "Massey rank", "Next"], "th", text_cols)
     return f'<div class="tablewrap"><table class="standings"><thead><tr>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
 
 
@@ -635,6 +637,15 @@ def poll_section(sport):
     return (f'<p class="small">{esc(p["label"])}. Source: {link(p["url"], "D3hoops.com")}. Teams in bold are MIAA members. First-place votes in parentheses.</p>{miaa}'
             f'<details class="poll"><summary>Full Top 25</summary><div class="tablewrap"><table class="poll"><thead><tr>{cells(["#", "Team", "Record", "Points", "Prev"], "th", lead_cols=2)}</tr></thead><tbody>{rows}</tbody></table></div>'
             f'{"<p class=small>Others receiving votes: " + others + "</p>" if others else ""}</details>')
+
+
+def massey_note(sport):
+    """The standings intro's source line for the Massey rank column, or nothing when no ranks were read."""
+    m = SEASON["sports"].get(sport, {}).get("massey", {})
+    if not m.get("ranks"):
+        return ""
+    day = datetime.fromisoformat(m["updated"])
+    return f'Massey rank is the team\'s rank among D3 teams in the {link(m["url"], "Massey Ratings")}, updated {day:%B} {day.day}, {day.year}. '
 
 
 def when_updated(raw):
@@ -854,7 +865,7 @@ def sport_section(sport):
 {this_week(sport)}
 
 <h2 id="{sport}-standings">Standings</h2>
-<p class="small">MIAA record first, then overall record. Before the first game, the table sorts by {"D3 Datacast's preseason efficiency rank" if sport == "mbb" else "The D3 Stat Lab's preseason rank"}. The NPI rank is last season's final rank until this season's games count. Official standings: {link("https://miaa.org/standings.aspx?path=" + ("mbball" if sport == "mbb" else "wbball"), "miaa.org")}. Tournament dates and the tiebreaker evidence are <a href="#tournament">near the bottom of the page</a>.</p>
+<p class="small">MIAA record first, then overall record. Before the first game, the table sorts by {"D3 Datacast's preseason efficiency rank" if sport == "mbb" else "The D3 Stat Lab's preseason rank"}. The NPI rank is last season's final rank until this season's games count. {massey_note(sport)}Official standings: {link("https://miaa.org/standings.aspx?path=" + ("mbball" if sport == "mbb" else "wbball"), "miaa.org")}. Tournament dates and the tiebreaker evidence are <a href="#tournament">near the bottom of the page</a>.</p>
 {standings_table(sport)}
 
 <h2 id="{sport}-teams">The {count} teams</h2>
