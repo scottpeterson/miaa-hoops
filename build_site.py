@@ -294,8 +294,8 @@ def upcoming_games(team):
 
 
 def featured_games(sport):
-    """One game per team, the first that exists: in progress, an upcoming game today (Eastern date), a final from
-    today, the next game within 8 days, or the next game on the schedule. A final from an earlier day never appears.
+    """One game per team. The function takes the first of these that exists: a game in progress, an upcoming game
+    today (Eastern date), a final from today, the next game within 8 days, or the next game on the schedule. A final from an earlier day never appears.
     The team's next game takes its place."""
     best = {}
     rank = {"in": 0, "today": 1, "post": 2, "pre": 3, "far": 4}
@@ -534,7 +534,7 @@ def team_card(sport, school):
 
 def cells(values, tag="td", text_cols=(), lead_cols=1):
     """Return the cells of one table row. The first `lead_cols` columns (rank, team) are
-    left-aligned (class lead). Columns in `text_cols` are text, left-aligned. Every other
+    left-aligned (class lead). Columns in `text_cols` are text and also left-aligned. Every other
     column is numeric (class num), right-aligned with its header, so place values line up.
     A value is an HTML string, or an (html, extra_class) pair."""
     out = []
@@ -1159,7 +1159,7 @@ const cards=[...document.querySelectorAll('.game[data-game]')];
 function etParts(iso){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Detroit',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date(iso));const g=k=>p.find(x=>x.type===k).value;return {y:g('year'),m:g('month'),d:g('day')};}
 function mdy(iso){const t=etParts(iso);return t.m+'/'+t.d+'/'+t.y;}
 // The page reads a game's feed until the feed calls it final. For a game with a time, the window runs from
-// 30 minutes before tipoff to 8 hours after, to cover delays and the late game of a doubleheader. A TBA game
+// 30 minutes before tipoff to 8 hours after. The 8 hours cover delays and the late game of a doubleheader. A TBA game
 // has a placeholder time. The page reads it all of its scheduled day in Eastern time, through 3 a.m. the next day.
 function inWindow(c,now){
   if(c.classList.contains('live'))return true;
@@ -1174,7 +1174,7 @@ function fixNames(t){return String(t||'').replace(/\b([A-Z][\w'\-]+(?:,? (?:Jr|S
 function cap(s){return s.length>3&&s===s.toUpperCase()?s.charAt(0)+s.slice(1).toLowerCase():s;}
 function fmtClock(sec){sec=Math.max(0,+sec||0);return Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0');}
 // Period labels. The men play two 20-minute halves ("1st half"). The women play four 10-minute quarters
-// ("1st quarter"). Overtime periods show as OT, OT2, and so on.
+// ("1st quarter"). Overtime periods show as OT, then OT followed by the overtime number.
 function periodLabel(period,regulation){
   if(period>regulation)return 'OT'+(period-regulation>1?period-regulation:'');
   return regulation===2?ordinal(period)+' half':ordinal(period)+' quarter';

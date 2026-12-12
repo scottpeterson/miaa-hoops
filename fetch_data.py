@@ -475,9 +475,10 @@ def name_words(name):
 
 def hub_games():
     """Every game a Sidearm school lists, yesterday through tomorrow, from the feed behind sidearmstats.com/hub. The
-    feed answers only for about that window. The list omits canceled games (status C). hub_host_listings() reads the host's tipoff and gym from
-    listings with no live stats link, so the query omits livestats=1. For 2026-12-11 to 12-13 the feed
-    listed 1,419 basketball games, and 1,027 of them had a live stats link.
+    feed answers only for about that window. The list omits canceled games (status C).
+    hub_host_listings() also takes the host's tipoff and gym from listings with no live stats link. So the query
+    omits livestats=1. For 2026-12-11 to 12-13 the feed listed 1,419 basketball games, and 1,027 of them had a live
+    stats link.
     """
     start = (now().astimezone(timezone.utc) - timedelta(days=1)).replace(hour=5, minute=0, second=0, microsecond=0)
     stamp = lambda d: d.isoformat().replace("+00:00", "Z")
@@ -493,7 +494,7 @@ def hub_host_listings(teams, sport, hub):
     reads members' own pages directly, so this function corrects only games at non-member hosts.
 
     A listing is the host's when its school is the home team. A listing matches a game when all four are true:
-    - The sport agrees.
+    - The listing's sport matches the game's.
     - Its tipoff is within 6 hours of the member's.
     - The away side names the member.
     - The home side shares a word with the opponent. Returns the number of tipoff times changed.
@@ -1128,8 +1129,8 @@ def statlab_npi():
             teams[s["slug"]].update({"tourney_pct": sim.get("Tourn%"), "aq_pct": sim.get("AQ%"), "median_record": f'{sim.get("MedW")}-{sim.get("MedL")}'})
     return {"source": "The D3 Stat Lab", "url": f"{STATLAB}/npi.html", "preseason_url": f"{STATLAB}/preseason_rankings.html",
             "sims_url": f"{STATLAB}/season_simulations.html", "count": len(npi), "teams": teams,
-            # The women's teams in the NPI table. build_site.py uses this list to decide which games count
-            # toward the NPI for schools with no men's team in D3 Datacast's list.
+            # The women's teams in the NPI table. For a school with no men's team in D3 Datacast's list,
+            # build_site.py uses this list to decide which games count toward the NPI.
             "d3_teams": sorted(r["Team"].strip() for r in npi if r.get("Team"))}
 
 
