@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T14:23:52-06:00",
+ "fetched_at": "2026-12-12T14:55:11-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -845,7 +845,7 @@
      "pa": 547,
      "record": "1-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T14:23:52-06:00"
+     "fetched": "2026-12-12T14:55:11-06:00"
     },
     "albion": {
      "games": [
@@ -1670,7 +1670,7 @@
      "pa": 621,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T14:23:52-06:00"
+     "fetched": "2026-12-12T14:55:11-06:00"
     },
     "alma": {
      "games": [
@@ -1931,10 +1931,10 @@
        "line": {
         "favorite": "UW-Whitewater",
         "by": 14.5,
-        "total": 147.0,
+        "total": 147.5,
         "away": "Alma",
         "home": "UW-Whitewater",
-        "away_score": 66,
+        "away_score": 67,
         "home_score": 81,
         "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
        }
@@ -2549,7 +2549,7 @@
      "pa": 604,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T14:23:52-06:00"
+     "fetched": "2026-12-12T14:55:11-06:00"
     },
     "calvin": {
      "games": [
@@ -3377,7 +3377,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T14:23:52-06:00"
+     "fetched": "2026-12-12T14:55:11-06:00"
     },
     "hope": {
      "games": [
@@ -3609,11 +3609,11 @@
        },
        "line": {
         "favorite": "Hope",
-        "by": 15.5,
-        "total": 151.5,
+        "by": 13.5,
+        "total": 149.5,
         "away": "Hope",
         "home": "Whitworth",
-        "away_score": 84,
+        "away_score": 82,
         "home_score": 68,
         "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
        }
@@ -4243,7 +4243,7 @@
      "pa": 437,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T14:23:52-06:00"
+     "fetched": "2026-12-12T14:55:11-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -5118,7 +5118,7 @@
      "pa": 453,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T14:23:52-06:00"
+     "fetched": "2026-12-12T14:55:11-06:00"
     },
     "olivet": {
      "games": [
@@ -5384,7 +5384,7 @@
         "away": "Loras",
         "home": "Olivet",
         "away_score": 70,
-        "home_score": 81,
+        "home_score": 80,
         "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
        }
       },
@@ -6007,7 +6007,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T14:23:52-06:00"
+     "fetched": "2026-12-12T14:55:11-06:00"
     },
     "trine": {
      "games": [
@@ -6847,7 +6847,7 @@
      "pa": 529,
      "record": "3-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T14:23:52-06:00"
+     "fetched": "2026-12-12T14:55:11-06:00"
     }
    },
    "poll": {
@@ -8453,7 +8453,7 @@
      "pa": 546,
      "record": "3-5",
      "conf_record": "1-1",
-     "fetched": "2026-12-12T14:23:52-06:00"
+     "fetched": "2026-12-12T14:55:11-06:00"
     },
     "albion": {
      "games": [
@@ -9247,7 +9247,7 @@
      "pa": 435,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T14:23:52-06:00"
+     "fetched": "2026-12-12T14:55:11-06:00"
     },
     "alma": {
      "games": [
@@ -10075,7 +10075,7 @@
      "pa": 496,
      "record": "6-2",
      "conf_record": "1-0",
-     "fetched": "2026-12-12T14:23:52-06:00"
+     "fetched": "2026-12-12T14:55:11-06:00"
     },
     "calvin": {
      "games": [
@@ -10878,7 +10878,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-12T14:23:52-06:00"
+     "fetched": "2026-12-12T14:55:11-06:00"
     },
     "hope": {
      "games": [
@@ -11147,6 +11147,7 @@
        "pa": 41,
        "status": "",
        "links": {
+        "recap": "https://athletics.hope.edu/news/2026/12/12/womens-basketball-stingy-on-defense-wins-at-six-win-alma.aspx",
         "boxscore": "https://athletics.hope.edu/sports/womens-basketball/stats/2026-27/alma-college/boxscore/18674",
         "video": "https://www.miaasportsnetwork.com/acscots/"
        },
@@ -11697,7 +11698,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-12T14:23:52-06:00"
+     "fetched": "2026-12-12T14:55:11-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12520,7 +12521,7 @@
      "pa": 499,
      "record": "1-6",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T14:23:52-06:00"
+     "fetched": "2026-12-12T14:55:11-06:00"
     },
     "olivet": {
      "games": [
@@ -13349,7 +13350,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-12T14:23:52-06:00"
+     "fetched": "2026-12-12T14:55:11-06:00"
     },
     "saintmarys": {
      "games": [
@@ -14215,7 +14216,7 @@
      "pa": 505,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T14:23:52-06:00"
+     "fetched": "2026-12-12T14:55:11-06:00"
     },
     "trine": {
      "games": [
@@ -15027,7 +15028,7 @@
      "pa": 338,
      "record": "6-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-12T14:23:52-06:00"
+     "fetched": "2026-12-12T14:55:11-06:00"
     }
    },
    "poll": {
@@ -15286,11 +15287,11 @@
     "count": 411,
     "teams": {
      "adrian": {
-      "rank": 260,
-      "npi": 45.736,
-      "rank_change": 0,
+      "rank": 277,
+      "npi": 45,
+      "rank_change": null,
       "bid": "AL-80",
-      "record": "3-3 qualifying",
+      "record": "3-4 qualifying",
       "preseason_rank": 248,
       "returning": "41.33%",
       "tourney_pct": "0.0%",
@@ -15298,11 +15299,11 @@
       "median_record": "6-19"
      },
      "albion": {
-      "rank": 138,
-      "npi": 51.113,
-      "rank_change": 1,
+      "rank": 159,
+      "npi": 50.049,
+      "rank_change": null,
       "bid": "AL-80",
-      "record": "5-2 qualifying",
+      "record": "5-3 qualifying",
       "preseason_rank": 155,
       "returning": "63.30%",
       "tourney_pct": "0.1%",
@@ -15310,11 +15311,11 @@
       "median_record": "14-12"
      },
      "alma": {
-      "rank": 80,
-      "npi": 53.872,
-      "rank_change": 3,
+      "rank": 100,
+      "npi": 53.104,
+      "rank_change": null,
       "bid": "AL-72",
-      "record": "6-2 qualifying",
+      "record": "6-3 qualifying",
       "preseason_rank": 139,
       "returning": "78.38%",
       "tourney_pct": "0.7%",
@@ -15322,11 +15323,11 @@
       "median_record": "17-10"
      },
      "calvin": {
-      "rank": 105,
-      "npi": 52.765,
-      "rank_change": 2,
+      "rank": 86,
+      "npi": 53.479,
+      "rank_change": 19,
       "bid": "AL-80",
-      "record": "5-4 qualifying",
+      "record": "6-4 qualifying",
       "preseason_rank": 36,
       "returning": "67.56%",
       "tourney_pct": "0.7%",
@@ -15335,10 +15336,10 @@
      },
      "hope": {
       "rank": 6,
-      "npi": 60.842,
-      "rank_change": 1,
+      "npi": 60.896,
+      "rank_change": 0,
       "bid": "AL-04",
-      "record": "9-0 qualifying",
+      "record": "10-0 qualifying",
       "preseason_rank": 5,
       "returning": "79.93%",
       "tourney_pct": "97.9%",
@@ -15346,9 +15347,9 @@
       "median_record": "24-3"
      },
      "kalamazoo": {
-      "rank": 295,
-      "npi": 44.12,
-      "rank_change": 0,
+      "rank": 301,
+      "npi": 43.702,
+      "rank_change": null,
       "bid": "AL-80",
       "record": "1-3 qualifying",
       "preseason_rank": 253,
@@ -15358,9 +15359,9 @@
       "median_record": "8-18"
      },
      "olivet": {
-      "rank": 381,
-      "npi": 36.589,
-      "rank_change": 2,
+      "rank": 385,
+      "npi": 36,
+      "rank_change": null,
       "bid": "AL-80",
       "record": "0-1 qualifying",
       "preseason_rank": 332,
@@ -15370,11 +15371,11 @@
       "median_record": "0-25"
      },
      "saintmarys": {
-      "rank": 117,
-      "npi": 52.134,
-      "rank_change": 0,
+      "rank": 108,
+      "npi": 52.599,
+      "rank_change": 9,
       "bid": "AL-80",
-      "record": "4-3 qualifying",
+      "record": "5-3 qualifying",
       "preseason_rank": 271,
       "returning": "78.08%",
       "tourney_pct": "0.0%",
@@ -15382,11 +15383,11 @@
       "median_record": "13-13"
      },
      "trine": {
-      "rank": 25,
-      "npi": 58.322,
-      "rank_change": 0,
+      "rank": 34,
+      "npi": 56.605,
+      "rank_change": null,
       "bid": "AQ",
-      "record": "5-1 qualifying",
+      "record": "6-1 qualifying",
       "preseason_rank": 6,
       "returning": "84.47%",
       "tourney_pct": "99.2%",
