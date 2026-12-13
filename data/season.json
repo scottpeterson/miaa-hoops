@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T21:53:35-06:00",
+ "fetched_at": "2026-12-12T22:25:03-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -845,7 +845,7 @@
      "pa": 547,
      "record": "1-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T21:53:35-06:00"
+     "fetched": "2026-12-12T22:25:03-06:00"
     },
     "albion": {
      "games": [
@@ -1670,7 +1670,7 @@
      "pa": 621,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T21:53:35-06:00"
+     "fetched": "2026-12-12T22:25:03-06:00"
     },
     "alma": {
      "games": [
@@ -2545,7 +2545,7 @@
      "pa": 685,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T21:53:35-06:00"
+     "fetched": "2026-12-12T22:25:03-06:00"
     },
     "calvin": {
      "games": [
@@ -3373,7 +3373,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T21:53:35-06:00"
+     "fetched": "2026-12-12T22:25:03-06:00"
     },
     "hope": {
      "games": [
@@ -3587,22 +3587,17 @@
         "slug": null
        },
        "conference": false,
-       "location": "Spokane, WA, Whitworth Fieldhouse",
+       "location": "Spokane, WA",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "W",
+       "pf": 78,
+       "pa": 61,
        "status": "",
        "links": {
-        "video": "https://go.flocollege.com/teams/whitworth-university?sp=conf-partner-k7p2&utm_medium=partner&utm_source=multiple&utm_content=school-landing-page&utm_term=whitworth-university",
-        "live_stats": "https://whitworthpirates.com/sidearmstats/mbball/summary",
-        "tickets": "https://whitworthpirates.com/sports/2021/10/25/hometown-ticketing.aspx?openTarget=system"
+        "boxscore": "https://athletics.hope.edu/sports/mens-basketball/stats/2026-27/whitworth-university/boxscore/18646"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/whitworth/mbball/game.json"
-       },
+       "live_feed": null,
        "line": {
         "favorite": "Hope",
         "by": 15.5,
@@ -4159,10 +4154,10 @@
        "label": "Points",
        "name": "Brendan Cargill",
        "jersey": "2",
-       "gp": "7",
-       "total": "116",
-       "avg": "16.6",
-       "line": "16.6 per game, 116 total",
+       "gp": "8",
+       "total": "125",
+       "avg": "15.6",
+       "line": "15.6 per game, 125 total",
        "position": "Guard",
        "year": "Sophomore",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Cargill_Brendan.jpg?width=200&quality=90"
@@ -4171,10 +4166,10 @@
        "label": "Points",
        "name": "Orion Yant",
        "jersey": "13",
-       "gp": "7",
-       "total": "75",
-       "avg": "10.7",
-       "line": "10.7 per game, 75 total",
+       "gp": "8",
+       "total": "88",
+       "avg": "11.0",
+       "line": "11.0 per game, 88 total",
        "position": "Forward",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Yant_Orion.jpg?width=200&quality=90"
@@ -4183,10 +4178,10 @@
        "label": "Rebounds",
        "name": "Orion Yant",
        "jersey": "13",
-       "gp": "7",
-       "total": "61",
-       "avg": "8.7",
-       "line": "8.7 per game, 61 total",
+       "gp": "8",
+       "total": "65",
+       "avg": "8.1",
+       "line": "8.1 per game, 65 total",
        "position": "Forward",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Yant_Orion.jpg?width=200&quality=90"
@@ -4195,10 +4190,10 @@
        "label": "Assists",
        "name": "Orion Yant",
        "jersey": "13",
-       "gp": "7",
-       "total": "22",
+       "gp": "8",
+       "total": "25",
        "avg": "3.1",
-       "line": "3.1 per game, 22 total",
+       "line": "3.1 per game, 25 total",
        "position": "Forward",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Yant_Orion.jpg?width=200&quality=90"
@@ -4207,10 +4202,10 @@
        "label": "Steals",
        "name": "Jared Ryg",
        "jersey": "12",
-       "gp": "7",
-       "total": "8",
+       "gp": "8",
+       "total": "9",
        "avg": "1.1",
-       "line": "1.1 per game, 8 total",
+       "line": "1.1 per game, 9 total",
        "position": "Guard",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Ryg_Jared.jpg?width=200&quality=90"
@@ -4219,10 +4214,10 @@
        "label": "Blocks",
        "name": "Orion Yant",
        "jersey": "13",
-       "gp": "7",
-       "total": "10",
+       "gp": "8",
+       "total": "11",
        "avg": "1.4",
-       "line": "1.4 per game, 10 total",
+       "line": "1.4 per game, 11 total",
        "position": "Forward",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Yant_Orion.jpg?width=200&quality=90"
@@ -4230,16 +4225,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 7,
-     "wins": 5,
+     "played": 8,
+     "wins": 6,
      "losses": 2,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 541,
-     "pa": 437,
-     "record": "5-2",
+     "pf": 619,
+     "pa": 498,
+     "record": "6-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T21:53:35-06:00"
+     "fetched": "2026-12-12T22:25:03-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -5114,7 +5109,7 @@
      "pa": 453,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T21:53:35-06:00"
+     "fetched": "2026-12-12T22:25:03-06:00"
     },
     "olivet": {
      "games": [
@@ -6003,7 +5998,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T21:53:35-06:00"
+     "fetched": "2026-12-12T22:25:03-06:00"
     },
     "trine": {
      "games": [
@@ -6838,7 +6833,7 @@
      "pa": 600,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T21:53:35-06:00"
+     "fetched": "2026-12-12T22:25:03-06:00"
     }
    },
    "poll": {
@@ -8442,7 +8437,7 @@
      "pa": 621,
      "record": "3-6",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T21:53:35-06:00"
+     "fetched": "2026-12-12T22:25:03-06:00"
     },
     "albion": {
      "games": [
@@ -9237,7 +9232,7 @@
      "pa": 435,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T21:53:35-06:00"
+     "fetched": "2026-12-12T22:25:03-06:00"
     },
     "alma": {
      "games": [
@@ -10061,7 +10056,7 @@
      "pa": 574,
      "record": "6-3",
      "conf_record": "1-1",
-     "fetched": "2026-12-12T21:53:35-06:00"
+     "fetched": "2026-12-12T22:25:03-06:00"
     },
     "calvin": {
      "games": [
@@ -10864,7 +10859,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-12T21:53:35-06:00"
+     "fetched": "2026-12-12T22:25:03-06:00"
     },
     "hope": {
      "games": [
@@ -11683,7 +11678,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-12T21:53:35-06:00"
+     "fetched": "2026-12-12T22:25:03-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12506,7 +12501,7 @@
      "pa": 499,
      "record": "1-6",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T21:53:35-06:00"
+     "fetched": "2026-12-12T22:25:03-06:00"
     },
     "olivet": {
      "games": [
@@ -13335,7 +13330,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-12T21:53:35-06:00"
+     "fetched": "2026-12-12T22:25:03-06:00"
     },
     "saintmarys": {
      "games": [
@@ -14202,7 +14197,7 @@
      "pa": 505,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T21:53:35-06:00"
+     "fetched": "2026-12-12T22:25:03-06:00"
     },
     "trine": {
      "games": [
@@ -15015,7 +15010,7 @@
      "pa": 338,
      "record": "6-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-12T21:53:35-06:00"
+     "fetched": "2026-12-12T22:25:03-06:00"
     }
    },
    "poll": {
