@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T19:16:43-06:00",
+ "fetched_at": "2026-12-12T19:48:06-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -845,7 +845,7 @@
      "pa": 547,
      "record": "1-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T19:16:43-06:00"
+     "fetched": "2026-12-12T19:48:06-06:00"
     },
     "albion": {
      "games": [
@@ -1670,7 +1670,7 @@
      "pa": 621,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T19:16:43-06:00"
+     "fetched": "2026-12-12T19:48:06-06:00"
     },
     "alma": {
      "games": [
@@ -1920,16 +1920,17 @@
        "pa": 81,
        "status": "",
        "links": {
-        "boxscore": "https://almascots.com/sports/mens-basketball/stats/2026-27/wisconsin-whitewater/boxscore/14643"
+        "boxscore": "https://almascots.com/sports/mens-basketball/stats/2026-27/wisconsin-whitewater/boxscore/14643",
+        "recap": "https://almascots.com/news/2026/12/12/mens-basketball-collins-moves-into-top-five-all-time-for-three-pointers-at-whitewater.aspx"
        },
        "live_feed": null,
        "line": {
         "favorite": "UW-Whitewater",
         "by": 14.5,
-        "total": 147.0,
+        "total": 147.5,
         "away": "Alma",
         "home": "UW-Whitewater",
-        "away_score": 66,
+        "away_score": 67,
         "home_score": 81,
         "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
        }
@@ -2544,7 +2545,7 @@
      "pa": 685,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T19:16:43-06:00"
+     "fetched": "2026-12-12T19:48:06-06:00"
     },
     "calvin": {
      "games": [
@@ -3372,7 +3373,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T19:16:43-06:00"
+     "fetched": "2026-12-12T19:48:06-06:00"
     },
     "hope": {
      "games": [
@@ -3604,11 +3605,11 @@
        },
        "line": {
         "favorite": "Hope",
-        "by": 15.5,
-        "total": 151.5,
+        "by": 13.5,
+        "total": 149.5,
         "away": "Hope",
         "home": "Whitworth",
-        "away_score": 84,
+        "away_score": 82,
         "home_score": 68,
         "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
        }
@@ -4238,7 +4239,7 @@
      "pa": 437,
      "record": "5-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T19:16:43-06:00"
+     "fetched": "2026-12-12T19:48:06-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -5113,7 +5114,7 @@
      "pa": 453,
      "record": "3-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T19:16:43-06:00"
+     "fetched": "2026-12-12T19:48:06-06:00"
     },
     "olivet": {
      "games": [
@@ -5379,7 +5380,7 @@
         "away": "Loras",
         "home": "Olivet",
         "away_score": 70,
-        "home_score": 81,
+        "home_score": 80,
         "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
        }
       },
@@ -6002,7 +6003,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T19:16:43-06:00"
+     "fetched": "2026-12-12T19:48:06-06:00"
     },
     "trine": {
      "games": [
@@ -6218,20 +6219,15 @@
        "conference": false,
        "location": "Stevens Point, WI",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "W",
+       "pf": 86,
+       "pa": 71,
        "status": "",
        "links": {
-        "video": "https://www.youtube.com/@uwspathletics/streams",
-        "live_stats": "https://athletics.uwsp.edu/sidearmstats/mbball/summary",
-        "tickets": "https://uwsptickets.universitytickets.com/w/event.aspx?id=3113"
+        "boxscore": "https://trinethunder.com/sports/mens-basketball/stats/2026-27/dubuque/boxscore/8537"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/uwsp/mbball/game.json"
-       },
+       "live_feed": null,
        "line": {
         "favorite": "Trine",
         "by": 3.0,
@@ -6762,46 +6758,46 @@
        "label": "Points",
        "name": "Cade Brenner",
        "jersey": "3",
-       "gp": "7",
-       "total": "115",
-       "avg": "16.4",
-       "line": "16.4 per game, 115 total",
+       "gp": "8",
+       "total": "135",
+       "avg": "16.9",
+       "line": "16.9 per game, 135 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://trinethunder.com/images/2026/11/12/Brenner__Cade.jpg?width=200&quality=90"
       },
       {
        "label": "Points",
-       "name": "Elisha Jones",
-       "jersey": "2",
-       "gp": "7",
-       "total": "76",
-       "avg": "10.9",
-       "line": "10.9 per game, 76 total",
-       "position": "PG",
-       "year": "Junior",
-       "headshot": "https://trinethunder.com/images/2026/11/12/Jones__Elisha.jpg?width=200&quality=90"
+       "name": "Elias Lewis",
+       "jersey": "4",
+       "gp": "8",
+       "total": "85",
+       "avg": "10.6",
+       "line": "10.6 per game, 85 total",
+       "position": "F",
+       "year": "Sophomore",
+       "headshot": "https://trinethunder.com/images/2026/11/12/Lewis__Elias.jpg?width=200&quality=90"
       },
       {
        "label": "Rebounds",
-       "name": "Jess Roller",
-       "jersey": "24",
-       "gp": "7",
-       "total": "35",
-       "avg": "5.0",
-       "line": "5.0 per game, 35 total",
+       "name": "Cade Brenner",
+       "jersey": "3",
+       "gp": "8",
+       "total": "46",
+       "avg": "5.8",
+       "line": "5.8 per game, 46 total",
        "position": "G",
        "year": "Junior",
-       "headshot": "https://trinethunder.com/images/2026/11/12/Roller__Jess.jpg?width=200&quality=90"
+       "headshot": "https://trinethunder.com/images/2026/11/12/Brenner__Cade.jpg?width=200&quality=90"
       },
       {
        "label": "Assists",
        "name": "Drake Ahrens",
        "jersey": "14",
-       "gp": "7",
-       "total": "14",
+       "gp": "8",
+       "total": "16",
        "avg": "2.0",
-       "line": "2.0 per game, 14 total",
+       "line": "2.0 per game, 16 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://trinethunder.com/images/2026/11/12/Ahrens__Drake.jpg?width=200&quality=90"
@@ -6810,10 +6806,10 @@
        "label": "Steals",
        "name": "Drake Ahrens",
        "jersey": "14",
-       "gp": "7",
-       "total": "12",
-       "avg": "1.7",
-       "line": "1.7 per game, 12 total",
+       "gp": "8",
+       "total": "13",
+       "avg": "1.6",
+       "line": "1.6 per game, 13 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://trinethunder.com/images/2026/11/12/Ahrens__Drake.jpg?width=200&quality=90"
@@ -6822,7 +6818,7 @@
        "label": "Blocks",
        "name": "Elisha Jones",
        "jersey": "2",
-       "gp": "7",
+       "gp": "8",
        "total": "3",
        "avg": "0.4",
        "line": "0.4 per game, 3 total",
@@ -6833,16 +6829,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 7,
-     "wins": 3,
+     "played": 8,
+     "wins": 4,
      "losses": 4,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 566,
-     "pa": 529,
-     "record": "3-4",
+     "pf": 652,
+     "pa": 600,
+     "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-12T19:16:43-06:00"
+     "fetched": "2026-12-12T19:48:06-06:00"
     }
    },
    "poll": {
@@ -8446,7 +8442,7 @@
      "pa": 621,
      "record": "3-6",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T19:16:43-06:00"
+     "fetched": "2026-12-12T19:48:06-06:00"
     },
     "albion": {
      "games": [
@@ -9241,7 +9237,7 @@
      "pa": 435,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T19:16:43-06:00"
+     "fetched": "2026-12-12T19:48:06-06:00"
     },
     "alma": {
      "games": [
@@ -10065,7 +10061,7 @@
      "pa": 574,
      "record": "6-3",
      "conf_record": "1-1",
-     "fetched": "2026-12-12T19:16:43-06:00"
+     "fetched": "2026-12-12T19:48:06-06:00"
     },
     "calvin": {
      "games": [
@@ -10868,7 +10864,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-12T19:16:43-06:00"
+     "fetched": "2026-12-12T19:48:06-06:00"
     },
     "hope": {
      "games": [
@@ -11687,7 +11683,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-12T19:16:43-06:00"
+     "fetched": "2026-12-12T19:48:06-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12510,7 +12506,7 @@
      "pa": 499,
      "record": "1-6",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T19:16:43-06:00"
+     "fetched": "2026-12-12T19:48:06-06:00"
     },
     "olivet": {
      "games": [
@@ -13339,7 +13335,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-12T19:16:43-06:00"
+     "fetched": "2026-12-12T19:48:06-06:00"
     },
     "saintmarys": {
      "games": [
@@ -14206,7 +14202,7 @@
      "pa": 505,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-12T19:16:43-06:00"
+     "fetched": "2026-12-12T19:48:06-06:00"
     },
     "trine": {
      "games": [
@@ -15019,7 +15015,7 @@
      "pa": 338,
      "record": "6-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-12T19:16:43-06:00"
+     "fetched": "2026-12-12T19:48:06-06:00"
     }
    },
    "poll": {
