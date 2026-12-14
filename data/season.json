@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T13:21:44-06:00",
+ "fetched_at": "2026-12-14T16:03:09-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -845,7 +845,7 @@
      "pa": 547,
      "record": "1-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-14T13:21:44-06:00"
+     "fetched": "2026-12-14T16:03:09-06:00"
     },
     "albion": {
      "games": [
@@ -1670,7 +1670,7 @@
      "pa": 621,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-14T13:21:44-06:00"
+     "fetched": "2026-12-14T16:03:09-06:00"
     },
     "alma": {
      "games": [
@@ -2536,7 +2536,7 @@
      "pa": 685,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-14T13:21:44-06:00"
+     "fetched": "2026-12-14T16:03:09-06:00"
     },
     "calvin": {
      "games": [
@@ -3364,7 +3364,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-14T13:21:44-06:00"
+     "fetched": "2026-12-14T16:03:09-06:00"
     },
     "hope": {
      "games": [
@@ -4218,7 +4218,7 @@
      "pa": 498,
      "record": "6-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-14T13:21:44-06:00"
+     "fetched": "2026-12-14T16:03:09-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4465,6 +4465,7 @@
        "pa": null,
        "status": "",
        "links": {
+        "video": "https://www.youtube.com/@MUSpartans/streams",
         "live_stats": "https://muspartans.com/sidearmstats/mbball/summary"
        },
        "live_feed": {
@@ -5091,7 +5092,7 @@
      "pa": 535,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-14T13:21:44-06:00"
+     "fetched": "2026-12-14T16:03:09-06:00"
     },
     "olivet": {
      "games": [
@@ -5971,7 +5972,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-14T13:21:44-06:00"
+     "fetched": "2026-12-14T16:03:09-06:00"
     },
     "trine": {
      "games": [
@@ -6248,7 +6249,11 @@
        "pf": null,
        "pa": null,
        "status": "",
-       "links": {},
+       "links": {
+        "video": "https://www.youtube.com/playlist?list=PLOrUhAetkUWg",
+        "live_stats": "https://www.statbroadcast.com/events/central.php?tid=1171",
+        "tickets": "https://www.unlvtickets.com/eventInfo/spe/894/nabc-division-iii-tournament-las-vegas/"
+       },
        "live_feed": null,
        "line": null
       },
@@ -6273,7 +6278,11 @@
        "pf": null,
        "pa": null,
        "status": "",
-       "links": {},
+       "links": {
+        "video": "https://www.youtube.com/playlist?list=PLOrUhAetkUWg",
+        "live_stats": "https://www.statbroadcast.com/events/central.php?tid=1171",
+        "tickets": "https://www.unlvtickets.com/eventInfo/spe/894/nabc-division-iii-tournament-las-vegas/"
+       },
        "live_feed": null,
        "line": null
       },
@@ -6794,7 +6803,7 @@
      "pa": 680,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-14T13:21:44-06:00"
+     "fetched": "2026-12-14T16:03:09-06:00"
     }
    },
    "poll": {
@@ -8398,7 +8407,7 @@
      "pa": 621,
      "record": "3-6",
      "conf_record": "1-2",
-     "fetched": "2026-12-14T13:21:44-06:00"
+     "fetched": "2026-12-14T16:03:09-06:00"
     },
     "albion": {
      "games": [
@@ -9193,7 +9202,7 @@
      "pa": 435,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-14T13:21:44-06:00"
+     "fetched": "2026-12-14T16:03:09-06:00"
     },
     "alma": {
      "games": [
@@ -10017,7 +10026,7 @@
      "pa": 574,
      "record": "6-3",
      "conf_record": "1-1",
-     "fetched": "2026-12-14T13:21:44-06:00"
+     "fetched": "2026-12-14T16:03:09-06:00"
     },
     "calvin": {
      "games": [
@@ -10820,7 +10829,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-14T13:21:44-06:00"
+     "fetched": "2026-12-14T16:03:09-06:00"
     },
     "hope": {
      "games": [
@@ -11639,7 +11648,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-14T13:21:44-06:00"
+     "fetched": "2026-12-14T16:03:09-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12462,7 +12471,7 @@
      "pa": 499,
      "record": "1-6",
      "conf_record": "1-2",
-     "fetched": "2026-12-14T13:21:44-06:00"
+     "fetched": "2026-12-14T16:03:09-06:00"
     },
     "olivet": {
      "games": [
@@ -13291,7 +13300,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-14T13:21:44-06:00"
+     "fetched": "2026-12-14T16:03:09-06:00"
     },
     "saintmarys": {
      "games": [
@@ -14158,7 +14167,7 @@
      "pa": 505,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-14T13:21:44-06:00"
+     "fetched": "2026-12-14T16:03:09-06:00"
     },
     "trine": {
      "games": [
@@ -14448,7 +14457,7 @@
        "date": "2026-12-30T18:00:00Z",
        "time_tbd": false,
        "home": false,
-       "neutral": true,
+       "neutral": false,
        "opponent": {
         "name": "McMurry",
         "short": "McMurry",
@@ -14463,8 +14472,14 @@
        "pf": null,
        "pa": null,
        "status": "",
-       "links": {},
-       "live_feed": null
+       "links": {
+        "video": "https://go.flocollege.com/teams/scac---mcmurry?sp=conf-partner-k7p1&utm_medium=partner&utm_source=multiple&utm_content=school-landing-page&utm_term=mcmurry-university",
+        "live_stats": "https://mcmurrysports.com/sidearmstats/wbball/"
+       },
+       "live_feed": {
+        "type": "sidearm",
+        "url": "https://sidearmstats.com/mcmurry/wbball/game.json"
+       }
       },
       {
        "id": "trine-wbb-8683",
@@ -14488,7 +14503,8 @@
        "pa": null,
        "status": "",
        "links": {
-        "video": "https://www.miaasportsnetwork.com/smcbelles/"
+        "video": "https://www.miaasportsnetwork.com/smcbelles/",
+        "live_stats": "https://belles.saintmarys.edu/sidearmstats/wbball/summary"
        },
        "live_feed": {
         "type": "sidearm",
@@ -14517,7 +14533,9 @@
        "pa": null,
        "status": "",
        "links": {
-        "video": "https://youtube.com/hopeathletics"
+        "video": "https://youtube.com/hopeathletics",
+        "live_stats": "https://athletics.hope.edu/sidearmstats/wbball/summary",
+        "tickets": "https://hope.edu/offices/events-conferences/tickets/index.html?_gl=1*1qj5cuo*_ga*MTg5NjQ3MTIxNC4xNzk2MzM3Nzc2*_ga_RF3LGY13Y9*czE3OTcyODAzOTUkbzIkZzEkdDE3OTcyODAzOTkkajU2JGwwJGgw"
        },
        "live_feed": {
         "type": "sidearm",
@@ -14971,7 +14989,7 @@
      "pa": 338,
      "record": "6-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-14T13:21:44-06:00"
+     "fetched": "2026-12-14T16:03:09-06:00"
     }
    },
    "poll": {
