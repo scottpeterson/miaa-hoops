@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T13:10:11-06:00",
+ "fetched_at": "2026-12-15T16:07:23-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -854,7 +854,7 @@
      "pa": 547,
      "record": "1-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T13:10:11-06:00"
+     "fetched": "2026-12-15T16:07:23-06:00"
     },
     "albion": {
      "games": [
@@ -1098,20 +1098,16 @@
        "conference": false,
        "location": "Albion, MI, Kresge Gymnasium",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 49,
+       "pa": 87,
        "status": "",
        "links": {
-        "video": "https://www.miaasportsnetwork.com/acbrits/",
-        "live_stats": "https://gobrits.com/sidearmstats/mbball/summary",
-        "tickets": "https://events.hometownticketing.com/boxoffice/acbritons/L2VtYmVkL2FsbD9kZXB0cz0x"
+        "boxscore": "https://gobrits.com/sports/mens-basketball/stats/2026-27/heidelberg/boxscore/7894",
+        "recap": "https://gobrits.com/news/2026/12/15/mens-basketball-brits-fall-to-heidelberg.aspx"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/albion/mbball/game.json"
-       },
+       "live_feed": null,
        "line": {
         "favorite": "Albion",
         "by": 4.5,
@@ -1609,34 +1605,34 @@
        "label": "Points",
        "name": "Mason Brodi",
        "jersey": "0",
-       "gp": "8",
-       "total": "137",
-       "avg": "17.1",
-       "line": "17.1 per game, 137 total",
+       "gp": "9",
+       "total": "144",
+       "avg": "16.0",
+       "line": "16.0 per game, 144 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://gobrits.com/images/2026/9/15/Brodi_Mason.jpg?width=200&quality=90"
       },
       {
        "label": "Points",
-       "name": "Miles Pritchett",
-       "jersey": "32",
-       "gp": "8",
-       "total": "49",
-       "avg": "6.1",
-       "line": "6.1 per game, 49 total",
-       "position": "C",
-       "year": "Junior",
-       "headshot": "https://gobrits.com/images/2026/9/15/Pritchett_Miles.jpg?width=200&quality=90"
+       "name": "Bowen Moore",
+       "jersey": "12",
+       "gp": "9",
+       "total": "54",
+       "avg": "6.0",
+       "line": "6.0 per game, 54 total",
+       "position": "F",
+       "year": "Sophomore",
+       "headshot": "https://gobrits.com/images/2026/9/15/Moore_Bowen.jpg?width=200&quality=90"
       },
       {
        "label": "Rebounds",
        "name": "Bowen Moore",
        "jersey": "12",
-       "gp": "8",
-       "total": "50",
-       "avg": "6.3",
-       "line": "6.3 per game, 50 total",
+       "gp": "9",
+       "total": "60",
+       "avg": "6.7",
+       "line": "6.7 per game, 60 total",
        "position": "F",
        "year": "Sophomore",
        "headshot": "https://gobrits.com/images/2026/9/15/Moore_Bowen.jpg?width=200&quality=90"
@@ -1645,10 +1641,10 @@
        "label": "Assists",
        "name": "Mason Brodi",
        "jersey": "0",
-       "gp": "8",
+       "gp": "9",
        "total": "18",
-       "avg": "2.3",
-       "line": "2.3 per game, 18 total",
+       "avg": "2.0",
+       "line": "2.0 per game, 18 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://gobrits.com/images/2026/9/15/Brodi_Mason.jpg?width=200&quality=90"
@@ -1657,10 +1653,10 @@
        "label": "Steals",
        "name": "Mason Brodi",
        "jersey": "0",
-       "gp": "8",
+       "gp": "9",
        "total": "18",
-       "avg": "2.3",
-       "line": "2.3 per game, 18 total",
+       "avg": "2.0",
+       "line": "2.0 per game, 18 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://gobrits.com/images/2026/9/15/Brodi_Mason.jpg?width=200&quality=90"
@@ -1669,10 +1665,10 @@
        "label": "Blocks",
        "name": "Bowen Moore",
        "jersey": "12",
-       "gp": "8",
-       "total": "8",
+       "gp": "9",
+       "total": "9",
        "avg": "1.0",
-       "line": "1.0 per game, 8 total",
+       "line": "1.0 per game, 9 total",
        "position": "F",
        "year": "Sophomore",
        "headshot": "https://gobrits.com/images/2026/9/15/Moore_Bowen.jpg?width=200&quality=90"
@@ -1680,16 +1676,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 8,
+     "played": 9,
      "wins": 4,
-     "losses": 4,
+     "losses": 5,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 595,
-     "pa": 621,
-     "record": "4-4",
+     "pf": 644,
+     "pa": 708,
+     "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T13:10:11-06:00"
+     "fetched": "2026-12-15T16:07:23-06:00"
     },
     "alma": {
      "games": [
@@ -2555,7 +2551,7 @@
      "pa": 685,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T13:10:11-06:00"
+     "fetched": "2026-12-15T16:07:23-06:00"
     },
     "calvin": {
      "games": [
@@ -3383,7 +3379,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T13:10:11-06:00"
+     "fetched": "2026-12-15T16:07:23-06:00"
     },
     "hope": {
      "games": [
@@ -4237,7 +4233,7 @@
      "pa": 498,
      "record": "6-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T13:10:11-06:00"
+     "fetched": "2026-12-15T16:07:23-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -5111,7 +5107,7 @@
      "pa": 535,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T13:10:11-06:00"
+     "fetched": "2026-12-15T16:07:23-06:00"
     },
     "olivet": {
      "games": [
@@ -5991,7 +5987,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T13:10:11-06:00"
+     "fetched": "2026-12-15T16:07:23-06:00"
     },
     "trine": {
      "games": [
@@ -6822,7 +6818,7 @@
      "pa": 680,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T13:10:11-06:00"
+     "fetched": "2026-12-15T16:07:23-06:00"
     }
    },
    "poll": {
@@ -8426,7 +8422,7 @@
      "pa": 694,
      "record": "3-7",
      "conf_record": "1-2",
-     "fetched": "2026-12-15T13:10:11-06:00"
+     "fetched": "2026-12-15T16:07:23-06:00"
     },
     "albion": {
      "games": [
@@ -9221,7 +9217,7 @@
      "pa": 435,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-15T13:10:11-06:00"
+     "fetched": "2026-12-15T16:07:23-06:00"
     },
     "alma": {
      "games": [
@@ -10045,7 +10041,7 @@
      "pa": 574,
      "record": "6-3",
      "conf_record": "1-1",
-     "fetched": "2026-12-15T13:10:11-06:00"
+     "fetched": "2026-12-15T16:07:23-06:00"
     },
     "calvin": {
      "games": [
@@ -10848,7 +10844,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-15T13:10:11-06:00"
+     "fetched": "2026-12-15T16:07:23-06:00"
     },
     "hope": {
      "games": [
@@ -11667,7 +11663,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-15T13:10:11-06:00"
+     "fetched": "2026-12-15T16:07:23-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12490,7 +12486,7 @@
      "pa": 499,
      "record": "1-6",
      "conf_record": "1-2",
-     "fetched": "2026-12-15T13:10:11-06:00"
+     "fetched": "2026-12-15T16:07:23-06:00"
     },
     "olivet": {
      "games": [
@@ -13319,7 +13315,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-15T13:10:11-06:00"
+     "fetched": "2026-12-15T16:07:23-06:00"
     },
     "saintmarys": {
      "games": [
@@ -14192,7 +14188,7 @@
      "pa": 505,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-15T13:10:11-06:00"
+     "fetched": "2026-12-15T16:07:23-06:00"
     },
     "trine": {
      "games": [
@@ -15014,7 +15010,7 @@
      "pa": 338,
      "record": "6-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-15T13:10:11-06:00"
+     "fetched": "2026-12-15T16:07:23-06:00"
     }
    },
    "poll": {
@@ -15816,10 +15812,5 @@
   "d3hoops mbb: poll table not found",
   "d3hoops wbb: poll table not found"
  ],
- "stale": {
-  "olivet-mbb-schedule": "2026-12-14T23:52:32-06:00",
-  "olivet-mbb-leaders": "2026-12-14T23:52:32-06:00",
-  "olivet-wbb-schedule": "2026-12-14T23:52:32-06:00",
-  "olivet-wbb-leaders": "2026-12-14T23:52:32-06:00"
- }
+ "stale": {}
 }
