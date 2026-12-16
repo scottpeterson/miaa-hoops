@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T22:54:58-06:00",
+ "fetched_at": "2026-12-15T23:26:17-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -228,16 +228,7 @@
         "recap": "https://adrianbulldogs.com/news/2026/12/15/mens-basketball-dominates-second-half-in-win-over-dominican-ill.aspx"
        },
        "live_feed": null,
-       "line": {
-        "favorite": "Adrian",
-        "by": 7.0,
-        "total": 143.5,
-        "away": "Dominican",
-        "home": "Adrian",
-        "away_score": 68,
-        "home_score": 75,
-        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
-       }
+       "line": null
       },
       {
        "id": "adrian-mbb-24138",
@@ -862,7 +853,7 @@
      "pa": 619,
      "record": "2-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T22:54:58-06:00"
+     "fetched": "2026-12-15T23:26:17-06:00"
     },
     "albion": {
      "games": [
@@ -1116,16 +1107,7 @@
         "recap": "https://gobrits.com/news/2026/12/15/mens-basketball-brits-fall-to-heidelberg.aspx"
        },
        "live_feed": null,
-       "line": {
-        "favorite": "Albion",
-        "by": 4.5,
-        "total": 140.5,
-        "away": "Heidelberg",
-        "home": "Albion",
-        "away_score": 68,
-        "home_score": 73,
-        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
-       }
+       "line": null
       },
       {
        "id": "albion-mbb-7895",
@@ -1693,7 +1675,7 @@
      "pa": 708,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T22:54:58-06:00"
+     "fetched": "2026-12-15T23:26:17-06:00"
     },
     "alma": {
      "games": [
@@ -1979,7 +1961,16 @@
         "type": "sidearm",
         "url": "https://sidearmstats.com/wilmington/mbball/game.json"
        },
-       "line": null
+       "line": {
+        "favorite": "Wilmington",
+        "by": 14.5,
+        "total": 158.0,
+        "away": "Alma",
+        "home": "Wilmington",
+        "away_score": 72,
+        "home_score": 86,
+        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
+       }
       },
       {
        "id": "alma-mbb-14645",
@@ -2559,7 +2550,7 @@
      "pa": 685,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T22:54:58-06:00"
+     "fetched": "2026-12-15T23:26:17-06:00"
     },
     "calvin": {
      "games": [
@@ -3387,7 +3378,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T22:54:58-06:00"
+     "fetched": "2026-12-15T23:26:17-06:00"
     },
     "hope": {
      "games": [
@@ -4241,7 +4232,7 @@
      "pa": 498,
      "record": "6-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T22:54:58-06:00"
+     "fetched": "2026-12-15T23:26:17-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -5115,7 +5106,7 @@
      "pa": 535,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T22:54:58-06:00"
+     "fetched": "2026-12-15T23:26:17-06:00"
     },
     "olivet": {
      "games": [
@@ -5995,7 +5986,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T22:54:58-06:00"
+     "fetched": "2026-12-15T23:26:17-06:00"
     },
     "trine": {
      "games": [
@@ -6826,7 +6817,7 @@
      "pa": 680,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T22:54:58-06:00"
+     "fetched": "2026-12-15T23:26:17-06:00"
     }
    },
    "poll": {
@@ -8430,7 +8421,7 @@
      "pa": 694,
      "record": "3-7",
      "conf_record": "1-2",
-     "fetched": "2026-12-15T22:54:58-06:00"
+     "fetched": "2026-12-15T23:26:17-06:00"
     },
     "albion": {
      "games": [
@@ -9222,7 +9213,7 @@
      "pa": 510,
      "record": "5-4",
      "conf_record": "1-2",
-     "fetched": "2026-12-15T22:54:58-06:00"
+     "fetched": "2026-12-15T23:26:17-06:00"
     },
     "alma": {
      "games": [
@@ -10046,7 +10037,7 @@
      "pa": 574,
      "record": "6-3",
      "conf_record": "1-1",
-     "fetched": "2026-12-15T22:54:58-06:00"
+     "fetched": "2026-12-15T23:26:17-06:00"
     },
     "calvin": {
      "games": [
@@ -10849,7 +10840,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-15T22:54:58-06:00"
+     "fetched": "2026-12-15T23:26:17-06:00"
     },
     "hope": {
      "games": [
@@ -11668,7 +11659,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-15T22:54:58-06:00"
+     "fetched": "2026-12-15T23:26:17-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12491,7 +12482,7 @@
      "pa": 576,
      "record": "1-7",
      "conf_record": "1-2",
-     "fetched": "2026-12-15T22:54:58-06:00"
+     "fetched": "2026-12-15T23:26:17-06:00"
     },
     "olivet": {
      "games": [
@@ -13320,7 +13311,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-15T22:54:58-06:00"
+     "fetched": "2026-12-15T23:26:17-06:00"
     },
     "saintmarys": {
      "games": [
@@ -14193,7 +14184,7 @@
      "pa": 505,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-15T22:54:58-06:00"
+     "fetched": "2026-12-15T23:26:17-06:00"
     },
     "trine": {
      "games": [
@@ -15015,7 +15006,7 @@
      "pa": 338,
      "record": "6-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-15T22:54:58-06:00"
+     "fetched": "2026-12-15T23:26:17-06:00"
     }
    },
    "poll": {
