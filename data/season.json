@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T11:02:37-06:00",
+ "fetched_at": "2026-12-16T16:09:47-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -853,7 +853,7 @@
      "pa": 619,
      "record": "2-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-16T11:02:37-06:00"
+     "fetched": "2026-12-16T16:09:47-06:00"
     },
     "albion": {
      "games": [
@@ -1675,7 +1675,7 @@
      "pa": 708,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-16T11:02:37-06:00"
+     "fetched": "2026-12-16T16:09:47-06:00"
     },
     "alma": {
      "games": [
@@ -1947,20 +1947,16 @@
        "conference": false,
        "location": "Wilmington, Ohio, Fred Raizk Arena",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 65,
+       "pa": 81,
        "status": "",
        "links": {
-        "video": "https://www.flocollege.com/signup?msclkid=aac209155c471546335563f581d29847&utm_campaign=flocollegebranded&utm_content=signup&utm_medium=ppc&utm_source=bing&utm_term=1139095818671026.c.flocollege+streaming",
-        "live_stats": "https://wilmingtonquakers.com/sidearmstats/mbball/summary",
-        "tickets": "https://events.hometownticketing.com/organization/8c1ac689-36fb-4e59-8531-efc7cca87b3f"
+        "boxscore": "https://almascots.com/sports/mens-basketball/stats/2026-27/wilmington-ohio-/boxscore/14644",
+        "recap": "https://almascots.com/news/2026/12/16/mens-basketball-mens-basketball-drops-wednesday-matinee-at-wilmington-ohio.aspx"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/wilmington/mbball/game.json"
-       },
+       "live_feed": null,
        "line": {
         "favorite": "Wilmington",
         "by": 14.5,
@@ -2463,10 +2459,10 @@
        "label": "Points",
        "name": "Adam Dugener",
        "jersey": "0",
-       "gp": "9",
-       "total": "170",
-       "avg": "18.9",
-       "line": "18.9 per game, 170 total",
+       "gp": "10",
+       "total": "188",
+       "avg": "18.8",
+       "line": "18.8 per game, 188 total",
        "position": "Guard",
        "year": "First-year",
        "headshot": "https://almascots.com/images/2026/10/27/Dugenar_Adam.jpg?width=200&quality=90"
@@ -2475,10 +2471,10 @@
        "label": "Points",
        "name": "Joss Bradley",
        "jersey": "10",
-       "gp": "9",
-       "total": "100",
-       "avg": "11.1",
-       "line": "11.1 per game, 100 total",
+       "gp": "10",
+       "total": "102",
+       "avg": "10.2",
+       "line": "10.2 per game, 102 total",
        "position": "Guard",
        "year": "Junior",
        "headshot": "https://almascots.com/images/2026/10/27/Bradley_Joss.jpg?width=200&quality=90"
@@ -2487,10 +2483,10 @@
        "label": "Rebounds",
        "name": "Joss Bradley",
        "jersey": "10",
-       "gp": "9",
-       "total": "73",
-       "avg": "8.1",
-       "line": "8.1 per game, 73 total",
+       "gp": "10",
+       "total": "79",
+       "avg": "7.9",
+       "line": "7.9 per game, 79 total",
        "position": "Guard",
        "year": "Junior",
        "headshot": "https://almascots.com/images/2026/10/27/Bradley_Joss.jpg?width=200&quality=90"
@@ -2499,10 +2495,10 @@
        "label": "Assists",
        "name": "Joss Bradley",
        "jersey": "10",
-       "gp": "9",
-       "total": "36",
-       "avg": "4.0",
-       "line": "4.0 per game, 36 total",
+       "gp": "10",
+       "total": "37",
+       "avg": "3.7",
+       "line": "3.7 per game, 37 total",
        "position": "Guard",
        "year": "Junior",
        "headshot": "https://almascots.com/images/2026/10/27/Bradley_Joss.jpg?width=200&quality=90"
@@ -2511,10 +2507,10 @@
        "label": "Steals",
        "name": "Joss Bradley",
        "jersey": "10",
-       "gp": "9",
+       "gp": "10",
        "total": "16",
-       "avg": "1.8",
-       "line": "1.8 per game, 16 total",
+       "avg": "1.6",
+       "line": "1.6 per game, 16 total",
        "position": "Guard",
        "year": "Junior",
        "headshot": "https://almascots.com/images/2026/10/27/Bradley_Joss.jpg?width=200&quality=90"
@@ -2523,10 +2519,10 @@
        "label": "Blocks",
        "name": "Dalton Dudas",
        "jersey": "40",
-       "gp": "8",
+       "gp": "9",
        "total": "7",
-       "avg": "0.9",
-       "line": "0.9 per game, 7 total",
+       "avg": "0.8",
+       "line": "0.8 per game, 7 total",
        "position": "Center",
        "year": "First-year",
        "headshot": "https://almascots.com/images/2026/10/27/Dudas_Dalton.jpg?width=200&quality=90"
@@ -2541,16 +2537,16 @@
       }
      ],
      "stats_season": "2026-27",
-     "played": 9,
+     "played": 10,
      "wins": 4,
-     "losses": 5,
+     "losses": 6,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 692,
-     "pa": 685,
-     "record": "4-5",
+     "pf": 757,
+     "pa": 766,
+     "record": "4-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-16T11:02:37-06:00"
+     "fetched": "2026-12-16T16:09:47-06:00"
     },
     "calvin": {
      "games": [
@@ -3378,7 +3374,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-16T11:02:37-06:00"
+     "fetched": "2026-12-16T16:09:47-06:00"
     },
     "hope": {
      "games": [
@@ -4232,7 +4228,7 @@
      "pa": 498,
      "record": "6-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-16T11:02:37-06:00"
+     "fetched": "2026-12-16T16:09:47-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -5106,7 +5102,7 @@
      "pa": 535,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-16T11:02:37-06:00"
+     "fetched": "2026-12-16T16:09:47-06:00"
     },
     "olivet": {
      "games": [
@@ -5986,7 +5982,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-16T11:02:37-06:00"
+     "fetched": "2026-12-16T16:09:47-06:00"
     },
     "trine": {
      "games": [
@@ -6817,7 +6813,7 @@
      "pa": 680,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-16T11:02:37-06:00"
+     "fetched": "2026-12-16T16:09:47-06:00"
     }
    },
    "poll": {
@@ -8421,7 +8417,7 @@
      "pa": 694,
      "record": "3-7",
      "conf_record": "1-2",
-     "fetched": "2026-12-16T11:02:37-06:00"
+     "fetched": "2026-12-16T16:09:47-06:00"
     },
     "albion": {
      "games": [
@@ -9213,7 +9209,7 @@
      "pa": 510,
      "record": "5-4",
      "conf_record": "1-2",
-     "fetched": "2026-12-16T11:02:37-06:00"
+     "fetched": "2026-12-16T16:09:47-06:00"
     },
     "alma": {
      "games": [
@@ -10037,7 +10033,7 @@
      "pa": 574,
      "record": "6-3",
      "conf_record": "1-1",
-     "fetched": "2026-12-16T11:02:37-06:00"
+     "fetched": "2026-12-16T16:09:47-06:00"
     },
     "calvin": {
      "games": [
@@ -10840,7 +10836,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-16T11:02:37-06:00"
+     "fetched": "2026-12-16T16:09:47-06:00"
     },
     "hope": {
      "games": [
@@ -11659,7 +11655,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-16T11:02:37-06:00"
+     "fetched": "2026-12-16T16:09:47-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12482,7 +12478,7 @@
      "pa": 576,
      "record": "1-7",
      "conf_record": "1-2",
-     "fetched": "2026-12-16T11:02:37-06:00"
+     "fetched": "2026-12-16T16:09:47-06:00"
     },
     "olivet": {
      "games": [
@@ -13311,7 +13307,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-16T11:02:37-06:00"
+     "fetched": "2026-12-16T16:09:47-06:00"
     },
     "saintmarys": {
      "games": [
@@ -14184,7 +14180,7 @@
      "pa": 505,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-16T11:02:37-06:00"
+     "fetched": "2026-12-16T16:09:47-06:00"
     },
     "trine": {
      "games": [
@@ -15006,7 +15002,7 @@
      "pa": 338,
      "record": "6-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-16T11:02:37-06:00"
+     "fetched": "2026-12-16T16:09:47-06:00"
     }
    },
    "poll": {
@@ -15808,10 +15804,5 @@
   "d3hoops mbb: poll table not found",
   "d3hoops wbb: poll table not found"
  ],
- "stale": {
-  "olivet-mbb-schedule": "2026-12-15T23:24:42-06:00",
-  "olivet-mbb-leaders": "2026-12-15T23:24:42-06:00",
-  "olivet-wbb-schedule": "2026-12-15T23:24:42-06:00",
-  "olivet-wbb-leaders": "2026-12-15T23:24:42-06:00"
- }
+ "stale": {}
 }
