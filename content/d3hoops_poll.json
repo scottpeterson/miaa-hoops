@@ -1,369 +1,369 @@
 {
  "note": "Hand-read D3hoops.com polls for when the site blocks scripted requests. After each new poll, open d3hoops.com/top25/men/ and /top25/women/ in a browser, copy the table rows and the receiving-votes text here, and set read_at to the time you read it (ISO, Central time). fetch_data.py uses an entry when its read_at is no earlier than the last poll it read itself.",
  "mbb": {
-  "label": "D3hoops.com men's Top 25, 2026-27 Week 3",
-  "url": "https://www.d3hoops.com/top25/men/2026-27/week3",
-  "read_at": "2026-12-11T18:05:00-06:00",
+  "label": "D3hoops.com men's Top 25, 2026-27 Week 4",
+  "url": "https://www.d3hoops.com/top25/men/2026-27/week4",
+  "read_at": "2026-12-15T20:24:00-06:00",
   "rows": [
    [
     1,
-    "Hood (13)",
-    "8-0",
-    "603",
-    "1"
-   ],
-   [
-    2,
-    "Tufts (8)",
-    "9-0",
-    "568",
+    "Tufts (16)",
+    "10-0",
+    "600",
     "2"
    ],
    [
+    2,
+    "Trinity (Conn.) (3)",
+    "9-0",
+    "565",
+    "3"
+   ],
+   [
     3,
-    "Trinity (Conn.) (1)",
-    "7-0",
-    "530",
+    "Washington U. (3)",
+    "8-0",
+    "548",
     "5"
    ],
    [
     4,
-    "Mary Washington (1)",
+    "Mary Washington (2)",
     "7-1",
-    "527",
-    "3"
-   ],
-   [
-    5,
-    "Washington U. (1)",
-    "8-0",
-    "523",
+    "526",
     "4"
    ],
    [
-    6,
+    5,
     "Claremont-Mudd-Scripps",
-    "8-0",
-    "493",
-    "7"
-   ],
-   [
-    7,
-    "UW-Stevens Point (1)",
-    "6-0",
-    "484",
+    "9-0",
+    "524",
     "6"
    ],
    [
-    8,
+    6,
+    "Hood",
+    "8-1",
+    "467",
+    "1"
+   ],
+   [
+    7,
     "Gustavus Adolphus",
-    "7-1",
-    "434",
+    "9-1",
+    "454",
     "8"
    ],
    [
-    9,
+    8,
     "Roanoke",
     "7-0",
-    "411",
+    "449",
     "9"
    ],
    [
-    10,
-    "Wesleyan",
-    "8-0",
-    "406",
-    "10"
+    9,
+    "Western New England (1)",
+    "10-0",
+    "423",
+    "13"
    ],
    [
-    11,
+    10,
     "New York University",
     "7-0",
-    "341",
+    "355",
     "11"
    ],
    [
+    11,
+    "St. John's",
+    "9-0",
+    "340",
+    "20"
+   ],
+   [
     12,
-    "Emory",
-    "5-1",
-    "294",
-    "12"
+    "UW-Stevens Point",
+    "7-1",
+    "335",
+    "7"
    ],
    [
     13,
-    "Western New England",
-    "9-0",
-    "290",
-    "15"
+    "Emory",
+    "5-1",
+    "317",
+    "12"
    ],
    [
     14,
-    "Randolph-Macon",
-    "5-2",
-    "281",
-    "14"
+    "Wheaton (Ill.)",
+    "10-0",
+    "299",
+    "15"
    ],
    [
     15,
-    "Wheaton (Ill.)",
-    "9-0",
-    "264",
-    "18"
+    "Wesleyan",
+    "9-1",
+    "294",
+    "10"
    ],
    [
     16,
-    "Elmhurst",
-    "7-1",
-    "238",
-    "16"
+    "Randolph-Macon",
+    "5-2",
+    "288",
+    "14"
    ],
    [
     17,
     "Endicott",
-    "7-1",
-    "238",
-    "13"
-   ],
-   [
-    18,
-    "Christopher Newport",
-    "8-2",
-    "210",
+    "8-1",
+    "217",
     "17"
    ],
    [
-    19,
+    18,
     "Redlands",
     "6-0",
-    "193",
-    "20"
+    "195",
+    "19"
    ],
    [
-    20,
-    "St. John's",
-    "6-0",
-    "184",
-    "22"
-   ],
-   [
-    21,
+    19,
     "St. Thomas (Texas)",
-    "4-1",
-    "172",
+    "6-1",
+    "191",
     "21"
    ],
    [
-    22,
-    "Rhodes",
-    "8-1",
-    "131",
+    20,
+    "Carthage",
+    "9-0",
+    "183",
     "23"
    ],
    [
-    23,
-    "Carthage",
-    "7-0",
-    "75",
+    21,
+    "Christopher Newport",
+    "8-2",
+    "174",
+    "18"
+   ],
+   [
+    22,
+    "Maryville (Tenn.)",
+    "9-0",
+    "117",
     "--"
    ],
    [
+    23,
+    "WPI",
+    "7-0",
+    "62",
+    "25"
+   ],
+   [
     24,
-    "Montclair State",
-    "6-0",
-    "51",
+    "St. Norbert",
+    "8-0",
+    "57",
     "--"
    ],
    [
     25,
-    "WPI",
-    "7-0",
-    "39",
-    "--"
+    "Elmhurst",
+    "7-3",
+    "21",
+    "16"
    ]
   ],
-  "receiving_votes": "Maryville (Tenn.) 33; Hardin-Simmons 21; St. Norbert 17; UW-La Crosse 10; Catholic 9; Babson 7; UW-Whitewater 7; Amherst 7; John Carroll 6; Transylvania 4; Williams 3; Johns Hopkins 2; Stockton 2; UW-Oshkosh 2; Brockport 2; Grinnell 1; Oswego 1."
+  "receiving_votes": "Widener 19; Hope 15; Hardin-Simmons 14; UW-La Crosse 12; Catholic 11; Stockton 10; UW-Whitewater 9; Transylvania 6; Amherst 6; Johns Hopkins 6; Oswego 5; UW-Oshkosh 3; Rhodes 2; Williams 2; Olivet 2; Grinnell 1; Trinity (Texas) 1."
  },
  "wbb": {
-  "label": "D3hoops.com women's Top 25, 2026-27 Week 3",
-  "url": "https://www.d3hoops.com/top25/women/2026-27/week3",
-  "read_at": "2026-12-11T18:05:00-06:00",
+  "label": "D3hoops.com women's Top 25, 2026-27 Week 4",
+  "url": "https://www.d3hoops.com/top25/women/2026-27/week4",
+  "read_at": "2026-12-15T20:24:00-06:00",
   "rows": [
    [
     1,
     "New York University (18)",
-    "5-0",
-    "616",
-    "2"
+    "7-0",
+    "617",
+    "1"
    ],
    [
     2,
-    "Scranton (2)",
-    "8-0",
-    "584",
-    "3"
+    "Scranton (3)",
+    "9-0",
+    "587",
+    "2"
    ],
    [
     3,
     "Hope (2)",
-    "8-0",
-    "572",
-    "4"
+    "10-0",
+    "578",
+    "3"
    ],
    [
     4,
     "Bowdoin",
-    "7-0",
-    "529",
-    "6"
+    "9-0",
+    "533",
+    "4"
    ],
    [
     5,
-    "Denison (3)",
-    "6-1",
-    "525",
-    "1"
+    "Denison (2)",
+    "7-1",
+    "516",
+    "5"
    ],
    [
     6,
     "Chicago",
     "8-0",
-    "489",
-    "7"
+    "496",
+    "6"
    ],
    [
     7,
     "UW-Oshkosh",
-    "6-1",
+    "7-1",
     "444",
-    "8"
+    "7"
    ],
    [
     8,
     "Wartburg",
-    "6-1",
-    "415",
-    "5"
+    "7-1",
+    "427",
+    "8"
    ],
    [
     9,
     "Christopher Newport",
-    "8-0",
-    "365",
-    "12"
+    "9-0",
+    "393",
+    "9"
    ],
    [
     10,
     "Randolph-Macon",
-    "8-0",
-    "357",
-    "13"
+    "9-0",
+    "372",
+    "10"
    ],
    [
     11,
-    "Smith",
-    "5-1",
-    "345",
-    "10"
+    "Johns Hopkins",
+    "9-1",
+    "338",
+    "13"
    ],
    [
     12,
     "Trine",
-    "5-1",
-    "327",
-    "11"
+    "6-1",
+    "322",
+    "12"
    ],
    [
     13,
-    "Johns Hopkins",
-    "8-1",
-    "314",
-    "16"
+    "UW-Whitewater",
+    "7-1",
+    "285",
+    "15"
    ],
    [
     14,
     "Gettysburg",
     "8-1",
-    "286",
-    "9"
-   ],
-   [
-    15,
-    "UW-Whitewater",
-    "6-1",
-    "265",
+    "274",
     "14"
    ],
    [
-    16,
+    15,
     "Hardin-Simmons",
     "8-0",
-    "251",
-    "15"
+    "264",
+    "16"
+   ],
+   [
+    16,
+    "Otterbein",
+    "7-1",
+    "245",
+    "17"
    ],
    [
     17,
-    "Otterbein",
-    "6-1",
-    "241",
+    "Amherst",
+    "8-0",
+    "210",
     "19"
    ],
    [
     18,
     "Bethel",
-    "4-1",
-    "180",
-    "23"
+    "6-1",
+    "206",
+    "18"
    ],
    [
     19,
-    "Amherst",
-    "6-0",
-    "175",
-    "20"
+    "Smith",
+    "5-2",
+    "200",
+    "11"
    ],
    [
     20,
     "Washington U.",
-    "5-2",
-    "173",
-    "18"
+    "6-2",
+    "170",
+    "20"
    ],
    [
     21,
-    "Ripon",
-    "6-0",
-    "148",
-    "21"
+    "UW-Stout",
+    "8-1",
+    "166",
+    "22"
    ],
    [
     22,
-    "UW-Stout",
-    "7-1",
-    "142",
-    "--"
+    "Ripon",
+    "8-0",
+    "161",
+    "21"
    ],
    [
     23,
-    "St. Mary's (Minn.)",
-    "5-1",
-    "96",
-    "22"
+    "Williams",
+    "9-1",
+    "53",
+    "--"
    ],
    [
     24,
     "Concordia-Moorhead",
-    "4-1",
+    "7-1",
     "49",
     "24"
    ],
    [
     25,
-    "Bates",
-    "7-2",
-    "47",
-    "17"
+    "Emory",
+    "6-1",
+    "38",
+    "--"
    ]
   ],
-  "receiving_votes": "Emory 42; Illinois Wesleyan 24; Babson 19; Messiah 17; Washington and Lee 15; Ohio Wesleyan 14; UW-La Crosse 8; Catholic 7; UW-Eau Claire 7; Wisconsin Lutheran 7; UW-Stevens Point 6; Whitman 6; Williams 5; Carnegie Mellon 3; Montclair State 3; Washington and Jefferson 3; Johnson and Wales 2; DePauw 1; East Texas Baptist 1"
+  "receiving_votes": "Illinois Wesleyan 27; St. Mary's (Minn.) 22; Babson 20; Messiah 16; Bates 15; Washington and Lee 14; Transylvania 9; UW-La Crosse 9; East Texas Baptist 8; Ohio Wesleyan 7; UW-Stevens Point 7; Wisconsin Lutheran 6; Carnegie Mellon 4; Whitman 4; Catholic 3; Gustavus Adolphus 3; Washington and Jefferson 3; UW-Eau Claire 3; Johnson and Wales 1"
  }
 }
