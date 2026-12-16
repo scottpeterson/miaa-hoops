@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T18:44:04-06:00",
+ "fetched_at": "2026-12-15T19:15:27-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -224,7 +224,8 @@
        "pa": 72,
        "status": "",
        "links": {
-        "boxscore": "https://adrianbulldogs.com/sports/mens-basketball/stats/2026-27/dominican-university-ill-/boxscore/24144"
+        "boxscore": "https://adrianbulldogs.com/sports/mens-basketball/stats/2026-27/dominican-university-ill-/boxscore/24144",
+        "recap": "https://adrianbulldogs.com/news/2026/12/15/mens-basketball-dominates-second-half-in-win-over-dominican-ill.aspx"
        },
        "live_feed": null,
        "line": {
@@ -861,7 +862,7 @@
      "pa": 619,
      "record": "2-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T18:44:04-06:00"
+     "fetched": "2026-12-15T19:15:27-06:00"
     },
     "albion": {
      "games": [
@@ -1692,7 +1693,7 @@
      "pa": 708,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T18:44:04-06:00"
+     "fetched": "2026-12-15T19:15:27-06:00"
     },
     "alma": {
      "games": [
@@ -2558,7 +2559,7 @@
      "pa": 685,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T18:44:04-06:00"
+     "fetched": "2026-12-15T19:15:27-06:00"
     },
     "calvin": {
      "games": [
@@ -3386,7 +3387,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T18:44:04-06:00"
+     "fetched": "2026-12-15T19:15:27-06:00"
     },
     "hope": {
      "games": [
@@ -4240,7 +4241,7 @@
      "pa": 498,
      "record": "6-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T18:44:04-06:00"
+     "fetched": "2026-12-15T19:15:27-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -5114,7 +5115,7 @@
      "pa": 535,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T18:44:04-06:00"
+     "fetched": "2026-12-15T19:15:27-06:00"
     },
     "olivet": {
      "games": [
@@ -5994,7 +5995,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T18:44:04-06:00"
+     "fetched": "2026-12-15T19:15:27-06:00"
     },
     "trine": {
      "games": [
@@ -6825,7 +6826,7 @@
      "pa": 680,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T18:44:04-06:00"
+     "fetched": "2026-12-15T19:15:27-06:00"
     }
    },
    "poll": {
@@ -8429,7 +8430,7 @@
      "pa": 694,
      "record": "3-7",
      "conf_record": "1-2",
-     "fetched": "2026-12-15T18:44:04-06:00"
+     "fetched": "2026-12-15T19:15:27-06:00"
     },
     "albion": {
      "games": [
@@ -8665,19 +8666,15 @@
        "conference": false,
        "location": "Greencastle, IN, Neal Fieldhouse",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 67,
+       "pa": 75,
        "status": "",
        "links": {
-        "video": "https://depauwtigers.com/sports/2022/8/5/depauw-video-player-2.aspx",
-        "live_stats": "https://depauwtigers.com/sidearmstats/wbball/summary"
+        "boxscore": "https://gobrits.com/sports/womens-basketball/stats/2026-27/depauw/boxscore/7952"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/depauw/wbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "albion-wbb-7953",
@@ -9144,10 +9141,10 @@
        "label": "Points",
        "name": "Khaleeya Cook",
        "jersey": "3",
-       "gp": "8",
-       "total": "74",
-       "avg": "9.3",
-       "line": "9.3 per game, 74 total",
+       "gp": "9",
+       "total": "94",
+       "avg": "10.4",
+       "line": "10.4 per game, 94 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://gobrits.com/images/2026/9/15/Cook_Khaleeya.jpg?width=200&quality=90"
@@ -9156,10 +9153,10 @@
        "label": "Points",
        "name": "Alex Botbyl",
        "jersey": "34",
-       "gp": "8",
-       "total": "50",
-       "avg": "6.3",
-       "line": "6.3 per game, 50 total",
+       "gp": "9",
+       "total": "52",
+       "avg": "5.8",
+       "line": "5.8 per game, 52 total",
        "position": "C",
        "year": "First-year",
        "headshot": "https://gobrits.com/images/2026/9/15/Botbyl_Alex.jpg?width=200&quality=90"
@@ -9168,10 +9165,10 @@
        "label": "Rebounds",
        "name": "Khaleeya Cook",
        "jersey": "3",
-       "gp": "8",
-       "total": "61",
-       "avg": "7.6",
-       "line": "7.6 per game, 61 total",
+       "gp": "9",
+       "total": "65",
+       "avg": "7.2",
+       "line": "7.2 per game, 65 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://gobrits.com/images/2026/9/15/Cook_Khaleeya.jpg?width=200&quality=90"
@@ -9180,10 +9177,10 @@
        "label": "Assists",
        "name": "Khaleeya Cook",
        "jersey": "3",
-       "gp": "8",
-       "total": "26",
-       "avg": "3.3",
-       "line": "3.3 per game, 26 total",
+       "gp": "9",
+       "total": "27",
+       "avg": "3.0",
+       "line": "3.0 per game, 27 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://gobrits.com/images/2026/9/15/Cook_Khaleeya.jpg?width=200&quality=90"
@@ -9192,10 +9189,10 @@
        "label": "Steals",
        "name": "Khaleeya Cook",
        "jersey": "3",
-       "gp": "8",
-       "total": "25",
-       "avg": "3.1",
-       "line": "3.1 per game, 25 total",
+       "gp": "9",
+       "total": "26",
+       "avg": "2.9",
+       "line": "2.9 per game, 26 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://gobrits.com/images/2026/9/15/Cook_Khaleeya.jpg?width=200&quality=90"
@@ -9204,10 +9201,10 @@
        "label": "Blocks",
        "name": "Alex Botbyl",
        "jersey": "34",
-       "gp": "8",
+       "gp": "9",
        "total": "7",
-       "avg": "0.9",
-       "line": "0.9 per game, 7 total",
+       "avg": "0.8",
+       "line": "0.8 per game, 7 total",
        "position": "C",
        "year": "First-year",
        "headshot": "https://gobrits.com/images/2026/9/15/Botbyl_Alex.jpg?width=200&quality=90"
@@ -9215,16 +9212,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 8,
+     "played": 9,
      "wins": 5,
-     "losses": 3,
+     "losses": 4,
      "conf_wins": 1,
      "conf_losses": 2,
-     "pf": 474,
-     "pa": 435,
-     "record": "5-3",
+     "pf": 541,
+     "pa": 510,
+     "record": "5-4",
      "conf_record": "1-2",
-     "fetched": "2026-12-15T18:44:04-06:00"
+     "fetched": "2026-12-15T19:15:27-06:00"
     },
     "alma": {
      "games": [
@@ -10048,7 +10045,7 @@
      "pa": 574,
      "record": "6-3",
      "conf_record": "1-1",
-     "fetched": "2026-12-15T18:44:04-06:00"
+     "fetched": "2026-12-15T19:15:27-06:00"
     },
     "calvin": {
      "games": [
@@ -10851,7 +10848,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-15T18:44:04-06:00"
+     "fetched": "2026-12-15T19:15:27-06:00"
     },
     "hope": {
      "games": [
@@ -11670,7 +11667,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-15T18:44:04-06:00"
+     "fetched": "2026-12-15T19:15:27-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -11879,14 +11876,13 @@
        "conference": false,
        "location": "New Concord, OH",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 67,
+       "pa": 77,
        "status": "",
        "links": {
-        "video": "https://www.flocollege.com/signup?redirect=%2Flive%2F284360&utm_campaign=867434kalamazoovsmusk&utm_medium=partner&utm_source=multiple&utm_content=signup&contract_id=0063m00000n3zlaaam&coverage_id=16249953&sp=conf-partner-k7p2",
-        "live_stats": "https://www.fightingmuskies.com/sports/wbkb/2026-27/boxscores/20261215_f0pe.xml"
+        "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/muskingum/boxscore/6947"
        },
        "live_feed": null
       },
@@ -12413,10 +12409,10 @@
        "label": "Points",
        "name": "Sophia Moir",
        "jersey": "2",
-       "gp": "7",
-       "total": "56",
-       "avg": "8.0",
-       "line": "8.0 per game, 56 total",
+       "gp": "8",
+       "total": "74",
+       "avg": "9.3",
+       "line": "9.3 per game, 74 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Moir__Sophia_CMoss261012-4B3A8193.png?width=200&quality=90"
@@ -12425,10 +12421,10 @@
        "label": "Points",
        "name": "Elisabeth Wilks",
        "jersey": "4",
-       "gp": "7",
-       "total": "53",
-       "avg": "7.6",
-       "line": "7.6 per game, 53 total",
+       "gp": "8",
+       "total": "59",
+       "avg": "7.4",
+       "line": "7.4 per game, 59 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Wilks__Elisabeth_CMoss261012-4B3A8202.png?width=200&quality=90"
@@ -12437,10 +12433,10 @@
        "label": "Rebounds",
        "name": "Elisabeth Wilks",
        "jersey": "4",
-       "gp": "7",
-       "total": "43",
-       "avg": "6.1",
-       "line": "6.1 per game, 43 total",
+       "gp": "8",
+       "total": "48",
+       "avg": "6.0",
+       "line": "6.0 per game, 48 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Wilks__Elisabeth_CMoss261012-4B3A8202.png?width=200&quality=90"
@@ -12449,10 +12445,10 @@
        "label": "Assists",
        "name": "Elisabeth Wilks",
        "jersey": "4",
-       "gp": "7",
-       "total": "23",
-       "avg": "3.3",
-       "line": "3.3 per game, 23 total",
+       "gp": "8",
+       "total": "27",
+       "avg": "3.4",
+       "line": "3.4 per game, 27 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Wilks__Elisabeth_CMoss261012-4B3A8202.png?width=200&quality=90"
@@ -12461,10 +12457,10 @@
        "label": "Steals",
        "name": "Sophia Moir",
        "jersey": "2",
-       "gp": "7",
+       "gp": "8",
        "total": "14",
-       "avg": "2.0",
-       "line": "2.0 per game, 14 total",
+       "avg": "1.8",
+       "line": "1.8 per game, 14 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Moir__Sophia_CMoss261012-4B3A8193.png?width=200&quality=90"
@@ -12473,10 +12469,10 @@
        "label": "Blocks",
        "name": "Elisabeth Wilks",
        "jersey": "4",
-       "gp": "7",
+       "gp": "8",
        "total": "4",
-       "avg": "0.6",
-       "line": "0.6 per game, 4 total",
+       "avg": "0.5",
+       "line": "0.5 per game, 4 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Wilks__Elisabeth_CMoss261012-4B3A8202.png?width=200&quality=90"
@@ -12484,16 +12480,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 7,
+     "played": 8,
      "wins": 1,
-     "losses": 6,
+     "losses": 7,
      "conf_wins": 1,
      "conf_losses": 2,
-     "pf": 396,
-     "pa": 499,
-     "record": "1-6",
+     "pf": 463,
+     "pa": 576,
+     "record": "1-7",
      "conf_record": "1-2",
-     "fetched": "2026-12-15T18:44:04-06:00"
+     "fetched": "2026-12-15T19:15:27-06:00"
     },
     "olivet": {
      "games": [
@@ -13322,7 +13318,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-15T18:44:04-06:00"
+     "fetched": "2026-12-15T19:15:27-06:00"
     },
     "saintmarys": {
      "games": [
@@ -14195,7 +14191,7 @@
      "pa": 505,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-15T18:44:04-06:00"
+     "fetched": "2026-12-15T19:15:27-06:00"
     },
     "trine": {
      "games": [
@@ -15017,7 +15013,7 @@
      "pa": 338,
      "record": "6-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-15T18:44:04-06:00"
+     "fetched": "2026-12-15T19:15:27-06:00"
     }
    },
    "poll": {
