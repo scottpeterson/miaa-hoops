@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T20:18:03-06:00",
+ "fetched_at": "2026-12-15T20:49:24-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -862,7 +862,7 @@
      "pa": 619,
      "record": "2-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T20:18:03-06:00"
+     "fetched": "2026-12-15T20:49:24-06:00"
     },
     "albion": {
      "games": [
@@ -1693,7 +1693,7 @@
      "pa": 708,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T20:18:03-06:00"
+     "fetched": "2026-12-15T20:49:24-06:00"
     },
     "alma": {
      "games": [
@@ -2559,7 +2559,7 @@
      "pa": 685,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T20:18:03-06:00"
+     "fetched": "2026-12-15T20:49:24-06:00"
     },
     "calvin": {
      "games": [
@@ -3387,7 +3387,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T20:18:03-06:00"
+     "fetched": "2026-12-15T20:49:24-06:00"
     },
     "hope": {
      "games": [
@@ -4241,7 +4241,7 @@
      "pa": 498,
      "record": "6-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T20:18:03-06:00"
+     "fetched": "2026-12-15T20:49:24-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -5115,7 +5115,7 @@
      "pa": 535,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T20:18:03-06:00"
+     "fetched": "2026-12-15T20:49:24-06:00"
     },
     "olivet": {
      "games": [
@@ -5995,7 +5995,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T20:18:03-06:00"
+     "fetched": "2026-12-15T20:49:24-06:00"
     },
     "trine": {
      "games": [
@@ -6826,237 +6826,237 @@
      "pa": 680,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-15T20:18:03-06:00"
+     "fetched": "2026-12-15T20:49:24-06:00"
     }
    },
    "poll": {
-    "label": "D3hoops.com men's Top 25, 2026-27 Week 3",
+    "label": "D3hoops.com men's Top 25, 2026-27 Week 4",
     "season": "2026-27",
-    "week": "week3",
-    "url": "https://www.d3hoops.com/top25/men/2026-27/week3",
+    "week": "week4",
+    "url": "https://www.d3hoops.com/top25/men/2026-27/week4",
     "top25": [
      {
       "rank": 1,
-      "team": "Hood",
-      "record": "8-0",
-      "points": "603",
-      "first_place": 13,
-      "prev": "1"
-     },
-     {
-      "rank": 2,
       "team": "Tufts",
-      "record": "9-0",
-      "points": "568",
-      "first_place": 8,
+      "record": "10-0",
+      "points": "600",
+      "first_place": 16,
       "prev": "2"
      },
      {
-      "rank": 3,
+      "rank": 2,
       "team": "Trinity (Conn.)",
-      "record": "7-0",
-      "points": "530",
-      "first_place": 1,
+      "record": "9-0",
+      "points": "565",
+      "first_place": 3,
+      "prev": "3"
+     },
+     {
+      "rank": 3,
+      "team": "Washington U.",
+      "record": "8-0",
+      "points": "548",
+      "first_place": 3,
       "prev": "5"
      },
      {
       "rank": 4,
       "team": "Mary Washington",
       "record": "7-1",
-      "points": "527",
-      "first_place": 1,
-      "prev": "3"
-     },
-     {
-      "rank": 5,
-      "team": "Washington U.",
-      "record": "8-0",
-      "points": "523",
-      "first_place": 1,
+      "points": "526",
+      "first_place": 2,
       "prev": "4"
      },
      {
-      "rank": 6,
+      "rank": 5,
       "team": "Claremont-Mudd-Scripps",
-      "record": "8-0",
-      "points": "493",
+      "record": "9-0",
+      "points": "524",
       "first_place": 0,
-      "prev": "7"
-     },
-     {
-      "rank": 7,
-      "team": "UW-Stevens Point",
-      "record": "6-0",
-      "points": "484",
-      "first_place": 1,
       "prev": "6"
      },
      {
-      "rank": 8,
+      "rank": 6,
+      "team": "Hood",
+      "record": "8-1",
+      "points": "467",
+      "first_place": 0,
+      "prev": "1"
+     },
+     {
+      "rank": 7,
       "team": "Gustavus Adolphus",
-      "record": "7-1",
-      "points": "434",
+      "record": "9-1",
+      "points": "454",
       "first_place": 0,
       "prev": "8"
      },
      {
-      "rank": 9,
+      "rank": 8,
       "team": "Roanoke",
       "record": "7-0",
-      "points": "411",
+      "points": "449",
       "first_place": 0,
       "prev": "9"
      },
      {
-      "rank": 10,
-      "team": "Wesleyan",
-      "record": "8-0",
-      "points": "406",
-      "first_place": 0,
-      "prev": "10"
+      "rank": 9,
+      "team": "Western New England",
+      "record": "10-0",
+      "points": "423",
+      "first_place": 1,
+      "prev": "13"
      },
      {
-      "rank": 11,
+      "rank": 10,
       "team": "New York University",
       "record": "7-0",
-      "points": "341",
+      "points": "355",
       "first_place": 0,
       "prev": "11"
      },
      {
-      "rank": 12,
-      "team": "Emory",
-      "record": "5-1",
-      "points": "294",
-      "first_place": 0,
-      "prev": "12"
-     },
-     {
-      "rank": 13,
-      "team": "Western New England",
+      "rank": 11,
+      "team": "St. John's",
       "record": "9-0",
-      "points": "290",
-      "first_place": 0,
-      "prev": "15"
-     },
-     {
-      "rank": 14,
-      "team": "Randolph-Macon",
-      "record": "5-2",
-      "points": "281",
-      "first_place": 0,
-      "prev": "14"
-     },
-     {
-      "rank": 15,
-      "team": "Wheaton (Ill.)",
-      "record": "9-0",
-      "points": "264",
-      "first_place": 0,
-      "prev": "18"
-     },
-     {
-      "rank": 16,
-      "team": "Elmhurst",
-      "record": "7-1",
-      "points": "238",
-      "first_place": 0,
-      "prev": "16"
-     },
-     {
-      "rank": 17,
-      "team": "Endicott",
-      "record": "7-1",
-      "points": "238",
-      "first_place": 0,
-      "prev": "13"
-     },
-     {
-      "rank": 18,
-      "team": "Christopher Newport",
-      "record": "8-2",
-      "points": "210",
-      "first_place": 0,
-      "prev": "17"
-     },
-     {
-      "rank": 19,
-      "team": "Redlands",
-      "record": "6-0",
-      "points": "193",
+      "points": "340",
       "first_place": 0,
       "prev": "20"
      },
      {
-      "rank": 20,
-      "team": "St. John's",
-      "record": "6-0",
-      "points": "184",
+      "rank": 12,
+      "team": "UW-Stevens Point",
+      "record": "7-1",
+      "points": "335",
       "first_place": 0,
-      "prev": "22"
+      "prev": "7"
      },
      {
-      "rank": 21,
+      "rank": 13,
+      "team": "Emory",
+      "record": "5-1",
+      "points": "317",
+      "first_place": 0,
+      "prev": "12"
+     },
+     {
+      "rank": 14,
+      "team": "Wheaton (Ill.)",
+      "record": "10-0",
+      "points": "299",
+      "first_place": 0,
+      "prev": "15"
+     },
+     {
+      "rank": 15,
+      "team": "Wesleyan",
+      "record": "9-1",
+      "points": "294",
+      "first_place": 0,
+      "prev": "10"
+     },
+     {
+      "rank": 16,
+      "team": "Randolph-Macon",
+      "record": "5-2",
+      "points": "288",
+      "first_place": 0,
+      "prev": "14"
+     },
+     {
+      "rank": 17,
+      "team": "Endicott",
+      "record": "8-1",
+      "points": "217",
+      "first_place": 0,
+      "prev": "17"
+     },
+     {
+      "rank": 18,
+      "team": "Redlands",
+      "record": "6-0",
+      "points": "195",
+      "first_place": 0,
+      "prev": "19"
+     },
+     {
+      "rank": 19,
       "team": "St. Thomas (Texas)",
-      "record": "4-1",
-      "points": "172",
+      "record": "6-1",
+      "points": "191",
       "first_place": 0,
       "prev": "21"
      },
      {
-      "rank": 22,
-      "team": "Rhodes",
-      "record": "8-1",
-      "points": "131",
+      "rank": 20,
+      "team": "Carthage",
+      "record": "9-0",
+      "points": "183",
       "first_place": 0,
       "prev": "23"
      },
      {
-      "rank": 23,
-      "team": "Carthage",
-      "record": "7-0",
-      "points": "75",
+      "rank": 21,
+      "team": "Christopher Newport",
+      "record": "8-2",
+      "points": "174",
+      "first_place": 0,
+      "prev": "18"
+     },
+     {
+      "rank": 22,
+      "team": "Maryville (Tenn.)",
+      "record": "9-0",
+      "points": "117",
       "first_place": 0,
       "prev": "--"
      },
      {
+      "rank": 23,
+      "team": "WPI",
+      "record": "7-0",
+      "points": "62",
+      "first_place": 0,
+      "prev": "25"
+     },
+     {
       "rank": 24,
-      "team": "Montclair State",
-      "record": "6-0",
-      "points": "51",
+      "team": "St. Norbert",
+      "record": "8-0",
+      "points": "57",
       "first_place": 0,
       "prev": "--"
      },
      {
       "rank": 25,
-      "team": "WPI",
-      "record": "7-0",
-      "points": "39",
+      "team": "Elmhurst",
+      "record": "7-3",
+      "points": "21",
       "first_place": 0,
-      "prev": "--"
+      "prev": "16"
      }
     ],
     "ranks": {},
     "receiving_votes": {
-     "Maryville (Tenn.)": 33,
-     "Hardin-Simmons": 21,
-     "St. Norbert": 17,
-     "UW-La Crosse": 10,
-     "Catholic": 9,
-     "Babson": 7,
-     "UW-Whitewater": 7,
-     "Amherst": 7,
-     "John Carroll": 6,
-     "Transylvania": 4,
-     "Williams": 3,
-     "Johns Hopkins": 2,
-     "Stockton": 2,
-     "UW-Oshkosh": 2,
-     "Brockport": 2,
+     "Widener": 19,
+     "Hope": 15,
+     "Hardin-Simmons": 14,
+     "UW-La Crosse": 12,
+     "Catholic": 11,
+     "Stockton": 10,
+     "UW-Whitewater": 9,
+     "Transylvania": 6,
+     "Amherst": 6,
+     "Johns Hopkins": 6,
+     "Oswego": 5,
+     "UW-Oshkosh": 3,
+     "Rhodes": 2,
+     "Williams": 2,
+     "Olivet": 2,
      "Grinnell": 1,
-     "Oswego": 1
+     "Trinity (Texas)": 1
     },
-    "read_at": "2026-12-11T18:05:00-06:00"
+    "read_at": "2026-12-15T20:24:00-06:00"
    },
    "npi": {
     "source": "D3 Datacast",
@@ -8430,7 +8430,7 @@
      "pa": 694,
      "record": "3-7",
      "conf_record": "1-2",
-     "fetched": "2026-12-15T20:18:03-06:00"
+     "fetched": "2026-12-15T20:49:24-06:00"
     },
     "albion": {
      "games": [
@@ -8699,7 +8699,7 @@
        "pa": null,
        "status": "",
        "links": {
-        "video": "https://www.miaasportsnetwork.com/acbrits/"
+        "video": "https://fan.hudl.com/usa/fl/naples/organization/23756/comm-school-naples-high-school"
        },
        "live_feed": null
       },
@@ -8725,7 +8725,7 @@
        "pa": null,
        "status": "",
        "links": {
-        "video": "https://www.miaasportsnetwork.com/acbrits/"
+        "video": "https://fan.hudl.com/usa/fl/naples/organization/23756/comm-school-naples-high-school"
        },
        "live_feed": null
       },
@@ -9222,7 +9222,7 @@
      "pa": 510,
      "record": "5-4",
      "conf_record": "1-2",
-     "fetched": "2026-12-15T20:18:03-06:00"
+     "fetched": "2026-12-15T20:49:24-06:00"
     },
     "alma": {
      "games": [
@@ -10046,7 +10046,7 @@
      "pa": 574,
      "record": "6-3",
      "conf_record": "1-1",
-     "fetched": "2026-12-15T20:18:03-06:00"
+     "fetched": "2026-12-15T20:49:24-06:00"
     },
     "calvin": {
      "games": [
@@ -10849,7 +10849,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-15T20:18:03-06:00"
+     "fetched": "2026-12-15T20:49:24-06:00"
     },
     "hope": {
      "games": [
@@ -11668,7 +11668,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-15T20:18:03-06:00"
+     "fetched": "2026-12-15T20:49:24-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12491,7 +12491,7 @@
      "pa": 576,
      "record": "1-7",
      "conf_record": "1-2",
-     "fetched": "2026-12-15T20:18:03-06:00"
+     "fetched": "2026-12-15T20:49:24-06:00"
     },
     "olivet": {
      "games": [
@@ -13320,7 +13320,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-15T20:18:03-06:00"
+     "fetched": "2026-12-15T20:49:24-06:00"
     },
     "saintmarys": {
      "games": [
@@ -14193,7 +14193,7 @@
      "pa": 505,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-15T20:18:03-06:00"
+     "fetched": "2026-12-15T20:49:24-06:00"
     },
     "trine": {
      "games": [
@@ -15015,256 +15015,256 @@
      "pa": 338,
      "record": "6-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-15T20:18:03-06:00"
+     "fetched": "2026-12-15T20:49:24-06:00"
     }
    },
    "poll": {
-    "label": "D3hoops.com women's Top 25, 2026-27 Week 3",
+    "label": "D3hoops.com women's Top 25, 2026-27 Week 4",
     "season": "2026-27",
-    "week": "week3",
-    "url": "https://www.d3hoops.com/top25/women/2026-27/week3",
+    "week": "week4",
+    "url": "https://www.d3hoops.com/top25/women/2026-27/week4",
     "top25": [
      {
       "rank": 1,
       "team": "New York University",
-      "record": "5-0",
-      "points": "616",
+      "record": "7-0",
+      "points": "617",
       "first_place": 18,
-      "prev": "2"
+      "prev": "1"
      },
      {
       "rank": 2,
       "team": "Scranton",
-      "record": "8-0",
-      "points": "584",
-      "first_place": 2,
-      "prev": "3"
+      "record": "9-0",
+      "points": "587",
+      "first_place": 3,
+      "prev": "2"
      },
      {
       "rank": 3,
       "team": "Hope",
-      "record": "8-0",
-      "points": "572",
+      "record": "10-0",
+      "points": "578",
       "first_place": 2,
-      "prev": "4"
+      "prev": "3"
      },
      {
       "rank": 4,
       "team": "Bowdoin",
-      "record": "7-0",
-      "points": "529",
+      "record": "9-0",
+      "points": "533",
       "first_place": 0,
-      "prev": "6"
+      "prev": "4"
      },
      {
       "rank": 5,
       "team": "Denison",
-      "record": "6-1",
-      "points": "525",
-      "first_place": 3,
-      "prev": "1"
+      "record": "7-1",
+      "points": "516",
+      "first_place": 2,
+      "prev": "5"
      },
      {
       "rank": 6,
       "team": "Chicago",
       "record": "8-0",
-      "points": "489",
+      "points": "496",
       "first_place": 0,
-      "prev": "7"
+      "prev": "6"
      },
      {
       "rank": 7,
       "team": "UW-Oshkosh",
-      "record": "6-1",
+      "record": "7-1",
       "points": "444",
       "first_place": 0,
-      "prev": "8"
+      "prev": "7"
      },
      {
       "rank": 8,
       "team": "Wartburg",
-      "record": "6-1",
-      "points": "415",
+      "record": "7-1",
+      "points": "427",
       "first_place": 0,
-      "prev": "5"
+      "prev": "8"
      },
      {
       "rank": 9,
       "team": "Christopher Newport",
-      "record": "8-0",
-      "points": "365",
+      "record": "9-0",
+      "points": "393",
       "first_place": 0,
-      "prev": "12"
+      "prev": "9"
      },
      {
       "rank": 10,
       "team": "Randolph-Macon",
-      "record": "8-0",
-      "points": "357",
-      "first_place": 0,
-      "prev": "13"
-     },
-     {
-      "rank": 11,
-      "team": "Smith",
-      "record": "5-1",
-      "points": "345",
+      "record": "9-0",
+      "points": "372",
       "first_place": 0,
       "prev": "10"
      },
      {
+      "rank": 11,
+      "team": "Johns Hopkins",
+      "record": "9-1",
+      "points": "338",
+      "first_place": 0,
+      "prev": "13"
+     },
+     {
       "rank": 12,
       "team": "Trine",
-      "record": "5-1",
-      "points": "327",
+      "record": "6-1",
+      "points": "322",
       "first_place": 0,
-      "prev": "11"
+      "prev": "12"
      },
      {
       "rank": 13,
-      "team": "Johns Hopkins",
-      "record": "8-1",
-      "points": "314",
+      "team": "UW-Whitewater",
+      "record": "7-1",
+      "points": "285",
       "first_place": 0,
-      "prev": "16"
+      "prev": "15"
      },
      {
       "rank": 14,
       "team": "Gettysburg",
       "record": "8-1",
-      "points": "286",
-      "first_place": 0,
-      "prev": "9"
-     },
-     {
-      "rank": 15,
-      "team": "UW-Whitewater",
-      "record": "6-1",
-      "points": "265",
+      "points": "274",
       "first_place": 0,
       "prev": "14"
      },
      {
-      "rank": 16,
+      "rank": 15,
       "team": "Hardin-Simmons",
       "record": "8-0",
-      "points": "251",
+      "points": "264",
       "first_place": 0,
-      "prev": "15"
+      "prev": "16"
+     },
+     {
+      "rank": 16,
+      "team": "Otterbein",
+      "record": "7-1",
+      "points": "245",
+      "first_place": 0,
+      "prev": "17"
      },
      {
       "rank": 17,
-      "team": "Otterbein",
-      "record": "6-1",
-      "points": "241",
+      "team": "Amherst",
+      "record": "8-0",
+      "points": "210",
       "first_place": 0,
       "prev": "19"
      },
      {
       "rank": 18,
       "team": "Bethel",
-      "record": "4-1",
-      "points": "180",
-      "first_place": 0,
-      "prev": "23"
-     },
-     {
-      "rank": 19,
-      "team": "Amherst",
-      "record": "6-0",
-      "points": "175",
-      "first_place": 0,
-      "prev": "20"
-     },
-     {
-      "rank": 20,
-      "team": "Washington U.",
-      "record": "5-2",
-      "points": "173",
+      "record": "6-1",
+      "points": "206",
       "first_place": 0,
       "prev": "18"
      },
      {
+      "rank": 19,
+      "team": "Smith",
+      "record": "5-2",
+      "points": "200",
+      "first_place": 0,
+      "prev": "11"
+     },
+     {
+      "rank": 20,
+      "team": "Washington U.",
+      "record": "6-2",
+      "points": "170",
+      "first_place": 0,
+      "prev": "20"
+     },
+     {
       "rank": 21,
-      "team": "Ripon",
-      "record": "6-0",
-      "points": "148",
-      "first_place": 0,
-      "prev": "21"
-     },
-     {
-      "rank": 22,
       "team": "UW-Stout",
-      "record": "7-1",
-      "points": "142",
-      "first_place": 0,
-      "prev": "--"
-     },
-     {
-      "rank": 23,
-      "team": "St. Mary's (Minn.)",
-      "record": "5-1",
-      "points": "96",
+      "record": "8-1",
+      "points": "166",
       "first_place": 0,
       "prev": "22"
      },
      {
+      "rank": 22,
+      "team": "Ripon",
+      "record": "8-0",
+      "points": "161",
+      "first_place": 0,
+      "prev": "21"
+     },
+     {
+      "rank": 23,
+      "team": "Williams",
+      "record": "9-1",
+      "points": "53",
+      "first_place": 0,
+      "prev": "--"
+     },
+     {
       "rank": 24,
       "team": "Concordia-Moorhead",
-      "record": "4-1",
+      "record": "7-1",
       "points": "49",
       "first_place": 0,
       "prev": "24"
      },
      {
       "rank": 25,
-      "team": "Bates",
-      "record": "7-2",
-      "points": "47",
+      "team": "Emory",
+      "record": "6-1",
+      "points": "38",
       "first_place": 0,
-      "prev": "17"
+      "prev": "--"
      }
     ],
     "ranks": {
      "hope": {
       "rank": 3,
       "team": "Hope",
-      "record": "8-0",
-      "points": "572",
+      "record": "10-0",
+      "points": "578",
       "first_place": 2,
-      "prev": "4"
+      "prev": "3"
      },
      "trine": {
       "rank": 12,
       "team": "Trine",
-      "record": "5-1",
-      "points": "327",
+      "record": "6-1",
+      "points": "322",
       "first_place": 0,
-      "prev": "11"
+      "prev": "12"
      }
     },
     "receiving_votes": {
-     "Emory": 42,
-     "Illinois Wesleyan": 24,
-     "Babson": 19,
-     "Messiah": 17,
-     "Washington and Lee": 15,
-     "Ohio Wesleyan": 14,
-     "UW-La Crosse": 8,
-     "Catholic": 7,
-     "UW-Eau Claire": 7,
-     "Wisconsin Lutheran": 7,
-     "UW-Stevens Point": 6,
-     "Whitman": 6,
-     "Williams": 5,
-     "Carnegie Mellon": 3,
-     "Montclair State": 3,
+     "Illinois Wesleyan": 27,
+     "St. Mary's (Minn.)": 22,
+     "Babson": 20,
+     "Messiah": 16,
+     "Bates": 15,
+     "Washington and Lee": 14,
+     "Transylvania": 9,
+     "UW-La Crosse": 9,
+     "East Texas Baptist": 8,
+     "Ohio Wesleyan": 7,
+     "UW-Stevens Point": 7,
+     "Wisconsin Lutheran": 6,
+     "Carnegie Mellon": 4,
+     "Whitman": 4,
+     "Catholic": 3,
+     "Gustavus Adolphus": 3,
      "Washington and Jefferson": 3,
-     "Johnson and Wales": 2,
-     "DePauw": 1,
-     "East Texas Baptist": 1
+     "UW-Eau Claire": 3,
+     "Johnson and Wales": 1
     },
-    "read_at": "2026-12-11T18:05:00-06:00"
+    "read_at": "2026-12-15T20:24:00-06:00"
    },
    "npi": {
     "source": "The D3 Stat Lab",
@@ -15275,7 +15275,7 @@
     "teams": {
      "adrian": {
       "rank": 298,
-      "npi": 43.913,
+      "npi": 43.893,
       "rank_change": 1,
       "bid": "AL-79",
       "record": "3-5 qualifying",
@@ -15287,7 +15287,7 @@
      },
      "albion": {
       "rank": 180,
-      "npi": 49.103,
+      "npi": 49.1,
       "rank_change": null,
       "bid": "AL-79",
       "record": "5-4 qualifying",
@@ -15298,9 +15298,9 @@
       "median_record": "13-13"
      },
      "alma": {
-      "rank": 100,
-      "npi": 53.005,
-      "rank_change": 1,
+      "rank": 99,
+      "npi": 53.014,
+      "rank_change": 2,
       "bid": "AL-79",
       "record": "6-3 qualifying",
       "preseason_rank": 139,
@@ -15310,8 +15310,8 @@
       "median_record": "16-11"
      },
      "calvin": {
-      "rank": 90,
-      "npi": 53.436,
+      "rank": 89,
+      "npi": 53.423,
       "rank_change": null,
       "bid": "AL-79",
       "record": "6-4 qualifying",
@@ -15323,7 +15323,7 @@
      },
      "hope": {
       "rank": 6,
-      "npi": 61.116,
+      "npi": 61.097,
       "rank_change": 0,
       "bid": "AQ",
       "record": "10-0 qualifying",
@@ -15335,7 +15335,7 @@
      },
      "kalamazoo": {
       "rank": 323,
-      "npi": 42.905,
+      "npi": 42.898,
       "rank_change": null,
       "bid": "AL-79",
       "record": "1-3 qualifying",
@@ -15347,7 +15347,7 @@
      },
      "olivet": {
       "rank": 392,
-      "npi": 35.131,
+      "npi": 35.114,
       "rank_change": 0,
       "bid": "AL-79",
       "record": "0-1 qualifying",
@@ -15358,9 +15358,9 @@
       "median_record": "0-25"
      },
      "saintmarys": {
-      "rank": 108,
-      "npi": 52.453,
-      "rank_change": 0,
+      "rank": 110,
+      "npi": 52.368,
+      "rank_change": null,
       "bid": "AL-79",
       "record": "5-3 qualifying",
       "preseason_rank": 271,
@@ -15371,7 +15371,7 @@
      },
      "trine": {
       "rank": 36,
-      "npi": 56.589,
+      "npi": 56.565,
       "rank_change": 0,
       "bid": "AL-04",
       "record": "6-1 qualifying",
