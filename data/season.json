@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T18:25:17-06:00",
+ "fetched_at": "2026-12-16T18:56:38-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -853,7 +853,7 @@
      "pa": 619,
      "record": "2-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-16T18:25:17-06:00"
+     "fetched": "2026-12-16T18:56:38-06:00"
     },
     "albion": {
      "games": [
@@ -1675,7 +1675,7 @@
      "pa": 708,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-16T18:25:17-06:00"
+     "fetched": "2026-12-16T18:56:38-06:00"
     },
     "alma": {
      "games": [
@@ -2546,7 +2546,7 @@
      "pa": 766,
      "record": "4-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-16T18:25:17-06:00"
+     "fetched": "2026-12-16T18:56:38-06:00"
     },
     "calvin": {
      "games": [
@@ -3374,7 +3374,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-16T18:25:17-06:00"
+     "fetched": "2026-12-16T18:56:38-06:00"
     },
     "hope": {
      "games": [
@@ -4228,7 +4228,7 @@
      "pa": 498,
      "record": "6-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-16T18:25:17-06:00"
+     "fetched": "2026-12-16T18:56:38-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -5102,7 +5102,7 @@
      "pa": 535,
      "record": "4-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-16T18:25:17-06:00"
+     "fetched": "2026-12-16T18:56:38-06:00"
     },
     "olivet": {
      "games": [
@@ -5982,7 +5982,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-16T18:25:17-06:00"
+     "fetched": "2026-12-16T18:56:38-06:00"
     },
     "trine": {
      "games": [
@@ -6813,7 +6813,7 @@
      "pa": 680,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-16T18:25:17-06:00"
+     "fetched": "2026-12-16T18:56:38-06:00"
     }
    },
    "poll": {
@@ -7881,19 +7881,16 @@
        "conference": false,
        "location": "Hiram, Ohio",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "W",
+       "pf": 65,
+       "pa": 32,
        "status": "",
        "links": {
-        "video": "https://pacdigitalnetwork.com/hiram/",
-        "live_stats": "https://hiramterriers.com/sidearmstats/wbball/summary"
+        "boxscore": "https://adrianbulldogs.com/sports/womens-basketball/stats/2026-27/hiram-college/boxscore/24118",
+        "recap": "https://adrianbulldogs.com/news/2026/12/16/womens-basketball-womens-basketball-puts-on-defensive-clinic-in-65-32-win-at-hiram.aspx"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/hiram/wbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "adrian-wbb-24119",
@@ -8337,10 +8334,10 @@
        "label": "Points",
        "name": "Hannah Lisch",
        "jersey": "1",
-       "gp": "9",
-       "total": "129",
-       "avg": "14.3",
-       "line": "14.3 per game, 129 total",
+       "gp": "10",
+       "total": "140",
+       "avg": "14.0",
+       "line": "14.0 per game, 140 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Hannah_Lisch.png?width=200&quality=90"
@@ -8349,10 +8346,10 @@
        "label": "Points",
        "name": "Sophia Bussell",
        "jersey": "55",
-       "gp": "10",
+       "gp": "11",
        "total": "96",
-       "avg": "9.6",
-       "line": "9.6 per game, 96 total",
+       "avg": "8.7",
+       "line": "8.7 per game, 96 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Sophia_Bussell.png?width=200&quality=90"
@@ -8361,10 +8358,10 @@
        "label": "Rebounds",
        "name": "Caitlin Griffin",
        "jersey": "14",
-       "gp": "10",
-       "total": "45",
-       "avg": "4.5",
-       "line": "4.5 per game, 45 total",
+       "gp": "11",
+       "total": "48",
+       "avg": "4.4",
+       "line": "4.4 per game, 48 total",
        "position": "F",
        "year": "Sophomore",
        "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Caitlin_Griffin.png?width=200&quality=90"
@@ -8373,10 +8370,10 @@
        "label": "Assists",
        "name": "Ashlyn Moorehead",
        "jersey": "23",
-       "gp": "10",
-       "total": "26",
-       "avg": "2.6",
-       "line": "2.6 per game, 26 total",
+       "gp": "11",
+       "total": "28",
+       "avg": "2.5",
+       "line": "2.5 per game, 28 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Ashlyn_Moorehead.png?width=200&quality=90"
@@ -8385,10 +8382,10 @@
        "label": "Steals",
        "name": "Gabriella Yancura",
        "jersey": "20",
-       "gp": "10",
+       "gp": "11",
        "total": "19",
-       "avg": "1.9",
-       "line": "1.9 per game, 19 total",
+       "avg": "1.7",
+       "line": "1.7 per game, 19 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Gabriella_Yancura.png?width=200&quality=90"
@@ -8397,10 +8394,10 @@
        "label": "Blocks",
        "name": "Caitlin Griffin",
        "jersey": "14",
-       "gp": "10",
+       "gp": "11",
        "total": "6",
-       "avg": "0.6",
-       "line": "0.6 per game, 6 total",
+       "avg": "0.5",
+       "line": "0.5 per game, 6 total",
        "position": "F",
        "year": "Sophomore",
        "headshot": "https://adrianbulldogs.com/images/2026/10/7/Cropped_Caitlin_Griffin.png?width=200&quality=90"
@@ -8408,16 +8405,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 10,
-     "wins": 3,
+     "played": 11,
+     "wins": 4,
      "losses": 7,
      "conf_wins": 1,
      "conf_losses": 2,
-     "pf": 637,
-     "pa": 694,
-     "record": "3-7",
+     "pf": 702,
+     "pa": 726,
+     "record": "4-7",
      "conf_record": "1-2",
-     "fetched": "2026-12-16T18:25:17-06:00"
+     "fetched": "2026-12-16T18:56:38-06:00"
     },
     "albion": {
      "games": [
@@ -9209,7 +9206,7 @@
      "pa": 510,
      "record": "5-4",
      "conf_record": "1-2",
-     "fetched": "2026-12-16T18:25:17-06:00"
+     "fetched": "2026-12-16T18:56:38-06:00"
     },
     "alma": {
      "games": [
@@ -10033,7 +10030,7 @@
      "pa": 574,
      "record": "6-3",
      "conf_record": "1-1",
-     "fetched": "2026-12-16T18:25:17-06:00"
+     "fetched": "2026-12-16T18:56:38-06:00"
     },
     "calvin": {
      "games": [
@@ -10836,7 +10833,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-16T18:25:17-06:00"
+     "fetched": "2026-12-16T18:56:38-06:00"
     },
     "hope": {
      "games": [
@@ -11655,7 +11652,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-16T18:25:17-06:00"
+     "fetched": "2026-12-16T18:56:38-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -11891,19 +11888,15 @@
        "conference": false,
        "location": "Columbus, OH",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 55,
+       "pa": 60,
        "status": "",
        "links": {
-        "video": "https://hornets.kzoo.edu/sports/womens-basketball/flocollege.com/signup?redirect=/live/284117&utm_campaign=867320kalamazoovscapi&utm_medium=partner&utm_source=multiple&utm_content=signup&contract_id=0063m00000n3zlaaam&coverage_id=16249594&sp=conf-partner-k7p2",
-        "live_stats": "https://athletics.capital.edu/sidearmstats/wbball/summary"
+        "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/capital/boxscore/6948"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/capitalu/wbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "kalamazoo-wbb-6949",
@@ -12398,10 +12391,10 @@
        "label": "Points",
        "name": "Sophia Moir",
        "jersey": "2",
-       "gp": "8",
-       "total": "74",
-       "avg": "9.3",
-       "line": "9.3 per game, 74 total",
+       "gp": "9",
+       "total": "88",
+       "avg": "9.8",
+       "line": "9.8 per game, 88 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Moir__Sophia_CMoss261012-4B3A8193.png?width=200&quality=90"
@@ -12410,10 +12403,10 @@
        "label": "Points",
        "name": "Elisabeth Wilks",
        "jersey": "4",
-       "gp": "8",
-       "total": "59",
-       "avg": "7.4",
-       "line": "7.4 per game, 59 total",
+       "gp": "9",
+       "total": "65",
+       "avg": "7.2",
+       "line": "7.2 per game, 65 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Wilks__Elisabeth_CMoss261012-4B3A8202.png?width=200&quality=90"
@@ -12422,10 +12415,10 @@
        "label": "Rebounds",
        "name": "Elisabeth Wilks",
        "jersey": "4",
-       "gp": "8",
-       "total": "48",
-       "avg": "6.0",
-       "line": "6.0 per game, 48 total",
+       "gp": "9",
+       "total": "56",
+       "avg": "6.2",
+       "line": "6.2 per game, 56 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Wilks__Elisabeth_CMoss261012-4B3A8202.png?width=200&quality=90"
@@ -12434,10 +12427,10 @@
        "label": "Assists",
        "name": "Elisabeth Wilks",
        "jersey": "4",
-       "gp": "8",
-       "total": "27",
-       "avg": "3.4",
-       "line": "3.4 per game, 27 total",
+       "gp": "9",
+       "total": "29",
+       "avg": "3.2",
+       "line": "3.2 per game, 29 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Wilks__Elisabeth_CMoss261012-4B3A8202.png?width=200&quality=90"
@@ -12446,10 +12439,10 @@
        "label": "Steals",
        "name": "Sophia Moir",
        "jersey": "2",
-       "gp": "8",
-       "total": "14",
-       "avg": "1.8",
-       "line": "1.8 per game, 14 total",
+       "gp": "9",
+       "total": "19",
+       "avg": "2.1",
+       "line": "2.1 per game, 19 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Moir__Sophia_CMoss261012-4B3A8193.png?width=200&quality=90"
@@ -12458,10 +12451,10 @@
        "label": "Blocks",
        "name": "Elisabeth Wilks",
        "jersey": "4",
-       "gp": "8",
+       "gp": "9",
        "total": "4",
-       "avg": "0.5",
-       "line": "0.5 per game, 4 total",
+       "avg": "0.4",
+       "line": "0.4 per game, 4 total",
        "position": "G/F",
        "year": "Junior",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Wilks__Elisabeth_CMoss261012-4B3A8202.png?width=200&quality=90"
@@ -12469,16 +12462,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 8,
+     "played": 9,
      "wins": 1,
-     "losses": 7,
+     "losses": 8,
      "conf_wins": 1,
      "conf_losses": 2,
-     "pf": 463,
-     "pa": 576,
-     "record": "1-7",
+     "pf": 518,
+     "pa": 636,
+     "record": "1-8",
      "conf_record": "1-2",
-     "fetched": "2026-12-16T18:25:17-06:00"
+     "fetched": "2026-12-16T18:56:38-06:00"
     },
     "olivet": {
      "games": [
@@ -13307,7 +13300,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-16T18:25:17-06:00"
+     "fetched": "2026-12-16T18:56:38-06:00"
     },
     "saintmarys": {
      "games": [
@@ -14180,7 +14173,7 @@
      "pa": 505,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-16T18:25:17-06:00"
+     "fetched": "2026-12-16T18:56:38-06:00"
     },
     "trine": {
      "games": [
@@ -15002,7 +14995,7 @@
      "pa": 338,
      "record": "6-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-16T18:25:17-06:00"
+     "fetched": "2026-12-16T18:56:38-06:00"
     }
    },
    "poll": {
