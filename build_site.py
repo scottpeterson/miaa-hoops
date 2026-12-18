@@ -20,6 +20,12 @@ NOW = datetime.now(timezone.utc)
 SPORTS = {"mbb": "Men", "wbb": "Women"}
 SPORT_LABEL = {"mbb": "men's", "wbb": "women's"}
 SITE_NAME = "MIAA Hoops Dashboard"
+# Abbreviations the page's readers know, for the style linter (<meta name="ste-allow">): time zones, US state
+# postal codes in game locations, poll and bid codes (NR, RV, AQ), positions, and school names written as initials.
+US_STATES = ("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK "
+             "OR PA RI SC SD TN TX UT VT VA WA WV WI WY").split()
+STE_ALLOW = ",".join(["ET", "PM", "AM", "MIAA", "NPI", "NR", "RV", "AQ", "TBA", "TBD", "D3", "NCAA", "II", "III",
+                      "PG", "SG", "SF", "PF", "MTI", "SUNY", "WPI", "RPI", "TCNJ", "NYU"] + US_STATES + ["second half"])
 
 
 # Canonical team names. The D3 Stat Lab, tonightind3wbb.com, School Report Cards,
@@ -379,8 +385,8 @@ def game_card(sport, school, g, twin, kind="pre"):
     return f'''<article class="game {status_class}" data-game="{esc(g["id"])}"{twin_attr} data-teams="{esc(team_slugs)}" data-date="{esc(g["date"])}"{' data-tbd="1"' if g.get("time_tbd") else ""} data-home="{1 if g["home"] else 0}" data-us="{esc(school["name"] + " " + school.get("full_name", ""))}" data-them="{esc(opp["name"] + " " + (opp.get("short") or ""))}"{feed_attrs}{progress_attr} style="--team:var(--c-{school["slug"]})">
 <header><img src="{esc(school["logo"])}" alt=""><div><div class="who">{my_rk}{esc(school["name"])} <span class="muted">{esc(mascot(school, sport))}</span></div><div class="what">{"vs" if g["home"] or g.get("neutral") else "at"} {rk}{esc(display_name(opp["name"]) if not opp.get("slug") else BY_SLUG[opp["slug"]]["name"] + " " + mascot(BY_SLUG[opp["slug"]], sport))}</div></div>{opp_img}</header>
 <div class="body">
-<div class="scoreline"><span class="score">{score}</span><span class="status">{status}</span></div>
-<div class="situation{" on" if situation else ""}">{situation}</div>
+<div class="scoreline" aria-live="polite"><span class="score">{score}</span><span class="status">{status}</span></div>
+<div class="situation{" on" if situation else ""}" aria-live="polite">{situation}</div>
 <dl>
 <dt>Tipoff</dt><dd>{time_tag(g)} {countdown}</dd>
 <dt>Where</dt><dd>{esc(where)}{" · " + esc(g["location"]) if g.get("location") else ""}</dd>
@@ -467,9 +473,9 @@ def npi_badges(sport, slug):
     else:
         out.append(link(n.get("url", "https://thed3statlab.com/npi.html"), f'<b>#{t["rank"]}</b> NPI <span class="src">The D3 Stat Lab</span>', "badge"))
         if t.get("preseason_rank"):
-            out.append(link(n.get("preseason_url", "https://thed3statlab.com/preseason_rankings.html"), f'<b>#{t["preseason_rank"]}</b> Preseason <span class="src">The D3 Stat Lab</span>', "badge"))
+            out.append(link(n.get("preseason_url", "https://thed3statlab.com/preseason_rankings.html"), f'<b>#{t["preseason_rank"]}</b> Preseason', "badge"))
         if t.get("tourney_pct"):
-            out.append(link(n.get("sims_url", "https://thed3statlab.com/season_simulations.html"), f'<b>{esc(pct_text(t["tourney_pct"], chance=True))}</b> tournament chance <span class="src">The D3 Stat Lab</span>', "badge"))
+            out.append(link(n.get("sims_url", "https://thed3statlab.com/season_simulations.html"), f'<b>{esc(pct_text(t["tourney_pct"], chance=True))}</b> tournament chance', "badge"))
     return "".join(out)
 
 
@@ -528,7 +534,7 @@ def team_card(sport, school):
 {pts}{last_and_next(sport, team)}
 <dt>Roster</dt><dd>{roster_note}</dd>
 </dl>
-<p class="links">{" · ".join(links)} · <a href="#sched-{sport}-{school["slug"]}" class="tablink" data-tab="{school["slug"]}">Full schedule below</a></p>
+<ul class="links">{"".join(f"<li>{x}</li>" for x in links)}<li><a href="#sched-{sport}-{school["slug"]}" class="tablink" data-tab="{school["slug"]}">Full schedule below</a></li></ul>
 </div></article>'''
 
 
@@ -584,7 +590,7 @@ def numbers_section(sport):
     rows = []
     text_cols = (4,)  # Bid: AQ, At-Lg, or AL-n codes of uneven width
     if sport == "mbb":
-        head = "<tr>" + cells(["Team", "NPI rank", "NPI", "Record in the NPI table", "Bid", "At-large rank", "Efficiency rank", "Adj. efficiency margin"], "th", text_cols) + "</tr>"
+        head = "<tr>" + cells(["Team", "NPI rank", "NPI", "Record in the NPI table", "Bid", "At-large rank", "Efficiency rank", "Adjusted efficiency margin (AdjEM)"], "th", text_cols) + "</tr>"
         for s in sorted(members(sport), key=lambda s: safe_int(t.get(s["slug"], {}).get("rank"))):
             d = t.get(s["slug"])
             if not d:
@@ -594,11 +600,13 @@ def numbers_section(sport):
                 esc(d.get("record", "–")), esc(d.get("bid", "–")),
                 "#" + str(d["at_large_rank"]) if str(d.get("at_large_rank") or "").isdigit() else esc(d.get("at_large_rank", "–")),
                 "#" + str(d["eff_rank"]) if d.get("eff_rank") else "–", esc(d.get("adj_em", "–"))], text_cols=text_cols) + "</tr>")
-        intro = (f'<p class="small">{link("https://d3datacast.com/", "D3 Datacast")} updated the {link(n["url"], "men\'s NPI table")} on {esc(when_updated(n.get("updated", "")))} '
-                 f'and the {link(n["eff_url"], "efficiency ratings")} on {esc(when_updated(n.get("eff_updated", "")))}.'
+        npi_when, eff_when = when_updated(n.get("updated", "")), when_updated(n.get("eff_updated", ""))
+        updates = (f'the {link(n["url"], "men\'s NPI table")} and {link(n["eff_url"], "efficiency ratings")} on {esc(npi_when)}' if npi_when == eff_when else
+                   f'the {link(n["url"], "men\'s NPI table")} on {esc(npi_when)} and the {link(n["eff_url"], "efficiency ratings")} on {esc(eff_when)}')
+        intro = (f'<p class="small">{link("https://d3datacast.com/", "D3 Datacast")} updated {updates}.'
                  + (" The NPI stays on last season's final numbers until this season's games count." if n.get("last_season") else "") + '</p>')
     else:
-        head = "<tr>" + cells(["Team", "NPI rank", "NPI", "Record in the NPI table", "Bid", "Preseason rank", "Returning Scoring", "Tournament %", "Auto Bid %", "Median record"], "th", text_cols) + "</tr>"
+        head = "<tr>" + cells(["Team", "NPI rank", "NPI", "Record in the NPI table", "Bid", "Preseason rank", "Returning scoring", "Tournament %", "Auto bid %", "Median record"], "th", text_cols) + "</tr>"
         for s in sorted(members(sport), key=lambda s: safe_int(t.get(s["slug"], {}).get("rank"))):
             d = t.get(s["slug"])
             if not d:
@@ -608,7 +616,7 @@ def numbers_section(sport):
                 esc(d["record"]), esc(d["bid"]), "#" + str(d["preseason_rank"]) if d.get("preseason_rank") else "–",
                 esc(pct_text(d.get("returning", "–"))), esc(pct_text(d.get("tourney_pct", "–"), chance=True)),
                 esc(pct_text(d.get("aq_pct", "–"), chance=True)), esc(d.get("median_record", "–"))], text_cols=text_cols) + "</tr>")
-        intro = (f'<p class="small">The {link(n["url"], "women\'s NPI table")}, {link(n["preseason_url"], "preseason rankings")}, and {link(n["sims_url"], "season simulations")} are on {link("https://thed3statlab.com/", "The D3 Stat Lab")}.</p>')
+        intro = ""
     return intro + f'<div class="tablewrap"><table class="ratings"><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table></div>'
 
 
@@ -623,9 +631,9 @@ def poll_section(sport):
         r = ranks.get(s["slug"])
         v = rv.get(s.get("d3hoops_name") or s["name"])
         if r:
-            mentions.append(f'<span class="badge" data-teams="{s["slug"]}" data-keep="1"><b>#{r["rank"]}</b> {esc(s["name"])} ({esc(r["record"])}, {esc(r["points"])} points)</span>')
+            mentions.append(f'<span class="badge" data-teams="{s["slug"]}" data-keep="1"><b>#{r["rank"]}</b> {esc(s["name"])}, {esc(r["record"])}, {esc(r["points"])} points</span>')
         elif v:
-            mentions.append(f'<span class="badge rv" data-teams="{s["slug"]}" data-keep="1">RV {esc(s["name"])} ({v} points)</span>')
+            mentions.append(f'<span class="badge rv" data-teams="{s["slug"]}" data-keep="1">RV {esc(s["name"])}, {v} points</span>')
     miaa = f'<div class="badges">{"".join(mentions)}</div>' if mentions else '<p class="small">No MIAA team is ranked or receiving votes in this poll.</p>'
     member_names = {s.get("d3hoops_name") or s["name"] for s in members(sport)}
     rows = "".join(
@@ -633,10 +641,10 @@ def poll_section(sport):
             r["rank"], f'{esc(display_name(r["team"]))}{" (" + str(r["first_place"]) + ")" if r.get("first_place") else ""}',
             esc(r["record"]), esc(r["points"]), esc(r.get("prev") or "")], lead_cols=2) + "</tr>"
         for r in p.get("top25", []))
-    others = ", ".join(f'{esc(display_name(k))} {v}' for k, v in rv.items())
-    return (f'<p class="small">Teams in bold are MIAA members. Numbers in parentheses are first-place votes. The poll is on {link(p["url"], "D3hoops.com")}.</p>{miaa}'
+    others = "".join(f'<li>{esc(display_name(k))} {v}</li>' for k, v in rv.items())
+    return (f'<p class="small">Teams in bold are MIAA members. Numbers in parentheses are first-place votes.</p>{miaa}'
             f'<details class="poll"><summary>Full Top 25</summary><div class="tablewrap"><table class="poll"><thead><tr>{cells(["#", "Team", "Record", "Points", "Prev"], "th", lead_cols=2)}</tr></thead><tbody>{rows}</tbody></table></div>'
-            f'{"<p class=small>Others receiving votes: " + others + "</p>" if others else ""}</details>')
+            f'{"<p class=small>Others receiving votes:</p><ul class=\"small rvlist\">" + others + "</ul>" if others else ""}</details>')
 
 
 def massey_note(sport):
@@ -645,7 +653,7 @@ def massey_note(sport):
     if not m.get("ranks"):
         return ""
     day = datetime.fromisoformat(m["updated"])
-    return f'Massey rank is the team\'s rank among D3 teams in the {link(m["url"], "Massey Ratings")}, updated {day:%B} {day.day}, {day.year}. '
+    return f'The Massey rank counts only D3 teams and comes from the {link(m["url"], "Massey Ratings")} of {day:%B} {day.day}, {day.year}. '
 
 
 def when_updated(raw):
@@ -784,7 +792,7 @@ def npi_note(sport):
     return (f'<p class="small">A game counts toward the NPI when the opponent is a Division III member. '
             f'Games against third-year provisional and third-year reclassifying members count. '
             f'Games against first- and second-year members, schools reclassifying out of Division III, and exploratory schools do not. '
-            f'Exhibitions never count. The {link(NPI_RULES["reference"], "D3 Stat Lab reference")} lists each school\'s stage.</p>\n')
+            f'Exhibitions never count. The {link(NPI_RULES["reference"], "D3 Stat Lab reference")} lists each school\'s membership status.</p>\n')
 
 
 def npi_cell(sport, g):
@@ -813,7 +821,7 @@ def schedule_table(sport, school, team):
 
 def schedules(sport):
     order = ordered(sport)
-    tabs = [f'<button class="tab active" data-tab="all">All teams</button>'] + [f'<button class="tab" data-tab="{s["slug"]}" data-teams="{s["slug"]}" data-keep="1" style="--team:var(--c-{s["slug"]})">{esc(s["name"])}</button>' for s in order]
+    tabs = [f'<button type="button" class="tab active" data-tab="all"><span class="lbl" data-label="All teams">All teams</span></button>'] + [f'<button type="button" class="tab" data-tab="{s["slug"]}" data-teams="{s["slug"]}" data-keep="1" style="--team:var(--c-{s["slug"]})"><span class="lbl" data-label="{esc(s["name"])}">{esc(s["name"])}</span></button>' for s in order]
     panes = []
     all_rows = []
     idx = pair_index(sport)
@@ -843,9 +851,9 @@ def schedules(sport):
 
 
 def filter_bar(sport):
-    pills = [f'<button type="button" class="pill active" data-team="">All teams</button>'] + [
-        f'<button type="button" class="pill" data-team="{s["slug"]}" style="--team:var(--c-{s["slug"]})"><img src="{esc(s["logo"])}" alt="">{esc(s["name"])}</button>' for s in sorted(members(sport), key=lambda s: s["name"])]
-    return f'<div class="filterbar"><label class="search"><span class="seglabel">Find a team</span><input type="search" placeholder="Type a school, mascot, or city" autocomplete="off" data-sport="{sport}"></label><div class="pills">{"".join(pills)}</div></div>'
+    pills = [f'<button type="button" class="pill active" data-team=""><span class="lbl" data-label="All teams">All teams</span></button>'] + [
+        f'<button type="button" class="pill" data-team="{s["slug"]}" style="--team:var(--c-{s["slug"]})"><img src="{esc(s["logo"])}" alt=""><span class="lbl" data-label="{esc(s["name"])}">{esc(s["name"])}</span></button>' for s in sorted(members(sport), key=lambda s: s["name"])]
+    return f'<div class="filterbar"><label class="search"><span class="seglabel">Find a team by school, mascot, or city</span><input type="search" autocomplete="off" data-sport="{sport}"></label><div class="pills">{"".join(pills)}</div></div>'
 
 
 def sport_section(sport):
@@ -860,15 +868,15 @@ def sport_section(sport):
 
 <h2 id="{sport}-week">Next game for each team</h2>
 <p class="small"><span class="tznote">Tipoff times are in your device's time zone.</span></p>
-<p class="small">Scores refresh every minute while a game is in progress. At halftime a card shows which team has the possession arrow. The page estimates the arrow from the play-by-play. <span class="livestamp"></span></p>
+<p class="small">Scores refresh every minute while a game is in progress. At halftime, the possession arrow on a card is an estimate from the play-by-play. <span class="livestamp"></span></p>
 {this_week(sport)}
 
 <h2 id="{sport}-standings">Standings</h2>
-<p class="small">Teams with the same MIAA and overall winning percentages are listed by {"D3 Datacast's preseason efficiency rank" if sport == "mbb" else "The D3 Stat Lab's preseason rank"}. {"The NCAA Power Index (NPI) rank is last season's final rank until this season's games count. " if npi(sport).get("last_season") else "The NCAA Power Index (NPI) is the NCAA's ranking for selecting Division III tournament teams. "}{massey_note(sport)}The official standings are on {link("https://miaa.org/standings.aspx?path=" + ("mbball" if sport == "mbb" else "wbball"), "miaa.org")}.</p>
+<p class="small">Teams with the same MIAA and overall winning percentages are ordered by {"D3 Datacast's preseason efficiency rank" if sport == "mbb" else "The D3 Stat Lab's preseason rank"}. {"The NCAA Power Index (NPI) rank is last season's final rank until this season's games count. " if npi(sport).get("last_season") else "The NCAA uses the NCAA Power Index (NPI) to select Division III tournament teams. "}{massey_note(sport)}</p>
 {standings_table(sport)}
 
 <h2 id="{sport}-teams">Teams</h2>
-<p class="small">Focus shows only that team in every section of the page.</p>
+<p class="small">Select Focus on a team card to hide the other teams in every section.</p>
 <div class="teams">
 {"".join(team_card(sport, s) for s in ordered(sport))}
 </div>
@@ -880,11 +888,11 @@ def sport_section(sport):
 {numbers_section(sport)}
 
 <h2 id="{sport}-players">Players to know</h2>
-<p class="small">Players who transferred or are not on the school's posted {esc(SEASON["season"])} roster are listed under the team.</p>
+<p class="small">Players who transferred, or who are not on the school's posted {esc(SEASON["season"])} roster, appear in a list under their team.</p>
 {players_section(sport)}
 
 <h2 id="{sport}-schedules">Schedules and results</h2>
-<p class="small">The All teams tab lists every game once. A conference game appears from the home team's side. Games before Friday, November 6 are exhibitions and do not count in the records. Opponent ranks come from the {esc(poll_label.split(",")[0])}.</p>
+<p class="small">In All teams, a conference game appears once, as the home team's game. Games before Friday, November 6 are exhibitions and do not count in the records. Opponent ranks come from the {esc(poll_label.split(",")[0])}.</p>
 {npi_note(sport)}{schedules(sport)}
 </section>'''
 
@@ -898,6 +906,8 @@ def tournament_section():
     tickets = link("https://www.miaa.org/landing/tickets", "MIAA tickets page")
     tc_m = link("https://miaa.org/tournaments/?id=27", "2026 men's tournament page")
     tc_w = link("https://miaa.org/tournaments/?id=28", "2026 women's tournament page")
+    tc_m_short = link("https://miaa.org/tournaments/?id=27", "men")
+    tc_w_short = link("https://miaa.org/tournaments/?id=28", "women")
     olivet26 = link("https://www.olivetcomets.com/sports/mbkb/2025-26/26_MIAA_TOURNAMENT", "Olivet's 2026 men's tournament page")
     hope26 = link("https://athletics.hope.edu/news/2026/3/1/mens-basketball-storms-back-to-win-miaa-tournament-championship.aspx", "Hope's 2026 title game story")
     hope23 = link("https://athletics.hope.edu/story.aspx?filename=miaa-womens-basketball-tournament-semifinal-preview&file_date=2/24/2023", "Hope release, February 24, 2023")
@@ -912,38 +922,44 @@ def tournament_section():
 <h3>Format, from the 2025-26 tournaments</h3>
 <ul>
 <li>The top six teams in the MIAA standings qualify for the tournament. The top two seeds skip the first round. The higher seed hosts each first-round game.</li>
-<li>The #1 seed hosts the semifinals and the final, and keeps hosting the final after a semifinal loss. In 2026 Olivet, the men's #1 seed, lost its semifinal to Trine. Hope beat Trine in the final at Olivet the next night.</li>
+<li>The #1 seed hosts the semifinals and the final, and keeps hosting the final after a semifinal loss. In 2026, Olivet, the men's #1 seed, lost its semifinal to Trine. Hope beat Trine in the final at Olivet the next night.</li>
 <li>The first round is on Tuesday for the men and Wednesday for the women. The semifinals are on Friday. The finals are on Saturday.</li>
 <li>The regular-season champion is the team with the best MIAA won-loss record. The tournament champion gets the conference's automatic bid to the NCAA Division III Championship.</li>
 </ul>
-<p class="small">Sources: the MIAA's {det}, {champs}, {tc_m}, and {tc_w}. Also {olivet26} and {hope26}.</p>
+<p class="small">Sources:</p>
+<ul class="small">
+<li>The MIAA's {det} and {champs}</li>
+<li>The MIAA's 2026 tournament pages for {tc_m_short} and {tc_w_short}</li>
+<li>{olivet26}</li>
+<li>{hope26}</li>
+</ul>
 </article>
 <article class="rule">
 <h3>Projected 2027 dates</h3>
-<p>The schedules on this page end on Saturday, February 20 and Sunday, February 21, 2027. If the MIAA keeps the 2026 pattern, the tournaments fall on these days. None of these dates is official.</p>
+<p>The schedules on this page end on Saturday, February 20 and Sunday, February 21, 2027. If the MIAA keeps its 2026 weekdays, the tournaments fall on the dates below. None of these dates is official.</p>
 <ul>
 <li>Men: the first round is on Tuesday, February 23, the semifinals are on Friday, February 26, and the final is on Saturday, February 27, 2027.</li>
-<li>Women: the first round is on Wednesday, February 24. The semifinals and the final are on the same days as the men's.</li>
+<li>Women: the first round is on Wednesday, February 24. The semifinals are on Friday, February 26, and the final is on Saturday, February 27.</li>
 </ul>
-<p class="small">The {tc_m} and {tc_w} have the scores, box scores, and recaps. The 2027 pages will probably appear in the last week of the regular season. Tickets go through the {tickets}.</p>
+<p class="small">The {tc_m} and {tc_w} have the scores, box scores, and recaps. The 2027 pages will probably appear in the last week of the regular season. Buy tickets on the {tickets}.</p>
 </article>
 </div>
 
 <h2 id="tiebreakers">Tiebreakers</h2>
-<p><b>The MIAA does not publish its basketball tiebreaker rules.</b> As of October 3, 2026, miaa.org has no handbook, bylaws, sport regulations, or tiebreaker procedure for men's or women's basketball. The conference's {det} says that the champion is the team with the best MIAA won-loss record. It says that the tournament champion gets the NCAA bid. It does not say how the MIAA orders teams with the same record.</p>
-<p>These rules decide seeds, first-round byes, home games, and in a tie for first place the regular-season title. They affect every team, player, and fan in the conference, and the conference should post them where anyone can read them.</p>
-<p>Peer Division III leagues do. The College Conference of Illinois and Wisconsin (CCIW), for example, posts its {cciw} on its public site.</p>
+<p><b>The MIAA does not publish its basketball tiebreaker rules.</b> As of October 3, 2026, miaa.org has no handbook, bylaws, sport regulations, or tiebreaker procedure for men's or women's basketball. The conference's {det} does not say how the MIAA orders teams with the same record.</p>
+<p>The MIAA uses these rules to set seeds, first-round byes, and home games. In a tie for first place, it also uses them to award the regular-season title. The conference should post them where anyone can read them.</p>
+<p>Other Division III conferences publish theirs. For example, the College Conference of Illinois and Wisconsin (CCIW) posts its {cciw} on its public site.</p>
 <article class="rule">
 <h3>Evidence for each tiebreaker</h3>
-<p>This order is an inference from the three ties below and the fan posts.</p>
+<p>The order below comes from the three verified ties and the fan posts.</p>
 <ol>
-<li><b>Head-to-head record among the tied teams.</b> Every source lists this first. In all three verified ties the teams split, so it decided nothing.</li>
-<li><b>Record against the other teams, one at a time, from the top of the standings down.</b> Confirmed by the 2024 men's race. Trine and Calvin split, Trine went 2-0 against third-place Hope, and Calvin went 1-1. Trine got the #1 seed even though Calvin had the better second-half record, 6-1 to 5-2. So this step comes before the second-half step.</li>
-<li><b>Road record in conference games.</b> Fan-posted only. In all three verified ties the road records were equal, so no case confirms this step or its place in the order.</li>
-<li><b>Record in the second half of the double round robin.</b> Confirmed by the 2023 and 2024 women's races. Both school releases name it. In both cases the teams split head to head, had identical records against every other team, and had identical road records. That fits a step that sits after the first three.</li>
-<li><b>Coin flip.</b> One fan post names it. No case confirms it.</li>
+<li><b>Head-to-head record among the tied teams.</b> Every source lists this step first. The teams split their two games in all three verified ties, so this step broke none of them.</li>
+<li><b>Record against the other teams, one at a time, from the top of the standings down.</b> The 2023-24 men's race confirms this step. Trine and Calvin split, Trine went 2-0 against third-place Hope, and Calvin went 1-1. Trine got the #1 seed even though Calvin had the better second-half record, 6-1 to 5-2. So this step comes before the second-half step.</li>
+<li><b>Road record in conference games.</b> Only fan posts name this step. In all three verified ties the road records were equal, so none of the ties shows this step or its place in the order.</li>
+<li><b>Record in the second half of the double round robin.</b> The 2022-23 and 2023-24 women's races confirm this step. Both school releases name it. In both cases the teams split head to head, had identical records against every other team, and had identical road records. So this step comes after the first three.</li>
+<li><b>Coin flip.</b> One fan post names it. None of the three verified ties reached this step.</li>
 </ol>
-<p class="small">The evidence does not show how the MIAA breaks a three-team tie. One fan post says the conference once worked up from the bottom of the standings. The evidence also does not show whether the second-half step counts the last half of the schedule or the second meeting with each opponent. The two readings matched in every case here.</p>
+<p class="small">The evidence does not show how the MIAA breaks a three-team tie. One fan post says the conference once worked up from the bottom of the standings. The evidence also does not show whether the second-half step counts the last half of the schedule or the second meeting with each opponent.</p>
 <details class="poll"><summary>The three verified ties</summary>
 <div class="tablewrap"><table>
 <thead><tr><th>Tie</th><th>Head to head</th><th>Vs. the next team down</th><th>Road</th><th>Second half</th><th>Result</th></tr></thead>
@@ -952,29 +968,27 @@ def tournament_section():
 <tr><td class="lead">Women 2023-24, Calvin and Trine, 12-4</td><td>1-1</td><td>Both 0-2 vs. Hope, both 1-1 vs. Albion, both 2-0 vs. everyone else</td><td>6-2 each</td><td>Calvin 6-2, Trine 5-3</td><td>Calvin #2 seed</td></tr>
 <tr><td class="lead">Men 2023-24, Trine and Calvin, 12-2</td><td>1-1</td><td>Trine 2-0 vs. Hope, Calvin 1-1 vs. Hope</td><td>6-1 each</td><td>Trine 5-2, Calvin 6-1</td><td>Trine #1 seed</td></tr>
 </tbody></table></div>
-<p class="small">Second half means each team's last eight (women) or seven (men) conference games, which were the second meetings with each opponent in each case.</p>
+<p class="small">In the three verified ties, the second half was each team's last eight (women) or seven (men) conference games. Those were also its second games against each opponent.</p>
 </details>
 </article>
-<div class="rulegrid">
 <article class="rule">
 <h3>Tiebreakers in school releases</h3>
 <ul>
-<li>Men, 2024: Trine took the #1 seed over co-champion Calvin. Trine swept third-place Hope and Calvin split with Hope. That is head-to-head results against the next team down the standings. Source: {calvin24m}.</li>
-<li>Women, 2024: Calvin took the #2 seed over Trine "on a tiebreaker edge based on a superior second half record." Source: {calvin24w}.</li>
-<li>Women, 2023: Hope took the #1 seed over co-champion Trine "after winning a second-half league record tiebreaker." Source: {hope23}.</li>
+<li>Men, 2023-24: Trine took the #1 seed over co-champion Calvin. The tiebreaker was the record against the next team down the standings, Hope. Source: {calvin24m}.</li>
+<li>Women, 2023-24: Calvin took the #2 seed over Trine "on a tiebreaker edge based on a superior second half record." Source: {calvin24w}.</li>
+<li>Women, 2022-23: Hope took the #1 seed over co-champion Trine "after winning a second-half league record tiebreaker." Source: {hope23}.</li>
 </ul>
 </article>
 <article class="rule">
 <h3>Fan posts on d3boards.com</h3>
-<p class="small">The posters disagree with each other on the order of the steps. None of it is official.</p>
+<p class="small">The posters disagree with each other on the order of the steps. None of these posts is official.</p>
 <ul>
-<li><b>HOPEful</b>, quoted by deiscanton, d3boards.com, January 28, 2022. The MIAA order is head to head, then results against the other teams in descending order of the standings, then record in road league games.</li>
-<li><b>deiscanton</b>, d3boards.com, January 28, 2022. The post says the fourth MIAA step "apparently is best record/winning pct in the second half of the double round robin." The fifth is a coin flip. The same post says that the conference does not publish the list on its website.</li>
+<li><b>HOPEful</b>, quoted by deiscanton, d3boards.com, January 28, 2022. The post gives this MIAA order. First is head to head. Next is the record against the other teams from the top of the standings down. Last is the road record in league games.</li>
+<li><b>deiscanton</b>, d3boards.com, January 28, 2022. The post says the fourth MIAA step "apparently is best record/winning pct in the second half of the double round robin." It names a coin flip as the fifth step. The same post says that the conference does not publish the list on its website.</li>
 <li><b>Flying Dutch Fan</b>, quoted in the same thread, d3boards.com, January 28, 2022. "The rules are clear - look at records the 2nd time through the double round robin."</li>
 <li><b>sac</b>, d3boards.com, February 18, 2023. After a head-to-head split, the next step "should be go down the standings." The post says the MIAA broke the previous year's three-way tie by going through the standings from the bottom up instead.</li>
 </ul>
 </article>
-</div>
 </section>'''
 
 
@@ -1006,9 +1020,9 @@ h3{font-size:var(--fs-h3);line-height:1.2;margin:var(--s5) 0 var(--s3);display:f
 button,input,select,textarea{font:inherit}button{cursor:pointer}
 .disclaimer{margin:0 0 var(--s4);padding:var(--s2) var(--s3);border:1px solid var(--line);border-radius:var(--r2);font-size:var(--fs-md);color:var(--muted)}
 .controls{display:flex;gap:var(--s4);align-items:flex-start;flex-wrap:wrap}.ctl{display:flex;flex-direction:column;gap:var(--s1)}
-.seg{display:inline-flex;align-items:stretch;height:var(--ctl);border:1px solid var(--ctl-line);border-radius:999px;overflow:hidden;background:var(--surface)}
+.seg{display:inline-flex;flex-wrap:wrap;max-width:100%;align-items:stretch;min-height:var(--ctl);border:1px solid var(--ctl-line);border-radius:calc(var(--ctl) / 2);overflow:hidden;background:var(--surface)}
 .seglabel{font-size:var(--fs-caption);letter-spacing:.027em;font-weight:500;color:var(--muted);padding-left:2px;line-height:1.4}
-.seg button{border:0;background:transparent;color:var(--muted);padding:0 var(--s4);font:inherit;font-size:var(--fs-body);cursor:pointer;min-width:44px}.seg button+button{border-left:1px solid var(--ctl-line)}.seg button.active{background:var(--accent);color:#fff;font-weight:600}.seg button.active::before{content:"\2713\00a0"}:root[data-theme="dark"] .seg button.active{color:#15181d}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .seg button.active{color:#15181d}}
+.seg button{border:0;background:transparent;color:var(--muted);padding:0 var(--s4);font:inherit;font-size:var(--fs-body);cursor:pointer;min-width:44px;flex:1 0 auto}.seg button+button{border-left:1px solid var(--ctl-line)}.seg button.active{background:var(--accent);color:#fff;font-weight:600}.seg button.active::before{content:"\2713\00a0"}.seg button::after{content:"\2713\00a0" attr(data-label)}.seg button::after,.lbl::after{display:block;height:0;overflow:hidden;visibility:hidden;font-weight:600}.lbl::after{content:attr(data-label)}.lbl{display:inline-flex;flex-direction:column}:root[data-theme="dark"] .seg button.active{color:#15181d}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .seg button.active{color:#15181d}}
 .sp.active{background:var(--ink)!important;color:var(--bg)!important}
 .livepill{display:none;align-items:center;gap:var(--s2);margin-top:var(--s3);font-size:var(--fs-sm);font-weight:600;color:var(--live)}.livepill i{width:8px;height:8px;border-radius:50%;background:var(--live);animation:pulse 1.4s infinite}body.has-live .livepill{display:inline-flex}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
@@ -1016,7 +1030,7 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}
 .filterbar{position:sticky;top:0;z-index:5;background:var(--bg);margin-top:var(--s5);padding:var(--s3) 0;box-shadow:0 1px 0 var(--line);display:flex;flex-wrap:wrap;gap:var(--s3) var(--s4);align-items:flex-end}
 .search{display:flex;flex-direction:column;gap:var(--s1)}.search input{font:inherit;height:var(--ctl);padding:0 var(--s3);border:1px solid var(--ctl-line);border-radius:var(--r2);background:var(--surface);color:var(--ink);min-width:260px}
 .pills{display:flex;flex-wrap:wrap;gap:var(--s2);align-items:center;min-height:var(--ctl)}
-.pill{display:inline-flex;align-items:center;gap:var(--s2);height:var(--pill);border:1px solid var(--ctl-line);background:var(--surface);color:var(--ink);border-radius:999px;padding:0 var(--s3) 0 var(--s2);font-size:var(--fs-body)}.pill img{width:18px;height:18px;object-fit:contain}.pill.active{background:var(--team,var(--ink));color:var(--on-team);border-color:transparent;font-weight:600}.pill[data-team=""]{padding-left:var(--s3)}
+.pill{display:inline-flex;align-items:center;gap:var(--s2);min-height:var(--pill);border:1px solid var(--ctl-line);background:var(--surface);color:var(--ink);border-radius:999px;padding:var(--s1) var(--s3) var(--s1) var(--s2);font-size:var(--fs-body)}.pill img{width:18px;height:18px;object-fit:contain}.pill.active{background:var(--team,var(--ink));color:var(--on-team);border-color:transparent;font-weight:600}.pill[data-team=""]{padding-left:var(--s3)}
 .filtered [data-teams]:not([data-keep]):not(.on-team){display:none}.filtered [data-keep][data-teams]:not(.on-team){color:var(--muted)}.filtered [data-keep][data-teams]:not(.on-team) img{opacity:.45}.filtered tr.on-team td{background:color-mix(in srgb,var(--accent) 10%,transparent)}
 .games,.teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--card-min),1fr));gap:var(--s4)}
 .game,.team{background:var(--surface);border:1px solid transparent;border-radius:var(--r3);box-shadow:0 0 0 1px var(--edge),var(--lift);overflow:hidden;display:flex;flex-direction:column}
@@ -1033,18 +1047,19 @@ dl{display:grid;grid-template-columns:max-content 1fr;gap:var(--s1) var(--s3);ma
 .chip{display:inline-block;background:var(--chip);border-radius:var(--r1);padding:1px 7px;font-size:var(--fs-sm);margin:1px var(--s1) 1px 0;white-space:nowrap}.chip.conf{background:var(--accent);color:#fff;font-size:var(--fs-caption);font-weight:600;letter-spacing:.03em;vertical-align:1px;padding:0 6px}:root[data-theme="dark"] .chip.conf{color:#15181d}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip.conf{color:#15181d}}.chip.exh{font-size:var(--fs-xs);vertical-align:1px;padding:0 6px;color:var(--muted)}.chips:empty{display:none}.chips{margin:0}
 .count{color:var(--muted);font-size:var(--fs-md)}
 .record{display:flex;align-items:baseline;gap:var(--s3);flex-wrap:wrap}.big{font-size:var(--fs-big);font-weight:600;line-height:1;color:var(--team)}.standing{color:var(--muted)}
-.badges{display:flex;flex-wrap:wrap;gap:var(--s2);margin:0}.badge{font-size:var(--fs-sm);border:1px solid var(--line);border-radius:var(--r1);padding:2px 7px;background:var(--surface2)}.badge b{color:var(--team)}a.badge{color:inherit;text-decoration:none}a.badge:hover{border-color:var(--team)}.badge.rv,.badge.nr{color:var(--muted)}.badge .src{font-size:var(--fs-xs);color:var(--muted);margin-left:3px}
+.badges{display:flex;flex-wrap:wrap;gap:var(--s2);margin:0}.badge{font-size:var(--fs-sm);border:1px solid var(--line);border-radius:var(--r1);padding:2px 7px;background:var(--surface2)}.badge b{color:var(--team)}a.badge{color:inherit;text-decoration:none;border-color:var(--ctl-line)}a.badge:hover{border-color:var(--team)}.badge.rv,.badge.nr{color:var(--muted)}.badge .src{font-size:var(--fs-xs);color:var(--muted);margin-left:3px}
 .sitelink{font-size:var(--fs-sm);font-weight:600;border:1px solid var(--team);border-radius:999px;padding:3px var(--s3);text-decoration:none;color:var(--team);white-space:nowrap;margin-left:auto}.sitelink:hover{background:var(--team);color:var(--on-team)}
 .rk{font-size:var(--fs-caption);letter-spacing:.027em;color:var(--muted);font-weight:600}
-.links{font-size:var(--fs-md);margin:0;line-height:1.7}
+.links{font-size:var(--fs-md);margin:0;padding:0;list-style:none;line-height:1.7;display:flex;flex-wrap:wrap}.links li:not(:last-child)::after{content:"\00a0\00b7\00a0"}
+.rvlist{margin:var(--s1) 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;color:var(--muted)}.rvlist li{white-space:nowrap}.rvlist li:not(:last-child)::after{content:",\00a0"}
 .tablewrap{width:fit-content;max-width:100%;overflow-x:auto;border:1px solid transparent;border-radius:var(--r2);background:var(--surface);box-shadow:0 0 0 1px var(--edge),var(--lift)}
 table{border-collapse:collapse;width:auto;font-size:var(--fs-body)}th,td{padding:var(--s2) var(--s3);border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}th{background:var(--surface2);font-weight:600;font-size:var(--fs-caption);letter-spacing:.027em;color:var(--muted)}th.num,td.num{text-align:right}
-tbody tr:last-child td{border-bottom:0}td img,dd img,.badge img{height:20px;width:20px;object-fit:contain;vertical-align:-4px;margin-right:var(--s1)}
-tr.w td.res{color:var(--pos);font-weight:600}tr.l td.res{color:var(--neg);font-weight:600}tr.live td.res{color:var(--live);font-weight:600}td.loc{white-space:normal;min-width:160px;color:var(--muted);font-size:var(--fs-sm)}td.next{white-space:normal;min-width:220px}td.lk{font-size:var(--fs-sm)}
+tbody tr:last-child td{border-bottom:0}td img,dd img,.badge img{height:20px;width:20px;max-width:none;object-fit:contain;vertical-align:-4px;margin-right:var(--s1)}
+tr.w td.res{color:var(--pos);font-weight:600}tr.l td.res{color:var(--neg);font-weight:600}tr.live td.res{color:var(--live);font-weight:600}td.loc{white-space:normal;min-width:160px;color:var(--muted);font-size:var(--fs-sm)}td.next{white-space:normal;min-width:220px}td.next time{white-space:nowrap}td.lk{font-size:var(--fs-sm)}
 td.npi{font-weight:600}td.npi.yes{color:var(--pos)}td.npi.no{color:var(--muted)}td.npi.tbd{color:var(--muted)}td.npi .why{display:block;font-weight:400;font-size:var(--fs-xs);color:var(--muted);white-space:normal;min-width:110px}
 .chip.npi.yes{color:var(--pos)}.chip.npi.no{color:var(--muted)}
 table.poll tr.miaa td{font-weight:600}
-.tabs{display:flex;flex-wrap:wrap;gap:var(--s2);margin-bottom:var(--s3)}.tab{height:var(--pill);border:1px solid var(--ctl-line);background:var(--surface);color:var(--ink);border-radius:999px;padding:0 var(--s4);font-size:var(--fs-base)}.tab.active{background:var(--team,var(--ink));color:var(--on-team);border-color:transparent;font-weight:600}
+.tabs{display:flex;flex-wrap:wrap;gap:var(--s2);margin-bottom:var(--s3)}.tab{min-height:var(--pill);border:1px solid var(--ctl-line);background:var(--surface);color:var(--ink);border-radius:999px;padding:var(--s1) var(--s4);font-size:var(--fs-base)}.tab.active{background:var(--team,var(--ink));color:var(--on-team);border-color:transparent;font-weight:600}
 .teamplayers{margin-bottom:var(--s5)}.teamplayers h3{margin-top:0}.players{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:var(--s3)}
 .player{display:flex;gap:var(--s3);align-items:center;min-width:0;background:var(--surface);border:1px solid transparent;border-radius:var(--r2);box-shadow:0 0 0 1px var(--edge),var(--lift);padding:var(--s3)}.player .label{display:block;font-size:var(--fs-xs);color:var(--team);font-weight:600}
 .face{width:48px;height:48px;border-radius:50%;object-fit:cover;background:var(--surface2);flex:none}.initials{display:inline-flex;align-items:center;justify-content:center;font-weight:600;font-size:var(--fs-base)}
@@ -1384,7 +1399,7 @@ function cellKey(td){if(!td)return '';const t=td.querySelector('time[datetime]')
 document.querySelectorAll('table').forEach(t=>{
   const head=t.tHead,body=t.tBodies[0];if(!head||!body||body.rows.length<2)return;
   const ths=[...head.rows[head.rows.length-1].cells];
-  ths.forEach((th,i)=>{th.setAttribute('aria-sort','none');th.setAttribute('role','button');th.tabIndex=0;
+  ths.forEach((th,i)=>{th.setAttribute('aria-sort','none');th.tabIndex=0;
     const go=()=>{const dir=th.getAttribute('aria-sort')==='ascending'?'descending':'ascending';ths.forEach(h=>h.setAttribute('aria-sort','none'));th.setAttribute('aria-sort',dir);
       const rows=[...body.rows];rows.sort((a,b)=>{const x=cellKey(a.cells[i]),y=cellKey(b.cells[i]);const r=typeof x==='number'&&typeof y==='number'?x-y:typeof x==='number'?-1:typeof y==='number'?1:String(x).localeCompare(String(y));return dir==='ascending'?r:-r;});
       rows.forEach(r=>body.appendChild(r));};
@@ -1406,8 +1421,8 @@ def main():
 <meta name="theme-color" content="#f4f3ef" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#15181d" media="(prefers-color-scheme: dark)">
 <title>{esc(SITE_NAME)}</title>
-<meta name="ste-allow" content="ET,PM,AM,MI,IN,OH,FL,WI,WA,MTI,TBA,D3,NCAA,II,III,SUNY,WPI,RPI,TCNJ,second half">
-<meta name="description" content="MIAA Division III basketball, men's and women's, on one page: schedules, live scores, records, standings, D3hoops.com poll, NPI rank, rosters, stats, and where to watch.">
+<meta name="ste-allow" content="{STE_ALLOW}">
+<meta name="description" content="MIAA Division III men's and women's basketball: schedules, live scores, records, standings, D3hoops.com poll, NPI rank, rosters, stats, and where to watch.">
 <link rel="icon" href="assets/miaa.png"><link rel="apple-touch-icon" href="assets/miaa.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
@@ -1416,7 +1431,7 @@ def main():
 <style>{css}</style></head><body><main>
 <p class="disclaimer">This site is not affiliated with the Michigan Intercollegiate Athletic Association (MIAA).</p>
 <div class="top"><div><h1>{esc(SITE_NAME)}</h1>
-<span class="livepill"><i></i>Games in progress</span></div><div class="controls"><div class="ctl"><span class="seglabel" id="lbl-sport">Sport</span><div class="seg" role="group" aria-labelledby="lbl-sport"><button type="button" class="sp" data-sport="mbb">Men</button><button type="button" class="sp" data-sport="wbb">Women</button></div></div><div class="ctl"><span class="seglabel" id="lbl-times">Times</span><div class="seg" role="group" aria-labelledby="lbl-times"><button type="button" class="tz" data-tz="America/Detroit">Eastern</button><button type="button" class="tz" data-tz="America/Chicago">Central</button><button type="button" class="tz" data-tz="local">Device</button></div></div><div class="ctl"><span class="seglabel" id="lbl-theme">Theme</span><div class="seg" role="group" aria-labelledby="lbl-theme"><button type="button" class="th" data-theme="light">Light</button><button type="button" class="th" data-theme="dark">Dark</button></div></div></div></div>
+<span class="livepill"><i></i>Games in progress</span></div><div class="controls"><div class="ctl"><span class="seglabel" id="lbl-sport">Sport</span><div class="seg" role="group" aria-labelledby="lbl-sport"><button type="button" class="sp" data-sport="mbb" data-label="Men">Men</button><button type="button" class="sp" data-sport="wbb" data-label="Women">Women</button></div></div><div class="ctl"><span class="seglabel" id="lbl-times">Times</span><div class="seg" role="group" aria-labelledby="lbl-times"><button type="button" class="tz" data-tz="America/Detroit" data-label="Eastern">Eastern</button><button type="button" class="tz" data-tz="America/Chicago" data-label="Central">Central</button><button type="button" class="tz" data-tz="local" data-label="Device">Device</button></div></div><div class="ctl"><span class="seglabel" id="lbl-theme">Theme</span><div class="seg" role="group" aria-labelledby="lbl-theme"><button type="button" class="th" data-theme="light" data-label="Light">Light</button><button type="button" class="th" data-theme="dark" data-label="Dark">Dark</button></div></div></div></div>
 
 {sport_section("mbb")}
 {sport_section("wbb")}
@@ -1425,16 +1440,20 @@ def main():
 <section class="more">
 <h2>Number sources</h2>
 <p>Men's NPI, efficiency ratings, and projections: {link("https://d3datacast.com/", "D3 Datacast")}.</p>
-<p>Women's NPI, preseason rankings, and season simulations: {link("https://thed3statlab.com/", "The D3 Stat Lab")}, run by the person behind this page.</p>
+<p>Women's {link(npi("wbb").get("url") or "https://thed3statlab.com/npi.html", "NPI")}, {link(npi("wbb").get("preseason_url") or "https://thed3statlab.com/preseason_rankings.html", "preseason rankings")}, and {link(npi("wbb").get("sims_url") or "https://thed3statlab.com/season_simulations.html", "season simulations")}: {link("https://thed3statlab.com/", "The D3 Stat Lab")}, which we run.</p>
 <p>Polls: {link("https://www.d3hoops.com/top25/", "D3hoops.com")}.</p>
 <p>Schedules, results, rosters, statistics, and live stats: each school's athletics site.</p>
 <p>Official conference standings: {link("https://miaa.org/", "miaa.org")}.</p>
 </section>
-<footer>Updated {esc(fetched)} ET. This page is not affiliated with the MIAA, its member schools, D3hoops.com, D3 Datacast, or the NCAA. Logos belong to their schools.</footer>
+<footer>Updated {esc(fetched)} ET. The {esc(SITE_NAME)} is not affiliated with the MIAA, its member schools, D3hoops.com, D3 Datacast, or the NCAA. Logos belong to their schools.</footer>
 </main>
 <script>{JS}</script>
 </body></html>
 """
+    # Player surnames that the style linter reads as stock AI words ("Foster"). Each one is a name, so the page
+    # records a keep entry while the name is on it.
+    keeps = "".join(f"<!-- ste-keep: cliche {w} = Fixed name -->\n" for w in ("Foster",) if re.search(rf'class="pname">[^<]*\b{w}\b', page))
+    page = page.replace("<style>", keeps + "<style>", 1)
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(page)
     for name in sorted(UNMATCHED):

@@ -1,7 +1,6 @@
 # MIAA Hoops Dashboard
 
 <!-- ste-allow: MIAA, III, TBD -->
-<!-- ste-keep: synonym-rotation start launch = Two concepts -->
 
 This repository builds [www.themissingmiaahoopsdashboard.com](https://www.themissingmiaahoopsdashboard.com/), the 2026-27 dashboard for MIAA Division III men's and women's basketball.
 
