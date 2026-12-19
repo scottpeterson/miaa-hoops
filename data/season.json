@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T22:57:02-06:00",
+ "fetched_at": "2026-12-18T23:30:36-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -853,7 +853,7 @@
      "pa": 619,
      "record": "2-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-18T22:57:02-06:00"
+     "fetched": "2026-12-18T23:30:36-06:00"
     },
     "albion": {
      "games": [
@@ -1674,7 +1674,7 @@
      "pa": 708,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-18T22:57:02-06:00"
+     "fetched": "2026-12-18T23:30:36-06:00"
     },
     "alma": {
      "games": [
@@ -2536,7 +2536,7 @@
      "pa": 766,
      "record": "4-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-18T22:57:02-06:00"
+     "fetched": "2026-12-18T23:30:36-06:00"
     },
     "calvin": {
      "games": [
@@ -2793,7 +2793,16 @@
         "type": "sidearm",
         "url": "https://sidearmstats.com/calvinu/mbball/game.json"
        },
-       "line": null
+       "line": {
+        "favorite": "Calvin",
+        "by": 10.5,
+        "total": 120.5,
+        "away": "Ohio Wesleyan",
+        "home": "Calvin",
+        "away_score": 55,
+        "home_score": 65,
+        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
+       }
       },
       {
        "id": "calvin-mbb-9268",
@@ -3364,7 +3373,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-18T22:57:02-06:00"
+     "fetched": "2026-12-18T23:30:36-06:00"
     },
     "hope": {
      "games": [
@@ -3622,7 +3631,16 @@
         "type": "sidearm",
         "url": "https://sidearmstats.com/rosehulmanit/mbball/game.json"
        },
-       "line": null
+       "line": {
+        "favorite": "Hope",
+        "by": 5.5,
+        "total": 148.0,
+        "away": "Hope",
+        "home": "Rose-Hulman",
+        "away_score": 77,
+        "home_score": 71,
+        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
+       }
       },
       {
        "id": "hope-mbb-18648",
@@ -4218,7 +4236,7 @@
      "pa": 498,
      "record": "6-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-18T22:57:02-06:00"
+     "fetched": "2026-12-18T23:30:36-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4469,16 +4487,7 @@
         "recap": "https://hornets.kzoo.edu/news/2026/12/18/mens-basketball-beats-manchester-behind-record-7-steals-from-harrison.aspx"
        },
        "live_feed": null,
-       "line": {
-        "favorite": "Kalamazoo",
-        "by": 9.0,
-        "total": 153.0,
-        "away": "Kalamazoo",
-        "home": "Manchester",
-        "away_score": 81,
-        "home_score": 72,
-        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
-       }
+       "line": null
       },
       {
        "id": "kalamazoo-mbb-7122",
@@ -4506,7 +4515,16 @@
         "live_stats": "https://blufftonbeavers.com/sports/mbkb/2026-27/boxscores/20261219_93cp.xml"
        },
        "live_feed": null,
-       "line": null
+       "line": {
+        "favorite": "Kalamazoo",
+        "by": 4.0,
+        "total": 162.5,
+        "away": "Kalamazoo",
+        "home": "Bluffton",
+        "away_score": 83,
+        "home_score": 79,
+        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
+       }
       },
       {
        "id": "kalamazoo-mbb-7123",
@@ -5098,7 +5116,7 @@
      "pa": 593,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-18T22:57:02-06:00"
+     "fetched": "2026-12-18T23:30:36-06:00"
     },
     "olivet": {
      "games": [
@@ -5388,7 +5406,16 @@
         "type": "presto",
         "url": "https://data.prestolivestats.com/xml/ya5s58navki9037d/events/kkdywqpo772chsqp.xml"
        },
-       "line": null
+       "line": {
+        "favorite": "Olivet",
+        "by": 23.5,
+        "total": 129.5,
+        "away": "Olivet",
+        "home": "Buffalo State",
+        "away_score": 77,
+        "home_score": 53,
+        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
+       }
       },
       {
        "id": "olivet-mbb-x67mvty2dalhdo4l",
@@ -5978,7 +6005,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-18T22:57:02-06:00"
+     "fetched": "2026-12-18T23:30:36-06:00"
     },
     "trine": {
      "games": [
@@ -6809,7 +6836,7 @@
      "pa": 680,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-18T22:57:02-06:00"
+     "fetched": "2026-12-18T23:30:36-06:00"
     }
    },
    "poll": {
@@ -8410,7 +8437,7 @@
      "pa": 726,
      "record": "4-7",
      "conf_record": "1-2",
-     "fetched": "2026-12-18T22:57:02-06:00"
+     "fetched": "2026-12-18T23:30:36-06:00"
     },
     "albion": {
      "games": [
@@ -9210,7 +9237,7 @@
      "pa": 510,
      "record": "5-4",
      "conf_record": "1-2",
-     "fetched": "2026-12-18T22:57:02-06:00"
+     "fetched": "2026-12-18T23:30:36-06:00"
     },
     "alma": {
      "games": [
@@ -10039,7 +10066,7 @@
      "pa": 644,
      "record": "6-4",
      "conf_record": "1-1",
-     "fetched": "2026-12-18T22:57:02-06:00"
+     "fetched": "2026-12-18T23:30:36-06:00"
     },
     "calvin": {
      "games": [
@@ -10842,7 +10869,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-18T22:57:02-06:00"
+     "fetched": "2026-12-18T23:30:36-06:00"
     },
     "hope": {
      "games": [
@@ -11661,7 +11688,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-18T22:57:02-06:00"
+     "fetched": "2026-12-18T23:30:36-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12481,7 +12508,7 @@
      "pa": 636,
      "record": "1-8",
      "conf_record": "1-2",
-     "fetched": "2026-12-18T22:57:02-06:00"
+     "fetched": "2026-12-18T23:30:36-06:00"
     },
     "olivet": {
      "games": [
@@ -13310,7 +13337,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-18T22:57:02-06:00"
+     "fetched": "2026-12-18T23:30:36-06:00"
     },
     "saintmarys": {
      "games": [
@@ -14183,7 +14210,7 @@
      "pa": 505,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-18T22:57:02-06:00"
+     "fetched": "2026-12-18T23:30:36-06:00"
     },
     "trine": {
      "games": [
@@ -15002,7 +15029,7 @@
      "pa": 391,
      "record": "7-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-18T22:57:02-06:00"
+     "fetched": "2026-12-18T23:30:36-06:00"
     }
    },
    "poll": {
@@ -15802,10 +15829,7 @@
  },
  "errors": [
   "d3hoops mbb: poll table not found",
-  "d3hoops wbb: poll table not found",
-  "npi wbb: HTTPError: HTTP Error 503: Service Unavailable"
+  "d3hoops wbb: poll table not found"
  ],
- "stale": {
-  "wbb-npi": "2026-12-18T22:41:38-06:00"
- }
+ "stale": {}
 }
