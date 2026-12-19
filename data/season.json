@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T14:32:54-06:00",
+ "fetched_at": "2026-12-19T15:03:58-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -853,7 +853,7 @@
      "pa": 619,
      "record": "2-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T14:32:54-06:00"
+     "fetched": "2026-12-19T15:03:58-06:00"
     },
     "albion": {
      "games": [
@@ -1674,7 +1674,7 @@
      "pa": 708,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T14:32:54-06:00"
+     "fetched": "2026-12-19T15:03:58-06:00"
     },
     "alma": {
      "games": [
@@ -2536,7 +2536,7 @@
      "pa": 766,
      "record": "4-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T14:32:54-06:00"
+     "fetched": "2026-12-19T15:03:58-06:00"
     },
     "calvin": {
      "games": [
@@ -3373,7 +3373,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T14:32:54-06:00"
+     "fetched": "2026-12-19T15:03:58-06:00"
     },
     "hope": {
      "games": [
@@ -4236,7 +4236,7 @@
      "pa": 498,
      "record": "6-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T14:32:54-06:00"
+     "fetched": "2026-12-19T15:03:58-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4505,14 +4505,14 @@
        "conference": false,
        "location": "Bluffton, OH",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "L",
+       "pf": 60,
+       "pa": 82,
        "status": "",
        "links": {
-        "video": "https://www.youtube.com/@BlufftonUniversityAthletics",
-        "live_stats": "https://blufftonbeavers.com/sports/mbkb/2026-27/boxscores/20261219_93cp.xml"
+        "boxscore": "https://hornets.kzoo.edu/sports/mens-basketball/stats/2026-27/bluffton/boxscore/7122",
+        "recap": "https://hornets.kzoo.edu/news/2026/12/19/mens-basketball-falls-to-bluffton.aspx"
        },
        "live_feed": null,
        "line": {
@@ -5036,34 +5036,34 @@
        "label": "Points",
        "name": "Jordan Harrison",
        "jersey": "1",
-       "gp": "8",
-       "total": "138",
-       "avg": "17.3",
-       "line": "17.3 per game, 138 total",
+       "gp": "9",
+       "total": "148",
+       "avg": "16.4",
+       "line": "16.4 per game, 148 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Harrison__Jordan_CMoss261012-4B3A7429.png?width=200&quality=90"
       },
       {
        "label": "Points",
-       "name": "Dylan Gross",
-       "jersey": "2",
-       "gp": "7",
-       "total": "71",
-       "avg": "10.1",
-       "line": "10.1 per game, 71 total",
+       "name": "Marvin Moore",
+       "jersey": "0",
+       "gp": "9",
+       "total": "79",
+       "avg": "8.8",
+       "line": "8.8 per game, 79 total",
        "position": "G",
        "year": "First-year",
-       "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Gross__Dylan_CMoss261012-4B3A7413.png?width=200&quality=90"
+       "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Moore__Marvin_CMoss261012-4B3A7415.png?width=200&quality=90"
       },
       {
        "label": "Rebounds",
        "name": "Jordan Harrison",
        "jersey": "1",
-       "gp": "8",
-       "total": "33",
-       "avg": "4.1",
-       "line": "4.1 per game, 33 total",
+       "gp": "9",
+       "total": "36",
+       "avg": "4.0",
+       "line": "4.0 per game, 36 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Harrison__Jordan_CMoss261012-4B3A7429.png?width=200&quality=90"
@@ -5072,10 +5072,10 @@
        "label": "Assists",
        "name": "Jordan Harrison",
        "jersey": "1",
-       "gp": "8",
-       "total": "25",
-       "avg": "3.1",
-       "line": "3.1 per game, 25 total",
+       "gp": "9",
+       "total": "30",
+       "avg": "3.3",
+       "line": "3.3 per game, 30 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Harrison__Jordan_CMoss261012-4B3A7429.png?width=200&quality=90"
@@ -5084,39 +5084,39 @@
        "label": "Steals",
        "name": "Jordan Harrison",
        "jersey": "1",
-       "gp": "8",
+       "gp": "9",
        "total": "18",
-       "avg": "2.3",
-       "line": "2.3 per game, 18 total",
+       "avg": "2.0",
+       "line": "2.0 per game, 18 total",
        "position": "G",
        "year": "First-year",
        "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Harrison__Jordan_CMoss261012-4B3A7429.png?width=200&quality=90"
       },
       {
        "label": "Blocks",
-       "name": "Marvin Moore",
-       "jersey": "0",
+       "name": "Dawson Dunn",
+       "jersey": "5",
        "gp": "8",
        "total": "3",
        "avg": "0.4",
        "line": "0.4 per game, 3 total",
-       "position": "G",
-       "year": "First-year",
-       "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Moore__Marvin_CMoss261012-4B3A7415.png?width=200&quality=90"
+       "position": "F",
+       "year": "Junior",
+       "headshot": "https://hornets.kzoo.edu/images/2026/10/19/Dunn__Dawson_CMoss261012-4B3A7433.png?width=200&quality=90"
       }
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 8,
+     "played": 9,
      "wins": 5,
-     "losses": 3,
+     "losses": 4,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 627,
-     "pa": 593,
-     "record": "5-3",
+     "pf": 687,
+     "pa": 675,
+     "record": "5-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T14:32:54-06:00"
+     "fetched": "2026-12-19T15:03:58-06:00"
     },
     "olivet": {
      "games": [
@@ -6005,7 +6005,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T14:32:54-06:00"
+     "fetched": "2026-12-19T15:03:58-06:00"
     },
     "trine": {
      "games": [
@@ -6836,7 +6836,7 @@
      "pa": 680,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T14:32:54-06:00"
+     "fetched": "2026-12-19T15:03:58-06:00"
     }
    },
    "poll": {
@@ -8470,7 +8470,7 @@
      "pa": 726,
      "record": "4-7",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T14:32:54-06:00"
+     "fetched": "2026-12-19T15:03:58-06:00"
     },
     "albion": {
      "games": [
@@ -9302,7 +9302,7 @@
      "pa": 510,
      "record": "5-4",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T14:32:54-06:00"
+     "fetched": "2026-12-19T15:03:58-06:00"
     },
     "alma": {
      "games": [
@@ -10160,7 +10160,7 @@
      "pa": 692,
      "record": "7-4",
      "conf_record": "1-1",
-     "fetched": "2026-12-19T14:32:54-06:00"
+     "fetched": "2026-12-19T15:03:58-06:00"
     },
     "calvin": {
      "games": [
@@ -10988,7 +10988,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-19T14:32:54-06:00"
+     "fetched": "2026-12-19T15:03:58-06:00"
     },
     "hope": {
      "games": [
@@ -11832,7 +11832,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-19T14:32:54-06:00"
+     "fetched": "2026-12-19T15:03:58-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12110,7 +12110,8 @@
        "pa": 39,
        "status": "",
        "links": {
-        "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/manchester/boxscore/6949"
+        "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/manchester/boxscore/6949",
+        "recap": "https://hornets.kzoo.edu/news/2026/12/19/womens-basketball-defeats-manchester-67-39.aspx"
        },
        "live_feed": null,
        "line": {
@@ -12679,7 +12680,7 @@
      "pa": 675,
      "record": "2-8",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T14:32:54-06:00"
+     "fetched": "2026-12-19T15:03:58-06:00"
     },
     "olivet": {
      "games": [
@@ -13533,7 +13534,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-19T14:32:54-06:00"
+     "fetched": "2026-12-19T15:03:58-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13833,19 +13834,15 @@
        "conference": false,
        "location": "Richmond, IN",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "W",
+       "pf": 63,
+       "pa": 45,
        "status": "",
        "links": {
-        "video": "https://goearlham.com/sports/2022/4/20/live-video-homepage.aspx",
-        "live_stats": "https://goearlham.com/sidearmstats/wbball/summary"
+        "boxscore": "https://belles.saintmarys.edu/sports/womens-basketball/stats/2026-27/earlham/boxscore/2450"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/earlham/wbball/game.json"
-       },
+       "live_feed": null,
        "line": {
         "favorite": "Saint Mary's",
         "by": 4.0,
@@ -14360,10 +14357,10 @@
        "label": "Points",
        "name": "Ella Andree",
        "jersey": "21",
-       "gp": "8",
-       "total": "90",
-       "avg": "11.3",
-       "line": "11.3 per game, 90 total",
+       "gp": "9",
+       "total": "100",
+       "avg": "11.1",
+       "line": "11.1 per game, 100 total",
        "position": "Guard",
        "year": "Junior",
        "headshot": "https://belles.saintmarys.edu/images/2026/10/26/Andree_1866.png?width=200&quality=90"
@@ -14372,10 +14369,10 @@
        "label": "Points",
        "name": "Ella Notaro",
        "jersey": "11",
-       "gp": "8",
-       "total": "84",
-       "avg": "10.5",
-       "line": "10.5 per game, 84 total",
+       "gp": "9",
+       "total": "96",
+       "avg": "10.7",
+       "line": "10.7 per game, 96 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://belles.saintmarys.edu/images/2026/10/26/Notaro_1895.png?width=200&quality=90"
@@ -14384,10 +14381,10 @@
        "label": "Rebounds",
        "name": "Kate Passinault",
        "jersey": "5",
-       "gp": "8",
-       "total": "46",
-       "avg": "5.8",
-       "line": "5.8 per game, 46 total",
+       "gp": "9",
+       "total": "54",
+       "avg": "6.0",
+       "line": "6.0 per game, 54 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://belles.saintmarys.edu/images/2026/10/26/Passinault_1886.png?width=200&quality=90"
@@ -14396,10 +14393,10 @@
        "label": "Assists",
        "name": "Liv Fry",
        "jersey": "4",
-       "gp": "8",
-       "total": "23",
-       "avg": "2.9",
-       "line": "2.9 per game, 23 total",
+       "gp": "9",
+       "total": "28",
+       "avg": "3.1",
+       "line": "3.1 per game, 28 total",
        "position": "Guard",
        "year": "Sophomore",
        "headshot": "https://belles.saintmarys.edu/images/2026/10/26/Fry_1904.png?width=200&quality=90"
@@ -14408,10 +14405,10 @@
        "label": "Steals",
        "name": "Kate Passinault",
        "jersey": "5",
-       "gp": "8",
-       "total": "13",
-       "avg": "1.6",
-       "line": "1.6 per game, 13 total",
+       "gp": "9",
+       "total": "15",
+       "avg": "1.7",
+       "line": "1.7 per game, 15 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://belles.saintmarys.edu/images/2026/10/26/Passinault_1886.png?width=200&quality=90"
@@ -14420,10 +14417,10 @@
        "label": "Blocks",
        "name": "Kate Passinault",
        "jersey": "5",
-       "gp": "8",
+       "gp": "9",
        "total": "9",
-       "avg": "1.1",
-       "line": "1.1 per game, 9 total",
+       "avg": "1.0",
+       "line": "1.0 per game, 9 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://belles.saintmarys.edu/images/2026/10/26/Passinault_1886.png?width=200&quality=90"
@@ -14431,16 +14428,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 8,
-     "wins": 5,
+     "played": 9,
+     "wins": 6,
      "losses": 3,
      "conf_wins": 1,
      "conf_losses": 2,
-     "pf": 483,
-     "pa": 505,
-     "record": "5-3",
+     "pf": 546,
+     "pa": 550,
+     "record": "6-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T14:32:54-06:00"
+     "fetched": "2026-12-19T15:03:58-06:00"
     },
     "trine": {
      "games": [
@@ -15291,7 +15288,7 @@
      "pa": 391,
      "record": "7-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-19T14:32:54-06:00"
+     "fetched": "2026-12-19T15:03:58-06:00"
     }
    },
    "poll": {
@@ -15550,9 +15547,9 @@
     "count": 411,
     "teams": {
      "adrian": {
-      "rank": 265,
-      "npi": 46.03,
-      "rank_change": 10,
+      "rank": 253,
+      "npi": 46.328,
+      "rank_change": 22,
       "bid": "AL-74",
       "record": "4-5 qualifying",
       "preseason_rank": 248,
@@ -15562,9 +15559,9 @@
       "median_record": "8-17"
      },
      "albion": {
-      "rank": 191,
-      "npi": 49.043,
-      "rank_change": null,
+      "rank": 184,
+      "npi": 49.245,
+      "rank_change": 0,
       "bid": "AL-74",
       "record": "5-4 qualifying",
       "preseason_rank": 155,
@@ -15574,9 +15571,9 @@
       "median_record": "13-13"
      },
      "alma": {
-      "rank": 107,
-      "npi": 52.611,
-      "rank_change": 4,
+      "rank": 111,
+      "npi": 52.614,
+      "rank_change": 0,
       "bid": "AL-74",
       "record": "7-4 qualifying",
       "preseason_rank": 139,
@@ -15586,9 +15583,9 @@
       "median_record": "16-11"
      },
      "calvin": {
-      "rank": 87,
-      "npi": 53.572,
-      "rank_change": 3,
+      "rank": 81,
+      "npi": 53.845,
+      "rank_change": 9,
       "bid": "AL-74",
       "record": "6-4 qualifying",
       "preseason_rank": 36,
@@ -15598,9 +15595,9 @@
       "median_record": "16-11"
      },
      "hope": {
-      "rank": 6,
-      "npi": 61.107,
-      "rank_change": 0,
+      "rank": 5,
+      "npi": 61.321,
+      "rank_change": 1,
       "bid": "AQ",
       "record": "10-0 qualifying",
       "preseason_rank": 5,
@@ -15610,11 +15607,11 @@
       "median_record": "25-2"
      },
      "kalamazoo": {
-      "rank": 347,
-      "npi": 41.081,
-      "rank_change": 0,
+      "rank": 327,
+      "npi": 42.835,
+      "rank_change": 20,
       "bid": "AL-74",
-      "record": "1-4 qualifying",
+      "record": "2-4 qualifying",
       "preseason_rank": 253,
       "returning": "68.11%",
       "tourney_pct": "0.0%",
@@ -15623,7 +15620,7 @@
      },
      "olivet": {
       "rank": 384,
-      "npi": 36.824,
+      "npi": 37.063,
       "rank_change": 1,
       "bid": "AL-74",
       "record": "0-1 qualifying",
@@ -15634,11 +15631,11 @@
       "median_record": "0-25"
      },
      "saintmarys": {
-      "rank": 112,
-      "npi": 52.471,
-      "rank_change": null,
+      "rank": 105,
+      "npi": 52.789,
+      "rank_change": 4,
       "bid": "AL-74",
-      "record": "5-3 qualifying",
+      "record": "6-3 qualifying",
       "preseason_rank": 271,
       "returning": "78.08%",
       "tourney_pct": "0.0%",
@@ -15646,8 +15643,8 @@
       "median_record": "13-13"
      },
      "trine": {
-      "rank": 32,
-      "npi": 57.31,
+      "rank": 31,
+      "npi": 57.6,
       "rank_change": null,
       "bid": "AL-04",
       "record": "7-1 qualifying",
