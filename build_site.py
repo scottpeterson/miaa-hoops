@@ -353,6 +353,8 @@ def game_card(sport, school, g, twin, kind="pre"):
     status_class = "live" if live else "final" if final else "pre"
     score = f'{g["pf"] if g["pf"] is not None else 0}<span class="dash">-</span>{g["pa"] if g["pa"] is not None else 0}' if (live or final) else ""
     status = esc(g["status"]) if live else (f'Final · {g["result"]}' if final else "")
+    # A win and a loss differ in color as well as by letter, as in the schedule tables (Scott, 2026-12-19).
+    outcome = " " + (g.get("result") or "")[:1].lower() if final and (g.get("result") or "")[:1] in ("W", "L") else ""
     countdown = f'<span class="count" data-tip="{esc(parse(g["date"]).isoformat())}"></span>' if g["state"] == "pre" and not g.get("time_tbd") else ""
     situation = ""
     feed = g.get("live_feed") or {}
@@ -385,7 +387,7 @@ def game_card(sport, school, g, twin, kind="pre"):
     return f'''<article class="game {status_class}" data-game="{esc(g["id"])}"{twin_attr} data-teams="{esc(team_slugs)}" data-date="{esc(g["date"])}"{' data-tbd="1"' if g.get("time_tbd") else ""} data-home="{1 if g["home"] else 0}" data-us="{esc(school["name"] + " " + school.get("full_name", ""))}" data-them="{esc(opp["name"] + " " + (opp.get("short") or ""))}"{feed_attrs}{progress_attr} style="--team:var(--c-{school["slug"]})">
 <header><img src="{esc(school["logo"])}" alt=""><div><div class="who">{my_rk}{esc(school["name"])} <span class="muted">{esc(mascot(school, sport))}</span></div><div class="what">{"vs" if g["home"] or g.get("neutral") else "at"} {rk}{esc(display_name(opp["name"]) if not opp.get("slug") else BY_SLUG[opp["slug"]]["name"] + " " + mascot(BY_SLUG[opp["slug"]], sport))}</div></div>{opp_img}</header>
 <div class="body">
-<div class="scoreline" aria-live="polite"><span class="score">{score}</span><span class="status">{status}</span></div>
+<div class="scoreline" aria-live="polite"><span class="score">{score}</span><span class="status{outcome}">{status}</span></div>
 <div class="situation{" on" if situation else ""}" aria-live="polite">{situation}</div>
 <dl>
 <dt>Tipoff</dt><dd>{time_tag(g)} {countdown}</dd>
@@ -1008,8 +1010,8 @@ CSS = r"""
 :root{--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--r1:6px;--r2:10px;--r3:14px;--ctl:var(--control-h);--pill:32px;--card-min:300px;
 --fs-xs:var(--fs-caption);--fs-sm:var(--fs-small);--fs-md:var(--fs-small);--fs-base:var(--fs-body);--fs-big:var(--fs-h1);--fs-score:var(--fs-h1)}
 :root{color-scheme:light;--edge:rgba(37,39,59,.1);--bg:#f4f3ef;--surface:#ffffff;--surface2:#ecebe5;--line:#d8d5cb;--ink:#1e2229;--muted:#616873;--faint:#616873;--link:#1f4e79;--pos:#257049;--neg:#b03a37;--live:#bf2a33;--accent:#1f5fbf;--chip:#e9e7df;--on-team:#ffffff;--ctl-line:#7d838c;--lift:0 1px 2px rgba(30,34,41,.08),0 2px 6px rgba(30,34,41,.06);__LIGHT__}
-:root[data-theme="dark"]{color-scheme:dark;--edge:rgba(255,255,255,.1);--bg:#15181d;--surface:#1d2128;--surface2:#252a32;--line:#363c46;--ink:#e7e9ec;--muted:#a7adb7;--faint:#969da8;--link:#8ab8e6;--pos:#5fc08a;--neg:#e2807c;--accent:#7fb0ff;--chip:#2e343d;--on-team:#15181d;--ctl-line:#757c88;--lift:0 1px 2px rgba(0,0,0,.45),0 2px 6px rgba(0,0,0,.3);__DARK__}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--edge:rgba(255,255,255,.1);--bg:#15181d;--surface:#1d2128;--surface2:#252a32;--line:#363c46;--ink:#e7e9ec;--muted:#a7adb7;--faint:#969da8;--link:#8ab8e6;--pos:#5fc08a;--neg:#e2807c;--accent:#7fb0ff;--chip:#2e343d;--on-team:#15181d;--ctl-line:#757c88;--lift:0 1px 2px rgba(0,0,0,.45),0 2px 6px rgba(0,0,0,.3);__DARK__}}
+:root[data-theme="dark"]{color-scheme:dark;--edge:rgba(255,255,255,.1);--bg:#15181d;--surface:#1d2128;--surface2:#252a32;--line:#363c46;--ink:#e7e9ec;--muted:#a7adb7;--faint:#969da8;--link:#8ab8e6;--pos:#5fc08a;--neg:#e2807c;--live:#ff7b7b;--accent:#7fb0ff;--chip:#2e343d;--on-team:#15181d;--ctl-line:#757c88;--lift:0 1px 2px rgba(0,0,0,.45),0 2px 6px rgba(0,0,0,.3);__DARK__}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--edge:rgba(255,255,255,.1);--bg:#15181d;--surface:#1d2128;--surface2:#252a32;--line:#363c46;--ink:#e7e9ec;--muted:#a7adb7;--faint:#969da8;--link:#8ab8e6;--pos:#5fc08a;--neg:#e2807c;--live:#ff7b7b;--accent:#7fb0ff;--chip:#2e343d;--on-team:#15181d;--ctl-line:#757c88;--lift:0 1px 2px rgba(0,0,0,.45),0 2px 6px rgba(0,0,0,.3);__DARK__}}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs-body)/1.5 var(--font-sans)}
 code,kbd,samp,pre{font-family:var(--font-mono);font-weight:400}:not(pre)>code{font-size:.875em}
@@ -1045,7 +1047,7 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}
 .team header img{width:48px;height:48px;object-fit:contain;flex:none;background:rgba(255,255,255,.92);border-radius:var(--r2);padding:var(--s1)}
 .focus{margin-left:auto;flex:none;height:var(--pill);min-width:32px;font-size:var(--fs-caption);letter-spacing:.027em;font-weight:500;border:1px solid currentColor;border-radius:999px;padding:0 var(--s3);background:transparent;color:inherit;white-space:nowrap}
 .body{padding:var(--s3) var(--s4) var(--s4);display:flex;flex-direction:column;gap:var(--s2)}
-.scoreline{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s3)}.game.pre .scoreline{display:none}.score{font-size:var(--fs-score);font-weight:600;line-height:1}.dash{color:var(--faint);padding:0 .1em}.status{font-weight:600;color:var(--muted)}
+.scoreline{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s3)}.game.pre .scoreline{display:none}.score{font-size:var(--fs-score);font-weight:600;line-height:1}.dash{color:var(--faint);padding:0 .1em}.status{font-weight:600;color:var(--muted)}.game.final .status.w{color:var(--pos)}.game.final .status.l{color:var(--neg)}
 .game.live .status{color:var(--live)}.game.live .scoreline .status::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--live);margin-right:6px;animation:pulse 1.4s infinite}
 dl{display:grid;grid-template-columns:max-content 1fr;gap:var(--s1) var(--s3);margin:0;font-size:var(--fs-body)}dt{color:var(--muted)}dd{margin:0}
 .situation{display:none;padding:var(--s2) var(--s3);border-radius:var(--r2);background:var(--surface2);font-size:var(--fs-md);line-height:1.35}.situation.on{display:block}.situation .arrow{font-weight:600}.situation .arrow::before{content:"\25B6\00a0";color:var(--team)}.situation .bonus{color:var(--muted)}.situation .last{color:var(--muted);margin-top:var(--s1)}.situation .est{font-size:var(--fs-xs);color:var(--faint)}
@@ -1209,9 +1211,10 @@ function isHalftime(period,clockSec,clockText,regulation){return period===regula
 function setScore(el,home,away,status){
   const mine=el.dataset.home==='1'?home:away,other=el.dataset.home==='1'?away:home;
   el.querySelector('.score').innerHTML=mine+'<span class="dash">-</span>'+other;
-  el.querySelector('.status').textContent=status;
+  const st=el.querySelector('.status'),won=/^Final · W/.test(status),lost=/^Final · L/.test(status);
+  st.textContent=status;st.classList.toggle('w',won);st.classList.toggle('l',lost);
   [el.dataset.game,el.dataset.twin].filter(Boolean).forEach(id=>{
-    document.querySelectorAll('tr[data-game="'+id+'"]').forEach(tr=>{const h=tr.dataset.home==='1';tr.querySelector('td.res').textContent=(h?home:away)+'-'+(h?away:home)+', '+status;tr.classList.add('live');});
+    document.querySelectorAll('tr[data-game="'+id+'"]').forEach(tr=>{const h=tr.dataset.home==='1';tr.querySelector('td.res').textContent=(h?home:away)+'-'+(h?away:home)+', '+status;tr.classList.toggle('live',!won&&!lost);tr.classList.toggle('w',won);tr.classList.toggle('l',lost);});
   });
 }
 function showSituation(el,s){
