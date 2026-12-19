@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T12:28:28-06:00",
+ "fetched_at": "2026-12-19T12:59:49-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -853,7 +853,7 @@
      "pa": 619,
      "record": "2-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T12:28:28-06:00"
+     "fetched": "2026-12-19T12:59:49-06:00"
     },
     "albion": {
      "games": [
@@ -1674,7 +1674,7 @@
      "pa": 708,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T12:28:28-06:00"
+     "fetched": "2026-12-19T12:59:49-06:00"
     },
     "alma": {
      "games": [
@@ -2536,7 +2536,7 @@
      "pa": 766,
      "record": "4-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T12:28:28-06:00"
+     "fetched": "2026-12-19T12:59:49-06:00"
     },
     "calvin": {
      "games": [
@@ -3373,7 +3373,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T12:28:28-06:00"
+     "fetched": "2026-12-19T12:59:49-06:00"
     },
     "hope": {
      "games": [
@@ -4236,7 +4236,7 @@
      "pa": 498,
      "record": "6-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T12:28:28-06:00"
+     "fetched": "2026-12-19T12:59:49-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -5116,7 +5116,7 @@
      "pa": 593,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T12:28:28-06:00"
+     "fetched": "2026-12-19T12:59:49-06:00"
     },
     "olivet": {
      "games": [
@@ -6005,7 +6005,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T12:28:28-06:00"
+     "fetched": "2026-12-19T12:59:49-06:00"
     },
     "trine": {
      "games": [
@@ -6836,7 +6836,7 @@
      "pa": 680,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T12:28:28-06:00"
+     "fetched": "2026-12-19T12:59:49-06:00"
     }
    },
    "poll": {
@@ -8470,7 +8470,7 @@
      "pa": 726,
      "record": "4-7",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T12:28:28-06:00"
+     "fetched": "2026-12-19T12:59:49-06:00"
     },
     "albion": {
      "games": [
@@ -9302,7 +9302,7 @@
      "pa": 510,
      "record": "5-4",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T12:28:28-06:00"
+     "fetched": "2026-12-19T12:59:49-06:00"
     },
     "alma": {
      "games": [
@@ -9602,19 +9602,15 @@
        "conference": false,
        "location": "Springfield, Ohio, Pam Evans Smith Arena",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "W",
+       "pf": 87,
+       "pa": 48,
        "status": "",
        "links": {
-        "video": "https://www.tigersportsnetwork.com/",
-        "live_stats": "https://almascots.com/sidearmstats/wbball/summary"
+        "boxscore": "https://almascots.com/sports/womens-basketball/stats/2026-27/anderson-indiana-/boxscore/14517"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/alma/wbball/game.json"
-       },
+       "live_feed": null,
        "line": {
         "favorite": "Alma",
         "by": 14.5,
@@ -10083,10 +10079,10 @@
        "label": "Points",
        "name": "Kate Starkey",
        "jersey": "0",
-       "gp": "10",
-       "total": "138",
-       "avg": "13.8",
-       "line": "13.8 per game, 138 total",
+       "gp": "11",
+       "total": "143",
+       "avg": "13.0",
+       "line": "13.0 per game, 143 total",
        "position": "Guard",
        "year": "Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Starkey_Kate2026.jpg?width=200&quality=90"
@@ -10095,10 +10091,10 @@
        "label": "Points",
        "name": "Makayla Porter",
        "jersey": "21",
-       "gp": "10",
-       "total": "93",
-       "avg": "9.3",
-       "line": "9.3 per game, 93 total",
+       "gp": "11",
+       "total": "100",
+       "avg": "9.1",
+       "line": "9.1 per game, 100 total",
        "position": "Forward",
        "year": "Redshirt Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Porter_Makayla2026.jpg?width=200&quality=90"
@@ -10107,10 +10103,10 @@
        "label": "Rebounds",
        "name": "Makayla Porter",
        "jersey": "21",
-       "gp": "10",
-       "total": "45",
-       "avg": "4.5",
-       "line": "4.5 per game, 45 total",
+       "gp": "11",
+       "total": "48",
+       "avg": "4.4",
+       "line": "4.4 per game, 48 total",
        "position": "Forward",
        "year": "Redshirt Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Porter_Makayla2026.jpg?width=200&quality=90"
@@ -10119,10 +10115,10 @@
        "label": "Assists",
        "name": "Kate Starkey",
        "jersey": "0",
-       "gp": "10",
-       "total": "25",
-       "avg": "2.5",
-       "line": "2.5 per game, 25 total",
+       "gp": "11",
+       "total": "29",
+       "avg": "2.6",
+       "line": "2.6 per game, 29 total",
        "position": "Guard",
        "year": "Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Starkey_Kate2026.jpg?width=200&quality=90"
@@ -10131,10 +10127,10 @@
        "label": "Steals",
        "name": "Makayla Porter",
        "jersey": "21",
-       "gp": "10",
-       "total": "21",
+       "gp": "11",
+       "total": "23",
        "avg": "2.1",
-       "line": "2.1 per game, 21 total",
+       "line": "2.1 per game, 23 total",
        "position": "Forward",
        "year": "Redshirt Sophomore",
        "headshot": "https://almascots.com/images/2026/10/30/Porter_Makayla2026.jpg?width=200&quality=90"
@@ -10143,7 +10139,7 @@
        "label": "Blocks",
        "name": "Makayla Porter",
        "jersey": "21",
-       "gp": "10",
+       "gp": "11",
        "total": "2",
        "avg": "0.2",
        "line": "0.2 per game, 2 total",
@@ -10154,16 +10150,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 10,
-     "wins": 6,
+     "played": 11,
+     "wins": 7,
      "losses": 4,
      "conf_wins": 1,
      "conf_losses": 1,
-     "pf": 667,
-     "pa": 644,
-     "record": "6-4",
+     "pf": 754,
+     "pa": 692,
+     "record": "7-4",
      "conf_record": "1-1",
-     "fetched": "2026-12-19T12:28:28-06:00"
+     "fetched": "2026-12-19T12:59:49-06:00"
     },
     "calvin": {
      "games": [
@@ -10991,7 +10987,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-19T12:28:28-06:00"
+     "fetched": "2026-12-19T12:59:49-06:00"
     },
     "hope": {
      "games": [
@@ -11835,7 +11831,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-19T12:28:28-06:00"
+     "fetched": "2026-12-19T12:59:49-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12687,7 +12683,7 @@
      "pa": 636,
      "record": "1-8",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T12:28:28-06:00"
+     "fetched": "2026-12-19T12:59:49-06:00"
     },
     "olivet": {
      "games": [
@@ -13541,7 +13537,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-19T12:28:28-06:00"
+     "fetched": "2026-12-19T12:59:49-06:00"
     },
     "saintmarys": {
      "games": [
@@ -14448,7 +14444,7 @@
      "pa": 505,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T12:28:28-06:00"
+     "fetched": "2026-12-19T12:59:49-06:00"
     },
     "trine": {
      "games": [
@@ -15299,7 +15295,7 @@
      "pa": 391,
      "record": "7-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-19T12:28:28-06:00"
+     "fetched": "2026-12-19T12:59:49-06:00"
     }
    },
    "poll": {
