@@ -16,6 +16,7 @@ from collections import Counter
 import html
 import io
 import json
+import math
 import re
 import sys
 import time
@@ -1099,6 +1100,57 @@ def datacast_lines(teams, sport, prev_sport):
     return found
 
 
+TONIGHT_SLATE = "https://www.tonightind3wbb.com/slates/{day}.json"  # fetch only: the page credits The D3 Stat Lab
+STATLAB_LINES_URL = f"{STATLAB}/efficiency_margin.html"
+
+
+def statlab_lines(teams, prev_sport):
+    """Adds the Stat Lab's line and predicted score to each of today's women's games (Eastern date). Both come from
+    today's scoreboard slate: `pregame_margin` (home team's expected margin) and `pregame_score` ([home, away]), the
+    numbers of the Stat Lab's schedule report. The line rounds the margin to a half point, at least 0.5, as the
+    report does. The member's favorite is listed by the dashboard name ("Saint Mary's"), an opponent by its Stat Lab
+    name. A game matches when one slate team is the member's Stat Lab name and the other shares a word with
+    the opponent. A game against a team the model does not rate has no line. A game in progress keeps the line from
+    this script's previous run. Returns the number of games with a line.
+    """
+    today = now().astimezone(EASTERN).strftime("%Y-%m-%d")
+    try:
+        slate = get(TONIGHT_SLATE.format(day=today), as_json=True)
+    except urllib.error.HTTPError as exc:
+        if exc.code != 404:  # 404: no slate, so no D3 games today
+            raise
+        slate = {"games": []}
+    priced = [g for g in slate.get("games", []) if g.get("modeled") and g.get("pregame_score") and not g.get("division")]
+    previous = {g["id"]: g.get("line") for t in prev_sport.get("teams", {}).values() for g in t.get("games", [])}
+    by_slug = {s["slug"]: s for s in SCHOOLS}
+    found = 0
+    for slug, team in teams.items():
+        ours = by_slug[slug]["statlab_name"]
+        for g in team["games"]:
+            line = None
+            local_day = datetime.fromisoformat(g["date"].replace("Z", "+00:00")).astimezone(EASTERN).strftime("%Y-%m-%d")
+            if local_day == today:
+                them = name_words(g["opponent"]["name"])
+                for s in priced:
+                    home, away = s["home"], s["away"]
+                    if ours not in (home, away) or not them & name_words(away if ours == home else home):
+                        continue
+                    margin = s["pregame_margin"]
+                    hs, as_ = s["pregame_score"]
+                    fav_home = margin > 0
+                    favorite = home if fav_home else away
+                    line = {"favorite": by_slug[slug]["name"] if favorite == ours else favorite,
+                            "by": max(0.5, math.floor(abs(margin) * 2 + 0.5) / 2),
+                            "fav_score": hs if fav_home else as_, "dog_score": as_ if fav_home else hs,
+                            "source": "The D3 Stat Lab", "url": STATLAB_LINES_URL}
+                    break
+            if not line and g["state"] == "in":
+                line = previous.get(g["id"])
+            g["line"] = line
+            found += bool(line)
+    return found
+
+
 def as_int(value, default=0):
     """An int from a JSON cell that has a number, a numeric string, or a placeholder such as '#N/A'.
     Returns default for a placeholder."""
@@ -1299,6 +1351,11 @@ def main():
             datacast_lines(block["teams"], sport, prev_sport)
         except (urllib.error.URLError, TimeoutError, ValueError, StopIteration, IndexError) as exc:
             out["errors"].append(f"D3 Datacast lines {sport}: {type(exc).__name__}: {exc}")
+        if sport == "wbb":
+            try:
+                statlab_lines(block["teams"], prev_sport)
+            except (urllib.error.URLError, TimeoutError, ValueError, KeyError) as exc:
+                out["errors"].append(f"Stat Lab lines {sport}: {type(exc).__name__}: {exc}")
         try:
             block["poll"] = d3hoops_poll(sport, out["fetched_at"])
         except (urllib.error.URLError, TimeoutError, ValueError) as exc:

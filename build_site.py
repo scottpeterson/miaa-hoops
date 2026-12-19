@@ -397,13 +397,18 @@ def game_card(sport, school, g, twin, kind="pre"):
 
 
 def line_text(g):
-    """The Line row of a game card: "Hope by 16.5, total 131 (D3 Datacast)". Empty when the game has no line."""
+    """The Line row of a game card. Men: "Hope by 16.5, total 131 (D3 Datacast)". Women: "Hope by 6.5, 68-61
+    (The D3 Stat Lab)", the favorite's predicted score first. Empty when the game has no line."""
     line = g.get("line")
     if not line:
         return ""
     num = lambda v: f"{v:g}"
     side = f'{esc(line["favorite"])} by {num(line["by"])}' if line.get("favorite") else "Even"
-    return f'<dt>Line</dt><dd>{side}, total {num(line["total"])} ({link(line["url"], "D3 Datacast")})</dd>'
+    if "fav_score" in line:
+        detail = f'{line["fav_score"]}-{line["dog_score"]}'
+    else:
+        detail = f'total {num(line["total"])}'
+    return f'<dt>Line</dt><dd>{side}, {detail} ({link(line["url"], esc(line.get("source", "D3 Datacast")))})</dd>'
 
 
 def progress(status, sport):
