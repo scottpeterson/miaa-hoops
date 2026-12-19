@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T20:34:09-06:00",
+ "fetched_at": "2026-12-18T21:05:10-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -853,7 +853,7 @@
      "pa": 619,
      "record": "2-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-18T20:34:09-06:00"
+     "fetched": "2026-12-18T21:05:10-06:00"
     },
     "albion": {
      "games": [
@@ -1674,7 +1674,7 @@
      "pa": 708,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-18T20:34:09-06:00"
+     "fetched": "2026-12-18T21:05:10-06:00"
     },
     "alma": {
      "games": [
@@ -2536,7 +2536,7 @@
      "pa": 766,
      "record": "4-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-18T20:34:09-06:00"
+     "fetched": "2026-12-18T21:05:10-06:00"
     },
     "calvin": {
      "games": [
@@ -3364,7 +3364,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-18T20:34:09-06:00"
+     "fetched": "2026-12-18T21:05:10-06:00"
     },
     "hope": {
      "games": [
@@ -4218,7 +4218,7 @@
      "pa": 498,
      "record": "6-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-18T20:34:09-06:00"
+     "fetched": "2026-12-18T21:05:10-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -5098,7 +5098,7 @@
      "pa": 593,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-18T20:34:09-06:00"
+     "fetched": "2026-12-18T21:05:10-06:00"
     },
     "olivet": {
      "games": [
@@ -5978,7 +5978,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-18T20:34:09-06:00"
+     "fetched": "2026-12-18T21:05:10-06:00"
     },
     "trine": {
      "games": [
@@ -6809,7 +6809,7 @@
      "pa": 680,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-18T20:34:09-06:00"
+     "fetched": "2026-12-18T21:05:10-06:00"
     }
    },
    "poll": {
@@ -8410,7 +8410,7 @@
      "pa": 726,
      "record": "4-7",
      "conf_record": "1-2",
-     "fetched": "2026-12-18T20:34:09-06:00"
+     "fetched": "2026-12-18T21:05:10-06:00"
     },
     "albion": {
      "games": [
@@ -9210,7 +9210,7 @@
      "pa": 510,
      "record": "5-4",
      "conf_record": "1-2",
-     "fetched": "2026-12-18T20:34:09-06:00"
+     "fetched": "2026-12-18T21:05:10-06:00"
     },
     "alma": {
      "games": [
@@ -10039,7 +10039,7 @@
      "pa": 644,
      "record": "6-4",
      "conf_record": "1-1",
-     "fetched": "2026-12-18T20:34:09-06:00"
+     "fetched": "2026-12-18T21:05:10-06:00"
     },
     "calvin": {
      "games": [
@@ -10842,7 +10842,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-18T20:34:09-06:00"
+     "fetched": "2026-12-18T21:05:10-06:00"
     },
     "hope": {
      "games": [
@@ -11661,7 +11661,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-18T20:34:09-06:00"
+     "fetched": "2026-12-18T21:05:10-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12481,7 +12481,7 @@
      "pa": 636,
      "record": "1-8",
      "conf_record": "1-2",
-     "fetched": "2026-12-18T20:34:09-06:00"
+     "fetched": "2026-12-18T21:05:10-06:00"
     },
     "olivet": {
      "games": [
@@ -13310,7 +13310,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-18T20:34:09-06:00"
+     "fetched": "2026-12-18T21:05:10-06:00"
     },
     "saintmarys": {
      "games": [
@@ -14183,7 +14183,7 @@
      "pa": 505,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-18T20:34:09-06:00"
+     "fetched": "2026-12-18T21:05:10-06:00"
     },
     "trine": {
      "games": [
@@ -14392,19 +14392,15 @@
        "conference": false,
        "location": "Angola, IN, MTI Center",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "W",
+       "pf": 63,
+       "pa": 53,
        "status": "",
        "links": {
-        "video": "https://www.miaasportsnetwork.com/tuthunder/",
-        "live_stats": "https://trinethunder.com/sidearmstats/wbball/"
+        "boxscore": "https://trinethunder.com/sports/womens-basketball/stats/2026-27/ohio-wesleyan/boxscore/8678"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/trine/wbball/game.json"
-       }
+       "live_feed": null
       },
       {
        "id": "trine-wbb-8680",
@@ -14925,10 +14921,10 @@
        "label": "Points",
        "name": "Annika Southworth",
        "jersey": "2",
-       "gp": "7",
-       "total": "81",
-       "avg": "11.6",
-       "line": "11.6 per game, 81 total",
+       "gp": "8",
+       "total": "88",
+       "avg": "11.0",
+       "line": "11.0 per game, 88 total",
        "position": "G",
        "year": "Sophomore",
        "headshot": "https://trinethunder.com/images/2026/11/12/Southworth__Annika.jpg?width=200&quality=90"
@@ -14937,46 +14933,46 @@
        "label": "Points",
        "name": "Madison Wagner",
        "jersey": "5",
-       "gp": "7",
-       "total": "68",
-       "avg": "9.7",
-       "line": "9.7 per game, 68 total",
+       "gp": "8",
+       "total": "83",
+       "avg": "10.4",
+       "line": "10.4 per game, 83 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://trinethunder.com/images/2026/11/12/Wagner__Madison.jpg?width=200&quality=90"
       },
       {
        "label": "Rebounds",
-       "name": "Alivia Farnham",
-       "jersey": "11",
+       "name": "Hailey Cole",
+       "jersey": "44",
        "gp": "7",
-       "total": "27",
-       "avg": "3.9",
-       "line": "3.9 per game, 27 total",
-       "position": "G/F",
-       "year": "First-year",
-       "headshot": "https://trinethunder.com/images/2026/11/12/Farnham__Alivia.jpg?width=200&quality=90"
+       "total": "30",
+       "avg": "4.3",
+       "line": "4.3 per game, 30 total",
+       "position": "F",
+       "year": "Junior",
+       "headshot": "https://trinethunder.com/images/2026/11/12/Cole__Hailey.jpg?width=200&quality=90"
       },
       {
        "label": "Assists",
-       "name": "Callie Nichols",
-       "jersey": "3",
-       "gp": "7",
-       "total": "21",
+       "name": "Annika Southworth",
+       "jersey": "2",
+       "gp": "8",
+       "total": "24",
        "avg": "3.0",
-       "line": "3.0 per game, 21 total",
+       "line": "3.0 per game, 24 total",
        "position": "G",
        "year": "Sophomore",
-       "headshot": "https://trinethunder.com/images/2026/11/12/Nichols__Callie.jpg?width=200&quality=90"
+       "headshot": "https://trinethunder.com/images/2026/11/12/Southworth__Annika.jpg?width=200&quality=90"
       },
       {
        "label": "Steals",
        "name": "Zoe Willems",
        "jersey": "30",
-       "gp": "7",
+       "gp": "8",
        "total": "11",
-       "avg": "1.6",
-       "line": "1.6 per game, 11 total",
+       "avg": "1.4",
+       "line": "1.4 per game, 11 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://trinethunder.com/images/2026/11/12/Willems__Zoe.jpg?width=200&quality=90"
@@ -14985,10 +14981,10 @@
        "label": "Blocks",
        "name": "Madison Wagner",
        "jersey": "5",
-       "gp": "7",
+       "gp": "8",
        "total": "4",
-       "avg": "0.6",
-       "line": "0.6 per game, 4 total",
+       "avg": "0.5",
+       "line": "0.5 per game, 4 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://trinethunder.com/images/2026/11/12/Wagner__Madison.jpg?width=200&quality=90"
@@ -14996,16 +14992,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 7,
-     "wins": 6,
+     "played": 8,
+     "wins": 7,
      "losses": 1,
      "conf_wins": 2,
      "conf_losses": 0,
-     "pf": 492,
-     "pa": 338,
-     "record": "6-1",
+     "pf": 555,
+     "pa": 391,
+     "record": "7-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-18T20:34:09-06:00"
+     "fetched": "2026-12-18T21:05:10-06:00"
     }
    },
    "poll": {
@@ -15264,8 +15260,8 @@
     "count": 411,
     "teams": {
      "adrian": {
-      "rank": 272,
-      "npi": 45.709,
+      "rank": 275,
+      "npi": 45.67,
       "rank_change": null,
       "bid": "AL-78",
       "record": "4-5 qualifying",
@@ -15276,9 +15272,9 @@
       "median_record": "8-18"
      },
      "albion": {
-      "rank": 177,
-      "npi": 49.239,
-      "rank_change": 0,
+      "rank": 184,
+      "npi": 49.102,
+      "rank_change": null,
       "bid": "AL-78",
       "record": "5-4 qualifying",
       "preseason_rank": 155,
@@ -15288,8 +15284,8 @@
       "median_record": "13-13"
      },
      "alma": {
-      "rank": 112,
-      "npi": 52.47,
+      "rank": 111,
+      "npi": 52.407,
       "rank_change": null,
       "bid": "AL-78",
       "record": "6-4 qualifying",
@@ -15300,9 +15296,9 @@
       "median_record": "16-11"
      },
      "calvin": {
-      "rank": 87,
-      "npi": 53.613,
-      "rank_change": 0,
+      "rank": 90,
+      "npi": 53.574,
+      "rank_change": null,
       "bid": "AL-78",
       "record": "6-4 qualifying",
       "preseason_rank": 36,
@@ -15313,7 +15309,7 @@
      },
      "hope": {
       "rank": 6,
-      "npi": 60.994,
+      "npi": 61.019,
       "rank_change": 0,
       "bid": "AQ",
       "record": "10-0 qualifying",
@@ -15324,9 +15320,9 @@
       "median_record": "25-2"
      },
      "kalamazoo": {
-      "rank": 346,
-      "npi": 40.731,
-      "rank_change": 1,
+      "rank": 347,
+      "npi": 40.684,
+      "rank_change": 0,
       "bid": "AL-78",
       "record": "1-4 qualifying",
       "preseason_rank": 253,
@@ -15336,9 +15332,9 @@
       "median_record": "6-19"
      },
      "olivet": {
-      "rank": 383,
-      "npi": 36.567,
-      "rank_change": 0,
+      "rank": 385,
+      "npi": 36.536,
+      "rank_change": null,
       "bid": "AL-78",
       "record": "0-1 qualifying",
       "preseason_rank": 332,
@@ -15348,9 +15344,9 @@
       "median_record": "0-25"
      },
      "saintmarys": {
-      "rank": 106,
-      "npi": 52.604,
-      "rank_change": 3,
+      "rank": 109,
+      "npi": 52.415,
+      "rank_change": 0,
       "bid": "AL-78",
       "record": "5-3 qualifying",
       "preseason_rank": 271,
@@ -15360,11 +15356,11 @@
       "median_record": "13-13"
      },
      "trine": {
-      "rank": 36,
-      "npi": 56.62,
-      "rank_change": null,
+      "rank": 29,
+      "npi": 57.63,
+      "rank_change": 6,
       "bid": "AL-04",
-      "record": "6-1 qualifying",
+      "record": "7-1 qualifying",
       "preseason_rank": 6,
       "returning": "84.47%",
       "tourney_pct": "97.3%",
