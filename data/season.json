@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T05:53:20-06:00",
+ "fetched_at": "2026-12-19T08:14:44-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -853,7 +853,7 @@
      "pa": 619,
      "record": "2-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T05:53:20-06:00"
+     "fetched": "2026-12-19T08:14:44-06:00"
     },
     "albion": {
      "games": [
@@ -1674,7 +1674,7 @@
      "pa": 708,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T05:53:20-06:00"
+     "fetched": "2026-12-19T08:14:44-06:00"
     },
     "alma": {
      "games": [
@@ -2536,7 +2536,7 @@
      "pa": 766,
      "record": "4-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T05:53:20-06:00"
+     "fetched": "2026-12-19T08:14:44-06:00"
     },
     "calvin": {
      "games": [
@@ -2796,7 +2796,7 @@
        "line": {
         "favorite": "Calvin",
         "by": 10.5,
-        "total": 120.5,
+        "total": 120.0,
         "away": "Ohio Wesleyan",
         "home": "Calvin",
         "away_score": 55,
@@ -3373,7 +3373,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T05:53:20-06:00"
+     "fetched": "2026-12-19T08:14:44-06:00"
     },
     "hope": {
      "games": [
@@ -3633,7 +3633,7 @@
        },
        "line": {
         "favorite": "Hope",
-        "by": 5.5,
+        "by": 6.0,
         "total": 148.0,
         "away": "Hope",
         "home": "Rose-Hulman",
@@ -4236,7 +4236,7 @@
      "pa": 498,
      "record": "6-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T05:53:20-06:00"
+     "fetched": "2026-12-19T08:14:44-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -4517,12 +4517,12 @@
        "live_feed": null,
        "line": {
         "favorite": "Kalamazoo",
-        "by": 4.0,
-        "total": 162.5,
+        "by": 5.5,
+        "total": 160.5,
         "away": "Kalamazoo",
         "home": "Bluffton",
         "away_score": 83,
-        "home_score": 79,
+        "home_score": 78,
         "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
        }
       },
@@ -5116,7 +5116,7 @@
      "pa": 593,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T05:53:20-06:00"
+     "fetched": "2026-12-19T08:14:44-06:00"
     },
     "olivet": {
      "games": [
@@ -5408,11 +5408,11 @@
        },
        "line": {
         "favorite": "Olivet",
-        "by": 23.5,
+        "by": 23.0,
         "total": 129.5,
         "away": "Olivet",
         "home": "Buffalo State",
-        "away_score": 77,
+        "away_score": 76,
         "home_score": 53,
         "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
        }
@@ -6005,7 +6005,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T05:53:20-06:00"
+     "fetched": "2026-12-19T08:14:44-06:00"
     },
     "trine": {
      "games": [
@@ -6836,7 +6836,7 @@
      "pa": 680,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T05:53:20-06:00"
+     "fetched": "2026-12-19T08:14:44-06:00"
     }
    },
    "poll": {
@@ -7072,97 +7072,97 @@
     "source": "D3 Datacast",
     "url": "https://d3datacast.com/npi/mbb/",
     "eff_url": "https://d3datacast.com/efficiency-ratings/",
-    "updated": "12/18/26 8:31 AM",
-    "eff_updated": "12/18/2026 8:31 AM",
+    "updated": "12/19/26 7:50 AM",
+    "eff_updated": "12/19/2026 7:50 AM",
     "count": 402,
     "teams": {
      "adrian": {
-      "rank": 366,
+      "rank": 367,
       "record": "2-6",
-      "npi": "39.798",
+      "npi": "39.707",
       "bid": "At-Lg",
-      "at_large_rank": "324",
+      "at_large_rank": "325",
       "seed": "-",
-      "eff_rank": 331,
-      "adj_em": "-10.3",
-      "eff_updated": "12/18/2026 8:31 AM"
+      "eff_rank": 338,
+      "adj_em": "-10.7",
+      "eff_updated": "12/19/2026 7:50 AM"
      },
      "albion": {
-      "rank": 268,
+      "rank": 266,
       "record": "3-4",
-      "npi": "46.475",
+      "npi": "46.586",
       "bid": "At-Lg",
-      "at_large_rank": "226",
+      "at_large_rank": "224",
       "seed": "-",
-      "eff_rank": 210,
-      "adj_em": "-0.8",
-      "eff_updated": "12/18/2026 8:31 AM"
+      "eff_rank": 213,
+      "adj_em": "-0.9",
+      "eff_updated": "12/19/2026 7:50 AM"
      },
      "alma": {
-      "rank": 285,
+      "rank": 288,
       "record": "4-6",
-      "npi": "45.619",
+      "npi": "45.547",
       "bid": "At-Lg",
-      "at_large_rank": "243",
+      "at_large_rank": "246",
       "seed": "-",
-      "eff_rank": 243,
-      "adj_em": "-3.1",
-      "eff_updated": "12/18/2026 8:31 AM"
+      "eff_rank": 246,
+      "adj_em": "-3.7",
+      "eff_updated": "12/19/2026 7:50 AM"
      },
      "calvin": {
       "rank": 110,
       "record": "4-4",
-      "npi": "54.223",
+      "npi": "54.086",
       "bid": "At-Lg",
       "at_large_rank": "74",
       "seed": "-",
-      "eff_rank": 78,
+      "eff_rank": 74,
       "adj_em": "+10.7",
-      "eff_updated": "12/18/2026 8:31 AM"
+      "eff_updated": "12/19/2026 7:50 AM"
      },
      "hope": {
-      "rank": 43,
+      "rank": 39,
       "record": "6-2",
-      "npi": "58.119",
+      "npi": "58.668",
       "bid": "At-Lg",
-      "at_large_rank": "19",
-      "seed": "43",
-      "eff_rank": 7,
-      "adj_em": "+27.5",
-      "eff_updated": "12/18/2026 8:31 AM"
+      "at_large_rank": "17",
+      "seed": "39",
+      "eff_rank": 6,
+      "adj_em": "+27.7",
+      "eff_updated": "12/19/2026 7:50 AM"
      },
      "kalamazoo": {
-      "rank": 186,
-      "record": "4-3",
-      "npi": "50.219",
+      "rank": 210,
+      "record": "5-3",
+      "npi": "49.174",
       "bid": "At-Lg",
-      "at_large_rank": "145",
+      "at_large_rank": "169",
       "seed": "-",
-      "eff_rank": 167,
-      "adj_em": "+2.5",
-      "eff_updated": "12/18/2026 8:31 AM"
+      "eff_rank": 158,
+      "adj_em": "+3.6",
+      "eff_updated": "12/19/2026 7:50 AM"
      },
      "olivet": {
-      "rank": 20,
+      "rank": 21,
       "record": "6-2",
-      "npi": "61.561",
+      "npi": "61.341",
       "bid": "AQ",
       "at_large_rank": "-",
-      "seed": "20",
-      "eff_rank": 19,
-      "adj_em": "+22.8",
-      "eff_updated": "12/18/2026 8:31 AM"
+      "seed": "21",
+      "eff_rank": 18,
+      "adj_em": "+22.4",
+      "eff_updated": "12/19/2026 7:50 AM"
      },
      "trine": {
-      "rank": 160,
+      "rank": 162,
       "record": "4-5",
-      "npi": "51.292",
+      "npi": "51.312",
       "bid": "At-Lg",
-      "at_large_rank": "123",
+      "at_large_rank": "125",
       "seed": "-",
-      "eff_rank": 31,
-      "adj_em": "+17.9",
-      "eff_updated": "12/18/2026 8:31 AM"
+      "eff_rank": 32,
+      "adj_em": "+17.8",
+      "eff_updated": "12/19/2026 7:50 AM"
      }
     },
     "d3_teams": [
@@ -7576,15 +7576,15 @@
     "last_season": false
    },
    "massey": {
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "url": "https://masseyratings.com/cb2027/ncaa-d3/ratings",
     "ranks": {
      "adrian": 293,
-     "albion": 130,
+     "albion": 133,
      "alma": 244,
      "calvin": 63,
      "hope": 21,
-     "kalamazoo": 216,
+     "kalamazoo": 200,
      "olivet": 40,
      "trine": 64
     }
@@ -7616,7 +7616,8 @@
        "pa": null,
        "status": "",
        "links": {},
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "adrian-wbb-24109",
@@ -7643,7 +7644,8 @@
         "boxscore": "https://adrianbulldogs.com/sports/womens-basketball/stats/2026-27/university-of-chicago/boxscore/24109",
         "recap": "https://adrianbulldogs.com/news/2026/11/8/womens-basketball-womens-basketball-shows-fight-against-no-10-uchicago-in-season-opener.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "adrian-wbb-24110",
@@ -7670,7 +7672,8 @@
         "boxscore": "https://adrianbulldogs.com/sports/womens-basketball/stats/2026-27/oberlin-college/boxscore/24110",
         "recap": "https://adrianbulldogs.com/news/2026/11/11/womens-basketball-womens-basketball-earns-first-win-with-73-70-victory-over-oberlin.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "adrian-wbb-24111",
@@ -7697,7 +7700,8 @@
         "boxscore": "https://adrianbulldogs.com/sports/womens-basketball/stats/2026-27/case-western-reserve-university/boxscore/24111",
         "recap": "https://adrianbulldogs.com/news/2026/11/14/womens-basketball-womens-basketball-battles-strong-case-western-reserve-team-in-64-56-loss.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "adrian-wbb-24112",
@@ -7724,7 +7728,8 @@
         "boxscore": "https://adrianbulldogs.com/sports/womens-basketball/stats/2026-27/capital-university/boxscore/24112",
         "recap": "https://adrianbulldogs.com/news/2026/11/18/womens-basketball-bulldogs-quick-start-fuels-70-62-win-at-capital.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "adrian-wbb-24113",
@@ -7751,7 +7756,8 @@
         "boxscore": "https://adrianbulldogs.com/sports/womens-basketball/stats/2026-27/the-college-of-wooster/boxscore/24113",
         "recap": "https://adrianbulldogs.com/news/2026/11/21/womens-basketball-lisch-scores-21-as-womens-basketball-falls-to-wooster-at-home.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "adrian-wbb-24114",
@@ -7778,7 +7784,8 @@
         "boxscore": "https://adrianbulldogs.com/sports/womens-basketball/stats/2026-27/otterbein-university/boxscore/24114",
         "recap": "https://adrianbulldogs.com/news/2026/11/24/womens-basketball-womens-basketball-falls-to-tough-otterbein-team-on-the-road.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "adrian-wbb-24115",
@@ -7805,7 +7812,8 @@
         "boxscore": "https://adrianbulldogs.com/sports/womens-basketball/stats/2026-27/the-university-of-olivet/boxscore/24115",
         "recap": "https://adrianbulldogs.com/news/2026/12/2/womens-basketball-bussell-leads-womens-basketball-past-olivet-in-miaa-opener.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "adrian-wbb-24116",
@@ -7832,7 +7840,8 @@
         "boxscore": "https://adrianbulldogs.com/sports/womens-basketball/stats/2026-27/alma-college/boxscore/24116",
         "recap": "https://adrianbulldogs.com/news/2026/12/5/womens-basketball-womens-basketball-shows-fight-in-second-half-against-alma.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "adrian-wbb-24117",
@@ -7859,7 +7868,8 @@
         "boxscore": "https://adrianbulldogs.com/sports/womens-basketball/stats/2026-27/saint-marys-college-in-/boxscore/24117",
         "recap": "https://adrianbulldogs.com/news/2026/12/12/womens-basketball-womens-basketball-comes-up-just-short-in-nail-biter-at-saint-mary-s.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "adrian-wbb-24617",
@@ -7886,7 +7896,8 @@
         "boxscore": "https://adrianbulldogs.com/sports/womens-basketball/stats/2026-27/wittenberg-university/boxscore/24617",
         "recap": "https://adrianbulldogs.com/news/2026/12/14/womens-basketball-womens-basketball-closes-late-gap-but-falls-73-69-at-wittenberg.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "adrian-wbb-24118",
@@ -7913,7 +7924,8 @@
         "boxscore": "https://adrianbulldogs.com/sports/womens-basketball/stats/2026-27/hiram-college/boxscore/24118",
         "recap": "https://adrianbulldogs.com/news/2026/12/16/womens-basketball-womens-basketball-puts-on-defensive-clinic-in-65-32-win-at-hiram.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "adrian-wbb-24119",
@@ -7944,6 +7956,14 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/adrian/wbball/game.json"
+       },
+       "line": {
+        "favorite": "Elmhurst",
+        "by": 2.5,
+        "fav_score": 74,
+        "dog_score": 72,
+        "source": "The D3 Stat Lab",
+        "url": "https://thed3statlab.com/efficiency_margin.html"
        }
       },
       {
@@ -7973,7 +7993,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/albi/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "adrian-wbb-24121",
@@ -8004,7 +8025,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/adrian/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "adrian-wbb-24122",
@@ -8035,7 +8057,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/adrian/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "adrian-wbb-24123",
@@ -8066,7 +8089,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/hopecollege/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "adrian-wbb-24124",
@@ -8096,7 +8120,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/trine/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "adrian-wbb-24125",
@@ -8127,7 +8152,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/adrian/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "adrian-wbb-24126",
@@ -8158,7 +8184,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/alma/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "adrian-wbb-24127",
@@ -8189,7 +8216,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/adrian/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "adrian-wbb-24128",
@@ -8219,7 +8247,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/calvinu/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "adrian-wbb-24129",
@@ -8250,7 +8279,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/adrian/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "adrian-wbb-24130",
@@ -8281,7 +8311,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/kalamazoo/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "adrian-wbb-24131",
@@ -8312,7 +8343,8 @@
        "live_feed": {
         "type": "presto",
         "url": "https://data.prestolivestats.com/xml/9qop6oeabjj3n7bn/events/a3oq4vt7mfq6yeni.xml"
-       }
+       },
+       "line": null
       },
       {
        "id": "adrian-wbb-24132",
@@ -8343,7 +8375,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/adrian/wbball/game.json"
-       }
+       },
+       "line": null
       }
      ],
      "roster": {
@@ -8437,7 +8470,7 @@
      "pa": 726,
      "record": "4-7",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T05:53:20-06:00"
+     "fetched": "2026-12-19T08:14:44-06:00"
     },
     "albion": {
      "games": [
@@ -8466,7 +8499,8 @@
         "boxscore": "https://gobrits.com/sports/womens-basketball/stats/2026-27/heidelberg/boxscore/7942",
         "recap": "https://gobrits.com/news/2026/11/9/womens-basketball-brits-open-the-season-with-a-54-48-victory.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "albion-wbb-7944",
@@ -8493,7 +8527,8 @@
         "boxscore": "https://gobrits.com/sports/womens-basketball/stats/2026-27/hiram/boxscore/7944",
         "recap": "https://gobrits.com/news/2026/11/14/womens-basketball-brits-win-in-home-opener-vs-hiram.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "albion-wbb-7945",
@@ -8520,7 +8555,8 @@
         "boxscore": "https://gobrits.com/sports/womens-basketball/stats/2026-27/john-carroll-university/boxscore/7945",
         "recap": "https://gobrits.com/news/2026/11/15/womens-basketball-brits-outlast-the-blue-streaks-in-overtimethriller.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "albion-wbb-7947",
@@ -8547,7 +8583,8 @@
         "boxscore": "https://gobrits.com/sports/womens-basketball/stats/2026-27/ohio-wesleyan/boxscore/7947",
         "recap": "https://gobrits.com/news/2026/11/21/womens-basketball-brits-suffer-first-loss-to-ohio-wesleyan.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "albion-wbb-7948",
@@ -8574,7 +8611,8 @@
         "boxscore": "https://gobrits.com/sports/womens-basketball/stats/2026-27/mount-st-joseph/boxscore/7948",
         "recap": "https://gobrits.com/news/2026/11/22/womens-basketball-brits-pick-up-58-53-victory-over-lions.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "albion-wbb-7949",
@@ -8601,7 +8639,8 @@
         "boxscore": "https://gobrits.com/sports/womens-basketball/stats/2026-27/kalamazoo/boxscore/7949",
         "recap": "https://gobrits.com/news/2026/12/2/womens-basketball-late-surge-comes-up-just-short-in-miaa-opener.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "albion-wbb-7950",
@@ -8628,7 +8667,8 @@
         "boxscore": "https://gobrits.com/sports/womens-basketball/stats/2026-27/olivet/boxscore/7950",
         "recap": "https://gobrits.com/news/2026/12/5/womens-basketball-brits-blow-past-comets-in-67-28-victory.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "albion-wbb-7951",
@@ -8655,7 +8695,8 @@
         "boxscore": "https://gobrits.com/sports/womens-basketball/stats/2026-27/calvin/boxscore/7951",
         "recap": "https://gobrits.com/news/2026/12/12/womens-basketball-albion-womens-basketball-falls-to-calvin-in-miaa-home-opener.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "albion-wbb-7952",
@@ -8682,7 +8723,8 @@
         "boxscore": "https://gobrits.com/sports/womens-basketball/stats/2026-27/depauw/boxscore/7952",
         "recap": "https://gobrits.com/news/2026/12/15/late-push-falls-short-for-womens-basketball-at-depauw.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "albion-wbb-7953",
@@ -8709,7 +8751,15 @@
         "video": "https://fan.hudl.com/usa/fl/naples/organization/23756/comm-school-naples-high-school",
         "live_stats": "https://www.ncaa.com/game/6664584"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": {
+        "favorite": "Albion",
+        "by": 1.5,
+        "fav_score": 53,
+        "dog_score": 52,
+        "source": "The D3 Stat Lab",
+        "url": "https://thed3statlab.com/efficiency_margin.html"
+       }
       },
       {
        "id": "albion-wbb-7954",
@@ -8736,7 +8786,8 @@
         "video": "https://fan.hudl.com/usa/fl/naples/organization/23756/comm-school-naples-high-school",
         "live_stats": "https://www.ncaa.com/game/6664543"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "albion-wbb-7955",
@@ -8766,7 +8817,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/capitalu/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "albion-wbb-7956",
@@ -8795,7 +8847,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/albi/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "albion-wbb-7957",
@@ -8824,7 +8877,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "albion-wbb-7958",
@@ -8853,7 +8907,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/albi/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "albion-wbb-7959",
@@ -8882,7 +8937,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/calvinu/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "albion-wbb-7960",
@@ -8911,7 +8967,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/albi/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "albion-wbb-7961",
@@ -8940,7 +8997,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/albi/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "albion-wbb-7962",
@@ -8969,7 +9027,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/hopecollege/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "albion-wbb-7963",
@@ -8998,7 +9057,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/trine/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "albion-wbb-7964",
@@ -9027,7 +9087,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/albi/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "albion-wbb-7965",
@@ -9056,7 +9117,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/alma/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "albion-wbb-7966",
@@ -9085,7 +9147,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/albi/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "albion-wbb-7967",
@@ -9114,7 +9177,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/albi/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "albion-wbb-7968",
@@ -9143,7 +9207,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/adri/wbball/game.json"
-       }
+       },
+       "line": null
       }
      ],
      "roster": {
@@ -9237,7 +9302,7 @@
      "pa": 510,
      "record": "5-4",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T05:53:20-06:00"
+     "fetched": "2026-12-19T08:14:44-06:00"
     },
     "alma": {
      "games": [
@@ -9266,7 +9331,8 @@
         "boxscore": "https://almascots.com/sports/womens-basketball/stats/2026-27/otterbein/boxscore/14507",
         "recap": "https://almascots.com/news/2026/11/6/womens-basketball-second-half-surge-lifts-15-otterbein-past-scots.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "alma-wbb-14508",
@@ -9293,7 +9359,8 @@
         "boxscore": "https://almascots.com/sports/womens-basketball/stats/2026-27/depauw/boxscore/14508",
         "recap": "https://almascots.com/news/2026/11/8/womens-basketball-starkey-scores-game-high-21-at-rv-depauw.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "alma-wbb-14509",
@@ -9320,7 +9387,8 @@
         "boxscore": "https://almascots.com/sports/womens-basketball/stats/2026-27/westminster-pennsylvania-/boxscore/14509",
         "recap": "https://almascots.com/news/2026/11/13/womens-basketball-women-topple-titans-to-open-nan-nichols-classic.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "alma-wbb-14510",
@@ -9347,7 +9415,8 @@
         "boxscore": "https://almascots.com/sports/womens-basketball/stats/2026-27/wooster/boxscore/14510",
         "recap": "https://almascots.com/news/2026/11/14/womens-basketball-starkey-wins-mvp-goodin-makes-all-tournament-as-ladies-crush-wooster.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "alma-wbb-14512",
@@ -9374,7 +9443,8 @@
         "boxscore": "https://almascots.com/sports/womens-basketball/stats/2026-27/wheaton-illinois-/boxscore/14512",
         "recap": "https://almascots.com/news/2026/11/21/womens-basketball-womens-basketball-goes-wire-to-wire-in-win-vs-wheaton.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "alma-wbb-14513",
@@ -9401,7 +9471,8 @@
         "boxscore": "https://almascots.com/sports/womens-basketball/stats/2026-27/oberlin/boxscore/14513",
         "recap": "https://almascots.com/news/2026/11/25/womens-basketball-first-half-three-point-parade-leads-alma-over-oberlin.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "alma-wbb-14511",
@@ -9428,7 +9499,8 @@
         "boxscore": "https://almascots.com/sports/womens-basketball/stats/2026-27/hiram/boxscore/14511",
         "recap": "https://almascots.com/news/2026/11/29/womens-basketball-kaminske-enters-record-books-as-scots-win-fifth-straight.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "alma-wbb-14514",
@@ -9455,7 +9527,8 @@
         "boxscore": "https://almascots.com/sports/womens-basketball/stats/2026-27/adrian/boxscore/14514",
         "recap": "https://almascots.com/news/2026/12/5/womens-basketball-womens-basketball-stays-hot-cruises-in-miaa-opener.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "alma-wbb-14515",
@@ -9482,7 +9555,8 @@
         "boxscore": "https://almascots.com/sports/womens-basketball/stats/2026-27/hope/boxscore/14515",
         "recap": "https://almascots.com/news/2026/12/12/womens-basketball-womens-basketball-has-winning-streak-snapped-by-2-hope.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "alma-wbb-14516",
@@ -9509,7 +9583,8 @@
         "boxscore": "https://almascots.com/sports/womens-basketball/stats/2026-27/washington-jefferson/boxscore/14516",
         "recap": "https://almascots.com/news/2026/12/18/womens-basketball-fourth-quarter-comeback-runs-out-of-gas-vs-w-j.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "alma-wbb-14517",
@@ -9539,6 +9614,14 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/alma/wbball/game.json"
+       },
+       "line": {
+        "favorite": "Alma",
+        "by": 14.5,
+        "fav_score": 71,
+        "dog_score": 56,
+        "source": "The D3 Stat Lab",
+        "url": "https://thed3statlab.com/efficiency_margin.html"
        }
       },
       {
@@ -9570,7 +9653,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/alma/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "alma-wbb-14519",
@@ -9601,7 +9685,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/calvinu/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "alma-wbb-14520",
@@ -9632,7 +9717,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/trine/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "alma-wbb-14521",
@@ -9663,7 +9749,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/alma/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "alma-wbb-14522",
@@ -9693,7 +9780,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/albi/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "alma-wbb-14523",
@@ -9724,7 +9812,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/kalamazoo/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "alma-wbb-14524",
@@ -9755,7 +9844,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/alma/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "alma-wbb-14525",
@@ -9786,7 +9876,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/alma/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "alma-wbb-14526",
@@ -9817,7 +9908,8 @@
        "live_feed": {
         "type": "presto",
         "url": "https://data.prestolivestats.com/xml/9qop6oeabjj3n7bn/events/lg2uca9mcj8jupht.xml"
-       }
+       },
+       "line": null
       },
       {
        "id": "alma-wbb-14527",
@@ -9848,7 +9940,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/hopecollege/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "alma-wbb-14528",
@@ -9879,7 +9972,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/alma/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "alma-wbb-14529",
@@ -9910,7 +10004,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "alma-wbb-14530",
@@ -9941,7 +10036,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/alma/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "alma-wbb-14531",
@@ -9972,7 +10068,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/alma/wbball/game.json"
-       }
+       },
+       "line": null
       }
      ],
      "roster": {
@@ -10066,7 +10163,7 @@
      "pa": 644,
      "record": "6-4",
      "conf_record": "1-1",
-     "fetched": "2026-12-19T05:53:20-06:00"
+     "fetched": "2026-12-19T08:14:44-06:00"
     },
     "calvin": {
      "games": [
@@ -10095,7 +10192,8 @@
         "boxscore": "https://calvinknights.com/sports/womens-basketball/stats/2026-27/university-of-mount-union/boxscore/9234",
         "recap": "https://calvinknights.com/news/2026/11/6/calvin-womens-basketball-drops-season-opener-to-mount-union.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "calvin-wbb-9235",
@@ -10122,7 +10220,8 @@
         "boxscore": "https://calvinknights.com/sports/womens-basketball/stats/2026-27/john-carroll-university/boxscore/9235",
         "recap": "https://calvinknights.com/news/2026/11/7/calvin-womens-basketball-picks-up-first-win-of-the-season-against-john-carroll.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "calvin-wbb-9236",
@@ -10149,7 +10248,8 @@
         "boxscore": "https://calvinknights.com/sports/womens-basketball/stats/2026-27/depauw-university/boxscore/9236",
         "recap": "https://calvinknights.com/news/2026/11/13/calvin-womens-basketball-falls-to-depauw-in-calvin-hope-classic.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "calvin-wbb-9237",
@@ -10176,7 +10276,8 @@
         "boxscore": "https://calvinknights.com/sports/womens-basketball/stats/2026-27/wittenberg-university/boxscore/9237",
         "recap": "https://calvinknights.com/news/2026/11/14/calvin-womens-basketball-caps-off-calvin-hope-classic-with-win-over-wittenberg.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "calvin-wbb-9238",
@@ -10203,7 +10304,8 @@
         "boxscore": "https://calvinknights.com/sports/womens-basketball/stats/2026-27/university-of-wisconsin-platteville/boxscore/9238",
         "recap": "https://calvinknights.com/news/2026/11/20/explosive-second-half-leads-to-calvin-womens-basketball-victory-over-uw-platteville.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "calvin-wbb-9239",
@@ -10230,7 +10332,8 @@
         "boxscore": "https://calvinknights.com/sports/womens-basketball/stats/2026-27/uw-oshkosh/boxscore/9239",
         "recap": "https://calvinknights.com/news/2026/11/21/calvin-womens-basketball-falls-to-wis-oshkosh-on-day-two-of-uw-platteville-classic.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "calvin-wbb-9240",
@@ -10257,7 +10360,8 @@
         "boxscore": "https://calvinknights.com/sports/womens-basketball/stats/2026-27/concordia-university-wis-/boxscore/9240",
         "recap": "https://calvinknights.com/news/2026/11/24/calvin-womens-basketball-takes-down-concordia-in-home-opener.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "calvin-wbb-9241",
@@ -10284,7 +10388,8 @@
         "boxscore": "https://calvinknights.com/sports/womens-basketball/stats/2026-27/saint-marys-college-ind-/boxscore/9241",
         "recap": "https://calvinknights.com/news/2026/12/2/calvin-womens-basketball-takes-down-saint-marys-in-miaa-opener.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "calvin-wbb-9242",
@@ -10311,7 +10416,8 @@
         "boxscore": "https://calvinknights.com/sports/womens-basketball/stats/2026-27/university-of-chicago/boxscore/9242",
         "recap": "https://calvinknights.com/news/2026/12/5/calvin-womens-basketball-falls-on-the-road-in-non-conference-matchup-against-chicago.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "calvin-wbb-9243",
@@ -10338,7 +10444,8 @@
         "boxscore": "https://calvinknights.com/sports/womens-basketball/stats/2026-27/albion-college/boxscore/9243",
         "recap": "https://calvinknights.com/news/2026/12/12/calvin-womens-basketball-picks-up-road-win-over-albion.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "calvin-wbb-9244",
@@ -10362,7 +10469,8 @@
        "pa": null,
        "status": "",
        "links": {},
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "calvin-wbb-9245",
@@ -10392,7 +10500,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/calvinu/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "calvin-wbb-9246",
@@ -10422,7 +10531,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/calvinu/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "calvin-wbb-9247",
@@ -10451,7 +10561,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/adri/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "calvin-wbb-9248",
@@ -10480,7 +10591,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/kalamazoo/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "calvin-wbb-9249",
@@ -10510,7 +10622,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/calvinu/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "calvin-wbb-9250",
@@ -10539,7 +10652,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/trine/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "calvin-wbb-9251",
@@ -10568,7 +10682,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/hopecollege/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "calvin-wbb-9252",
@@ -10598,7 +10713,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/calvinu/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "calvin-wbb-9253",
@@ -10627,7 +10743,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "calvin-wbb-9254",
@@ -10657,7 +10774,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/calvinu/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "calvin-wbb-9255",
@@ -10687,7 +10805,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/calvinu/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "calvin-wbb-9256",
@@ -10716,7 +10835,8 @@
        "live_feed": {
         "type": "presto",
         "url": "https://data.prestolivestats.com/xml/9qop6oeabjj3n7bn/events/8e88q83sfwrd8nji.xml"
-       }
+       },
+       "line": null
       },
       {
        "id": "calvin-wbb-9257",
@@ -10746,7 +10866,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/calvinu/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "calvin-wbb-9258",
@@ -10775,7 +10896,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/alma/wbball/game.json"
-       }
+       },
+       "line": null
       }
      ],
      "roster": {
@@ -10869,7 +10991,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-19T05:53:20-06:00"
+     "fetched": "2026-12-19T08:14:44-06:00"
     },
     "hope": {
      "games": [
@@ -10898,7 +11020,8 @@
         "recap": "https://athletics.hope.edu/news/2026/11/6/womens-basketball-continues-winning-ways-in-season-openers.aspx",
         "boxscore": "https://athletics.hope.edu/sports/womens-basketball/stats/2026-27/university-of-wisconsin-platteville/boxscore/18665"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "hope-wbb-18666",
@@ -10925,7 +11048,8 @@
         "recap": "https://athletics.hope.edu/news/2026/11/7/womens-basketball-holds-off-illinois-wesleyan-for-schoon-tournament-title.aspx",
         "boxscore": "https://athletics.hope.edu/sports/womens-basketball/stats/2026-27/illinois-wesleyan-university/boxscore/18666"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "hope-wbb-18667",
@@ -10952,7 +11076,8 @@
         "recap": "https://athletics.hope.edu/news/2026/11/13/womens-basketball-topples-wittenberg-for-3-0-start.aspx",
         "boxscore": "https://athletics.hope.edu/sports/womens-basketball/stats/2026-27/wittenberg-university/boxscore/18667"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "hope-wbb-18668",
@@ -10979,7 +11104,8 @@
         "recap": "https://athletics.hope.edu/news/2026/11/14/third-quarter-surge-pushes-womens-basketball-to-hope-calvin-classic-title.aspx",
         "boxscore": "https://athletics.hope.edu/sports/womens-basketball/stats/2026-27/depauw-university/boxscore/18668"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "hope-wbb-18669",
@@ -11006,7 +11132,8 @@
         "recap": "https://athletics.hope.edu/news/2026/11/20/womens-basketball-powers-past-mount-union.aspx",
         "boxscore": "https://athletics.hope.edu/sports/womens-basketball/stats/2026-27/university-of-mount-union/boxscore/18669"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "hope-wbb-18670",
@@ -11033,7 +11160,8 @@
         "recap": "https://athletics.hope.edu/news/2026/11/21/womens-basketball-tops-case-western-reserve-for-mount-union-tournament-titles.aspx",
         "boxscore": "https://athletics.hope.edu/sports/womens-basketball/stats/2026-27/case-western-reserve-university/boxscore/18670"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "hope-wbb-18671",
@@ -11060,7 +11188,8 @@
         "recap": "https://athletics.hope.edu/news/2026/11/24/balanced-attack-powers-no-4-womens-basketball-past-carthage.aspx",
         "boxscore": "https://athletics.hope.edu/sports/womens-basketball/stats/2026-27/carthage-college/boxscore/18671"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "hope-wbb-18672",
@@ -11087,7 +11216,8 @@
         "recap": "https://athletics.hope.edu/news/2026/12/5/womens-basketball-rolls-past-saint-marys-with-a-stifling-defense.aspx",
         "boxscore": "https://athletics.hope.edu/sports/womens-basketball/stats/2026-27/saint-marys-college-in-/boxscore/18672"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "hope-wbb-18673",
@@ -11114,7 +11244,8 @@
         "recap": "https://athletics.hope.edu/news/2026/12/9/womens-basketball-extends-win-streak-over-kalamazoo-remains-unbeaten.aspx",
         "boxscore": "https://athletics.hope.edu/sports/womens-basketball/stats/2026-27/kalamazoo-college/boxscore/18673"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "hope-wbb-18674",
@@ -11141,7 +11272,8 @@
         "recap": "https://athletics.hope.edu/news/2026/12/12/womens-basketball-stingy-on-defense-wins-at-six-win-alma.aspx",
         "boxscore": "https://athletics.hope.edu/sports/womens-basketball/stats/2026-27/alma-college/boxscore/18674"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "hope-wbb-18675",
@@ -11171,7 +11303,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/baldwinwallace/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "hope-wbb-18676",
@@ -11201,7 +11334,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/baldwinwallace/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "hope-wbb-18677",
@@ -11231,7 +11365,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/calvinu/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "hope-wbb-18678",
@@ -11262,7 +11397,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/hopecollege/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "hope-wbb-18679",
@@ -11292,7 +11428,8 @@
        "live_feed": {
         "type": "presto",
         "url": "https://data.prestolivestats.com/xml/9qop6oeabjj3n7bn/events/eoz1lj6xzlw0f4mv.xml"
-       }
+       },
+       "line": null
       },
       {
        "id": "hope-wbb-18680",
@@ -11323,7 +11460,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/hopecollege/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "hope-wbb-18681",
@@ -11352,7 +11490,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "hope-wbb-18682",
@@ -11382,7 +11521,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/kalamazoo/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "hope-wbb-18683",
@@ -11413,7 +11553,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/hopecollege/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "hope-wbb-18684",
@@ -11444,7 +11585,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/hopecollege/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "hope-wbb-18685",
@@ -11473,7 +11615,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/adri/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "hope-wbb-18686",
@@ -11504,7 +11647,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/hopecollege/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "hope-wbb-18687",
@@ -11535,7 +11679,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/hopecollege/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "hope-wbb-18688",
@@ -11564,7 +11709,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/albi/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "hope-wbb-18689",
@@ -11594,7 +11740,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/trine/wbball/game.json"
-       }
+       },
+       "line": null
       }
      ],
      "roster": {
@@ -11688,7 +11835,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-19T05:53:20-06:00"
+     "fetched": "2026-12-19T08:14:44-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -11717,7 +11864,8 @@
         "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/oberlin/boxscore/6940",
         "recap": "https://hornets.kzoo.edu/news/2026/11/14/womens-basketball-comes-up-short-in-opener-at-oberlin.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6941",
@@ -11744,7 +11892,8 @@
         "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/elmhurst/boxscore/6941",
         "recap": "https://hornets.kzoo.edu/news/2026/11/18/womens-basketball-drops-home-opener-to-elmhurst.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6942",
@@ -11771,7 +11920,8 @@
         "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/bluffton/boxscore/6942",
         "recap": "https://hornets.kzoo.edu/news/2026/11/21/womens-basketball-drops-nailbiter-in-overtime-at-bluffton.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6943",
@@ -11798,7 +11948,8 @@
         "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/albion/boxscore/6943",
         "recap": "https://hornets.kzoo.edu/news/2026/12/2/womens-basketball-wins-miaa-opener-over-albion.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6944",
@@ -11825,7 +11976,8 @@
         "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/trine/boxscore/6944",
         "recap": "https://hornets.kzoo.edu/news/2026/12/5/womens-basketball-falls-to-no-11-trine.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6945",
@@ -11852,7 +12004,8 @@
         "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/hope/boxscore/6945",
         "recap": "https://hornets.kzoo.edu/news/2026/12/9/womens-basketball-falls-at-2-hope.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6946",
@@ -11879,7 +12032,8 @@
         "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/uw-stevens-point/boxscore/6946",
         "recap": "https://hornets.kzoo.edu/news/2026/12/12/womens-basketball-falls-to-uw-stevens-point.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6947",
@@ -11906,7 +12060,8 @@
         "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/muskingum/boxscore/6947",
         "recap": "https://hornets.kzoo.edu/news/2026/12/15/comeback-effort-falls-short-for-womens-basketball-at-muskingum.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6948",
@@ -11933,7 +12088,8 @@
         "boxscore": "https://hornets.kzoo.edu/sports/womens-basketball/stats/2026-27/capital/boxscore/6948",
         "recap": "https://hornets.kzoo.edu/news/2026/12/16/womens-basketball-falls-60-55-at-capital.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6949",
@@ -11964,6 +12120,14 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/kalamazoo/wbball/game.json"
+       },
+       "line": {
+        "favorite": "Kalamazoo",
+        "by": 10.5,
+        "fav_score": 71,
+        "dog_score": 60,
+        "source": "The D3 Stat Lab",
+        "url": "https://thed3statlab.com/efficiency_margin.html"
        }
       },
       {
@@ -11995,7 +12159,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/kalamazoo/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6951",
@@ -12025,7 +12190,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/rosehulmanit/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6952",
@@ -12054,7 +12220,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/adri/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6953",
@@ -12085,7 +12252,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/kalamazoo/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6954",
@@ -12114,7 +12282,8 @@
        "live_feed": {
         "type": "presto",
         "url": "https://data.prestolivestats.com/xml/9qop6oeabjj3n7bn/events/d1anj7lquihf1pz8.xml"
-       }
+       },
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6955",
@@ -12145,7 +12314,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/kalamazoo/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6956",
@@ -12176,7 +12346,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/kalamazoo/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6957",
@@ -12205,7 +12376,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/trine/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6958",
@@ -12236,7 +12408,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/kalamazoo/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6959",
@@ -12265,7 +12438,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6960",
@@ -12294,7 +12468,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/calvinu/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6961",
@@ -12325,7 +12500,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/kalamazoo/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6962",
@@ -12354,7 +12530,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/albi/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6963",
@@ -12385,7 +12562,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/kalamazoo/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6964",
@@ -12414,7 +12592,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/alma/wbball/game.json"
-       }
+       },
+       "line": null
       }
      ],
      "roster": {
@@ -12508,7 +12687,7 @@
      "pa": 636,
      "record": "1-8",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T05:53:20-06:00"
+     "fetched": "2026-12-19T08:14:44-06:00"
     },
     "olivet": {
      "games": [
@@ -12538,7 +12717,8 @@
         "boxscore": "https://www.olivetcomets.com/sports/wbkb/2026-27/boxscores/20261106_qkvm.xml",
         "recap": "https://www.olivetcomets.com/sports/wbkb/2026-27/releases/20261106xxonr1"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "olivet-wbb-jvbttpg4onabk52l",
@@ -12565,7 +12745,8 @@
         "boxscore": "https://www.olivetcomets.com/sports/wbkb/2026-27/boxscores/20261113_jvbt.xml",
         "recap": "https://www.olivetcomets.com/sports/wbkb/2026-27/releases/20261113wwq3bg"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "olivet-wbb-7ro9gfpwshm785lu",
@@ -12592,7 +12773,8 @@
         "boxscore": "https://www.olivetcomets.com/sports/wbkb/2026-27/boxscores/20261114_7ro9.xml",
         "recap": "https://www.olivetcomets.com/sports/wbkb/2026-27/releases/20261114po11wz"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "olivet-wbb-b22h4evx0pgekvfo",
@@ -12619,7 +12801,8 @@
         "boxscore": "https://www.olivetcomets.com/sports/wbkb/2026-27/boxscores/20261121_b22h.xml",
         "recap": "https://www.olivetcomets.com/sports/wbkb/2026-27/releases/20261121vvlmch"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "olivet-wbb-i0g5uurhhjuxou9c",
@@ -12646,7 +12829,8 @@
         "boxscore": "https://www.olivetcomets.com/sports/wbkb/2026-27/boxscores/20261128_i0g5.xml",
         "recap": "https://www.olivetcomets.com/sports/wbkb/2026-27/releases/20261128rcc3ck"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "olivet-wbb-dvfb1i2s6cjuec94",
@@ -12673,7 +12857,8 @@
         "boxscore": "https://www.olivetcomets.com/sports/wbkb/2026-27/boxscores/20261129_dvfb.xml",
         "recap": "https://www.olivetcomets.com/sports/wbkb/2026-27/releases/20261129nl3m3f"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "olivet-wbb-xm2z1uuaa3dito6o",
@@ -12700,7 +12885,8 @@
         "boxscore": "https://www.olivetcomets.com/sports/wbkb/2026-27/boxscores/20261202_xm2z.xml",
         "recap": "https://www.olivetcomets.com/sports/wbkb/2026-27/releases/20261202wby7j5"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "olivet-wbb-2abo7qzmutz7dk8r",
@@ -12728,7 +12914,8 @@
         "boxscore": "https://www.olivetcomets.com/sports/wbkb/2026-27/boxscores/20261205_2abo.xml",
         "recap": "https://www.olivetcomets.com/sports/wbkb/2026-27/releases/20261205nbemor"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "olivet-wbb-jwt5ryhsa2hgo9oo",
@@ -12758,7 +12945,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/trine/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "olivet-wbb-c044v882higey4fb",
@@ -12789,7 +12977,8 @@
        "live_feed": {
         "type": "presto",
         "url": "https://data.prestolivestats.com/xml/9qop6oeabjj3n7bn/events/c044v882higey4fb.xml"
-       }
+       },
+       "line": null
       },
       {
        "id": "olivet-wbb-dc3pv8hpmdm4lelp",
@@ -12815,7 +13004,8 @@
        "links": {
         "live_stats": "https://www.olivetcomets.com/links/se58kv"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "olivet-wbb-tcw6bkq0gxc711h4",
@@ -12841,7 +13031,8 @@
        "links": {
         "live_stats": "https://www.olivetcomets.com/links/bbnmjy"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "olivet-wbb-v97m5oi7cx0zxbnv",
@@ -12871,7 +13062,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/alma/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "olivet-wbb-zpe27xexpewrim27",
@@ -12902,7 +13094,8 @@
        "live_feed": {
         "type": "presto",
         "url": "https://data.prestolivestats.com/xml/9qop6oeabjj3n7bn/events/zpe27xexpewrim27.xml"
-       }
+       },
+       "line": null
       },
       {
        "id": "olivet-wbb-eoz1lj6xzlw0f4mv",
@@ -12933,7 +13126,8 @@
        "live_feed": {
         "type": "presto",
         "url": "https://data.prestolivestats.com/xml/9qop6oeabjj3n7bn/events/eoz1lj6xzlw0f4mv.xml"
-       }
+       },
+       "line": null
       },
       {
        "id": "olivet-wbb-d1anj7lquihf1pz8",
@@ -12964,7 +13158,8 @@
        "live_feed": {
         "type": "presto",
         "url": "https://data.prestolivestats.com/xml/9qop6oeabjj3n7bn/events/d1anj7lquihf1pz8.xml"
-       }
+       },
+       "line": null
       },
       {
        "id": "olivet-wbb-6skhfkmnczyd8w9y",
@@ -12995,7 +13190,8 @@
        "live_feed": {
         "type": "presto",
         "url": "https://data.prestolivestats.com/xml/9qop6oeabjj3n7bn/events/6skhfkmnczyd8w9y.xml"
-       }
+       },
+       "line": null
       },
       {
        "id": "olivet-wbb-kg2vme0y6nf0re20",
@@ -13025,7 +13221,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/calvinu/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "olivet-wbb-fx47mljq19s6srms",
@@ -13055,7 +13252,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/kalamazoo/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "olivet-wbb-lg2uca9mcj8jupht",
@@ -13085,7 +13283,8 @@
        "live_feed": {
         "type": "presto",
         "url": "https://data.prestolivestats.com/xml/9qop6oeabjj3n7bn/events/lg2uca9mcj8jupht.xml"
-       }
+       },
+       "line": null
       },
       {
        "id": "olivet-wbb-a129tevapj9h770s",
@@ -13115,7 +13314,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/albi/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "olivet-wbb-8e88q83sfwrd8nji",
@@ -13146,7 +13346,8 @@
        "live_feed": {
         "type": "presto",
         "url": "https://data.prestolivestats.com/xml/9qop6oeabjj3n7bn/events/8e88q83sfwrd8nji.xml"
-       }
+       },
+       "line": null
       },
       {
        "id": "olivet-wbb-hun7c2ouw52a25xh",
@@ -13176,7 +13377,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/hopecollege/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "olivet-wbb-a3oq4vt7mfq6yeni",
@@ -13207,7 +13409,8 @@
        "live_feed": {
         "type": "presto",
         "url": "https://data.prestolivestats.com/xml/9qop6oeabjj3n7bn/events/a3oq4vt7mfq6yeni.xml"
-       }
+       },
+       "line": null
       },
       {
        "id": "olivet-wbb-hzx9ylgp54okmzoc",
@@ -13236,7 +13439,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
-       }
+       },
+       "line": null
       }
      ],
      "roster": {
@@ -13337,7 +13541,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-19T05:53:20-06:00"
+     "fetched": "2026-12-19T08:14:44-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13366,7 +13570,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2499",
@@ -13393,7 +13598,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2442",
@@ -13420,7 +13626,8 @@
         "boxscore": "https://belles.saintmarys.edu/sports/womens-basketball/stats/2026-27/north-central/boxscore/2442",
         "recap": "https://belles.saintmarys.edu/news/2026/11/6/basketball-belles-take-down-cardinals-in-thrilling-season-opener.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2443",
@@ -13447,7 +13654,8 @@
         "boxscore": "https://belles.saintmarys.edu/sports/womens-basketball/stats/2026-27/north-park/boxscore/2443",
         "recap": "https://belles.saintmarys.edu/news/2026/11/12/basketball-belles-hold-on-to-take-down-vikings.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2444",
@@ -13474,7 +13682,8 @@
         "boxscore": "https://belles.saintmarys.edu/sports/womens-basketball/stats/2026-27/concordia-chicago/boxscore/2444",
         "recap": "https://belles.saintmarys.edu/news/2026/11/18/basketball-belles-stay-strong-down-the-stretch-for-3-0-start.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2445",
@@ -13501,7 +13710,8 @@
         "boxscore": "https://belles.saintmarys.edu/sports/womens-basketball/stats/2026-27/webster/boxscore/2445",
         "recap": "https://belles.saintmarys.edu/news/2026/11/21/basketball-belles-fall-for-first-time-this-season.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2446",
@@ -13528,7 +13738,8 @@
         "boxscore": "https://belles.saintmarys.edu/sports/womens-basketball/stats/2026-27/anderson/boxscore/2446",
         "recap": "https://belles.saintmarys.edu/news/2026/11/24/basketball-belles-head-into-break-with-win.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2447",
@@ -13555,7 +13766,8 @@
         "boxscore": "https://belles.saintmarys.edu/sports/womens-basketball/stats/2026-27/calvin/boxscore/2447",
         "recap": "https://belles.saintmarys.edu/news/2026/12/2/basketball-belles-fall-in-a-tight-battle-with-knights.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2448",
@@ -13582,7 +13794,8 @@
         "boxscore": "https://belles.saintmarys.edu/sports/womens-basketball/stats/2026-27/hope/boxscore/2448",
         "recap": "https://belles.saintmarys.edu/news/2026/12/5/basketball-belles-fall-to-flying-dutch.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2449",
@@ -13609,7 +13822,8 @@
         "boxscore": "https://belles.saintmarys.edu/sports/womens-basketball/stats/2026-27/adrian/boxscore/2449",
         "recap": "https://belles.saintmarys.edu/news/2026/12/12/basketball-belles-hold-off-bulldogs-for-first-miaa-win.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2450",
@@ -13639,6 +13853,14 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/earlham/wbball/game.json"
+       },
+       "line": {
+        "favorite": "Saint Mary's",
+        "by": 4.0,
+        "fav_score": 62,
+        "dog_score": 58,
+        "source": "The D3 Stat Lab",
+        "url": "https://thed3statlab.com/efficiency_margin.html"
        }
       },
       {
@@ -13666,7 +13888,8 @@
         "video": "https://www.youtube.com/@SportToursInternational",
         "live_stats": "https://www.statbroadcast.com/events/central.php?tid=886"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2466",
@@ -13693,7 +13916,8 @@
         "video": "https://www.youtube.com/@SportToursInternational",
         "live_stats": "https://www.statbroadcast.com/events/central.php?tid=886"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2451",
@@ -13723,7 +13947,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2452",
@@ -13754,7 +13979,8 @@
        "live_feed": {
         "type": "presto",
         "url": "https://data.prestolivestats.com/xml/9qop6oeabjj3n7bn/events/zpe27xexpewrim27.xml"
-       }
+       },
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2453",
@@ -13784,7 +14010,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2454",
@@ -13815,7 +14042,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/alma/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2455",
@@ -13845,7 +14073,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2456",
@@ -13876,7 +14105,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/adrian/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2457",
@@ -13905,7 +14135,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/albi/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2458",
@@ -13935,7 +14166,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2459",
@@ -13965,7 +14197,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2460",
@@ -13995,7 +14228,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/alverno/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2461",
@@ -14025,7 +14259,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/trine/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2462",
@@ -14055,7 +14290,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2463",
@@ -14086,7 +14322,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/kalamazoo/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2464",
@@ -14116,7 +14353,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
-       }
+       },
+       "line": null
       }
      ],
      "roster": {
@@ -14210,7 +14448,7 @@
      "pa": 505,
      "record": "5-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T05:53:20-06:00"
+     "fetched": "2026-12-19T08:14:44-06:00"
     },
     "trine": {
      "games": [
@@ -14239,7 +14477,8 @@
         "boxscore": "https://trinethunder.com/sports/womens-basketball/stats/2026-27/baldwin-wallace/boxscore/8670",
         "recap": "https://trinethunder.com/news/2026/11/11/womens-basketball-9-thunder-sting-14-yellow-jackets-in-opener.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "trine-wbb-8671",
@@ -14266,7 +14505,8 @@
         "boxscore": "https://trinethunder.com/sports/womens-basketball/stats/2026-27/ohio-northern/boxscore/8671",
         "recap": "https://trinethunder.com/news/2026/11/14/-9-womens-basketball-rallied-past-polar-bears.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "trine-wbb-8672",
@@ -14293,7 +14533,8 @@
         "boxscore": "https://trinethunder.com/sports/womens-basketball/stats/2026-27/wisconsin-lutheran/boxscore/8672",
         "recap": "https://trinethunder.com/news/2026/11/21/womens-basketball-9-thunder-crush-wisconsin-lutheran.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "trine-wbb-8673",
@@ -14320,7 +14561,8 @@
         "boxscore": "https://trinethunder.com/sports/womens-basketball/stats/2026-27/washu/boxscore/8673",
         "recap": "https://trinethunder.com/news/2026/11/28/womens-basketball-7-thunder-toppled-by-13-washu.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "trine-wbb-8674",
@@ -14347,7 +14589,8 @@
         "boxscore": "https://trinethunder.com/sports/womens-basketball/stats/2026-27/depauw/boxscore/8674",
         "recap": "https://trinethunder.com/news/2026/11/29/-7-womens-basketball-bounces-back-over-depauw.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "trine-wbb-8675",
@@ -14374,7 +14617,8 @@
         "boxscore": "https://trinethunder.com/sports/womens-basketball/stats/2026-27/kalamazoo/boxscore/8675",
         "recap": "https://trinethunder.com/news/2026/12/5/wagner-pours-in-20-11-womens-basketball-throttles-kalamazoo-in-miaa-opener.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "trine-wbb-8676",
@@ -14401,7 +14645,8 @@
         "boxscore": "https://trinethunder.com/sports/womens-basketball/stats/2026-27/olivet/boxscore/8676",
         "recap": "https://trinethunder.com/news/2026/12/12/womens-basketball-12-thunder-wallop-comets-in-home-opener.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "trine-wbb-8678",
@@ -14428,7 +14673,8 @@
         "boxscore": "https://trinethunder.com/sports/womens-basketball/stats/2026-27/ohio-wesleyan/boxscore/8678",
         "recap": "https://trinethunder.com/news/2026/12/18/womens-basketball-thunders-past-ohio-wesleyan.aspx"
        },
-       "live_feed": null
+       "live_feed": null,
+       "line": null
       },
       {
        "id": "trine-wbb-8680",
@@ -14458,6 +14704,14 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/trine/wbball/game.json"
+       },
+       "line": {
+        "favorite": "Trine",
+        "by": 32.0,
+        "fav_score": 78,
+        "dog_score": 46,
+        "source": "The D3 Stat Lab",
+        "url": "https://thed3statlab.com/efficiency_margin.html"
        }
       },
       {
@@ -14489,7 +14743,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/hsim/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "trine-wbb-8682",
@@ -14519,7 +14774,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/mcmurry/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "trine-wbb-8683",
@@ -14549,7 +14805,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "trine-wbb-8684",
@@ -14580,7 +14837,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/hopecollege/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "trine-wbb-8685",
@@ -14610,7 +14868,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/trine/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "trine-wbb-8686",
@@ -14639,7 +14898,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/albi/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "trine-wbb-8687",
@@ -14669,7 +14929,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/trine/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "trine-wbb-8688",
@@ -14699,7 +14960,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/trine/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "trine-wbb-8689",
@@ -14728,7 +14990,8 @@
        "live_feed": {
         "type": "presto",
         "url": "https://data.prestolivestats.com/xml/9qop6oeabjj3n7bn/events/6skhfkmnczyd8w9y.xml"
-       }
+       },
+       "line": null
       },
       {
        "id": "trine-wbb-8690",
@@ -14758,7 +15021,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/trine/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "trine-wbb-8691",
@@ -14787,7 +15051,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/alma/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "trine-wbb-8692",
@@ -14817,7 +15082,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/trine/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "trine-wbb-8693",
@@ -14846,7 +15112,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/adri/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "trine-wbb-8694",
@@ -14876,7 +15143,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/trine/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "trine-wbb-8695",
@@ -14905,7 +15173,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/calvinu/wbball/game.json"
-       }
+       },
+       "line": null
       },
       {
        "id": "trine-wbb-8696",
@@ -14935,7 +15204,8 @@
        "live_feed": {
         "type": "sidearm",
         "url": "https://sidearmstats.com/trine/wbball/game.json"
-       }
+       },
+       "line": null
       }
      ],
      "roster": {
@@ -15029,7 +15299,7 @@
      "pa": 391,
      "record": "7-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-19T05:53:20-06:00"
+     "fetched": "2026-12-19T08:14:44-06:00"
     }
    },
    "poll": {
@@ -15291,19 +15561,19 @@
       "rank": 275,
       "npi": 45.67,
       "rank_change": null,
-      "bid": "AL-78",
+      "bid": "AL-74",
       "record": "4-5 qualifying",
       "preseason_rank": 248,
       "returning": "41.33%",
       "tourney_pct": "0.0%",
       "aq_pct": "0.0%",
-      "median_record": "8-18"
+      "median_record": "8-17"
      },
      "albion": {
       "rank": 184,
       "npi": 49.102,
       "rank_change": null,
-      "bid": "AL-78",
+      "bid": "AL-74",
       "record": "5-4 qualifying",
       "preseason_rank": 155,
       "returning": "63.30%",
@@ -15315,7 +15585,7 @@
       "rank": 111,
       "npi": 52.407,
       "rank_change": null,
-      "bid": "AL-78",
+      "bid": "AL-74",
       "record": "6-4 qualifying",
       "preseason_rank": 139,
       "returning": "78.38%",
@@ -15327,11 +15597,11 @@
       "rank": 90,
       "npi": 53.574,
       "rank_change": null,
-      "bid": "AL-78",
+      "bid": "AL-74",
       "record": "6-4 qualifying",
       "preseason_rank": 36,
       "returning": "67.56%",
-      "tourney_pct": "0.8%",
+      "tourney_pct": "0.7%",
       "aq_pct": "0.7%",
       "median_record": "16-11"
      },
@@ -15344,14 +15614,14 @@
       "preseason_rank": 5,
       "returning": "79.93%",
       "tourney_pct": "99.6%",
-      "aq_pct": "58.5%",
+      "aq_pct": "59.8%",
       "median_record": "25-2"
      },
      "kalamazoo": {
       "rank": 347,
       "npi": 40.684,
       "rank_change": 0,
-      "bid": "AL-78",
+      "bid": "AL-74",
       "record": "1-4 qualifying",
       "preseason_rank": 253,
       "returning": "68.11%",
@@ -15363,7 +15633,7 @@
       "rank": 385,
       "npi": 36.536,
       "rank_change": null,
-      "bid": "AL-78",
+      "bid": "AL-74",
       "record": "0-1 qualifying",
       "preseason_rank": 332,
       "returning": "48.20%",
@@ -15375,7 +15645,7 @@
       "rank": 109,
       "npi": 52.415,
       "rank_change": 0,
-      "bid": "AL-78",
+      "bid": "AL-74",
       "record": "5-3 qualifying",
       "preseason_rank": 271,
       "returning": "78.08%",
@@ -15391,8 +15661,8 @@
       "record": "7-1 qualifying",
       "preseason_rank": 6,
       "returning": "84.47%",
-      "tourney_pct": "97.3%",
-      "aq_pct": "40.6%",
+      "tourney_pct": "97.9%",
+      "aq_pct": "39.4%",
       "median_record": "24-3"
      }
     },
@@ -15811,17 +16081,17 @@
     ]
    },
    "massey": {
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "url": "https://masseyratings.com/cbw2027/ncaa-d3/ratings",
     "ranks": {
-     "adrian": 189,
-     "albion": 86,
-     "alma": 81,
+     "adrian": 184,
+     "albion": 87,
+     "alma": 85,
      "calvin": 40,
      "hope": 2,
-     "kalamazoo": 243,
+     "kalamazoo": 242,
      "olivet": 340,
-     "saintmarys": 176,
+     "saintmarys": 178,
      "trine": 7
     }
    }
