@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T15:10:13-06:00",
+ "fetched_at": "2026-12-19T15:45:18-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -853,7 +853,7 @@
      "pa": 619,
      "record": "2-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T15:10:13-06:00"
+     "fetched": "2026-12-19T15:45:18-06:00"
     },
     "albion": {
      "games": [
@@ -1674,7 +1674,7 @@
      "pa": 708,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T15:10:13-06:00"
+     "fetched": "2026-12-19T15:45:18-06:00"
     },
     "alma": {
      "games": [
@@ -2536,7 +2536,7 @@
      "pa": 766,
      "record": "4-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T15:10:13-06:00"
+     "fetched": "2026-12-19T15:45:18-06:00"
     },
     "calvin": {
      "games": [
@@ -3373,7 +3373,7 @@
      "pa": 602,
      "record": "4-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T15:10:13-06:00"
+     "fetched": "2026-12-19T15:45:18-06:00"
     },
     "hope": {
      "games": [
@@ -3617,20 +3617,15 @@
        "conference": false,
        "location": "Terre Haute, IN",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "W",
+       "pf": 68,
+       "pa": 61,
        "status": "",
        "links": {
-        "video": "https://www.indianasrn.org/Games_RHIT.php",
-        "live_stats": "https://athletics.rose-hulman.edu/sidearmstats/mbball/summary",
-        "tickets": "https://www.eventbrite.com/e/2026-2027-mens-basketball-tickets-tickets-2004470957593?aff=oddtdtcreator"
+        "boxscore": "https://athletics.hope.edu/sports/mens-basketball/stats/2026-27/rose-hulman/boxscore/18647"
        },
-       "live_feed": {
-        "type": "sidearm",
-        "url": "https://sidearmstats.com/rosehulmanit/mbball/game.json"
-       },
+       "live_feed": null,
        "line": {
         "favorite": "Hope",
         "by": 6.0,
@@ -4156,10 +4151,10 @@
        "label": "Points",
        "name": "Brendan Cargill",
        "jersey": "2",
-       "gp": "8",
-       "total": "125",
-       "avg": "15.6",
-       "line": "15.6 per game, 125 total",
+       "gp": "9",
+       "total": "127",
+       "avg": "14.1",
+       "line": "14.1 per game, 127 total",
        "position": "Guard",
        "year": "Sophomore",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Cargill_Brendan.jpg?width=200&quality=90"
@@ -4168,10 +4163,10 @@
        "label": "Points",
        "name": "Orion Yant",
        "jersey": "13",
-       "gp": "8",
-       "total": "88",
-       "avg": "11.0",
-       "line": "11.0 per game, 88 total",
+       "gp": "9",
+       "total": "95",
+       "avg": "10.6",
+       "line": "10.6 per game, 95 total",
        "position": "Forward",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Yant_Orion.jpg?width=200&quality=90"
@@ -4180,10 +4175,10 @@
        "label": "Rebounds",
        "name": "Orion Yant",
        "jersey": "13",
-       "gp": "8",
-       "total": "65",
-       "avg": "8.1",
-       "line": "8.1 per game, 65 total",
+       "gp": "9",
+       "total": "74",
+       "avg": "8.2",
+       "line": "8.2 per game, 74 total",
        "position": "Forward",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Yant_Orion.jpg?width=200&quality=90"
@@ -4192,10 +4187,10 @@
        "label": "Assists",
        "name": "Orion Yant",
        "jersey": "13",
-       "gp": "8",
-       "total": "25",
-       "avg": "3.1",
-       "line": "3.1 per game, 25 total",
+       "gp": "9",
+       "total": "26",
+       "avg": "2.9",
+       "line": "2.9 per game, 26 total",
        "position": "Forward",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Yant_Orion.jpg?width=200&quality=90"
@@ -4204,10 +4199,10 @@
        "label": "Steals",
        "name": "Jared Ryg",
        "jersey": "12",
-       "gp": "8",
-       "total": "9",
+       "gp": "9",
+       "total": "10",
        "avg": "1.1",
-       "line": "1.1 per game, 9 total",
+       "line": "1.1 per game, 10 total",
        "position": "Guard",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Ryg_Jared.jpg?width=200&quality=90"
@@ -4216,10 +4211,10 @@
        "label": "Blocks",
        "name": "Orion Yant",
        "jersey": "13",
-       "gp": "8",
-       "total": "11",
+       "gp": "9",
+       "total": "13",
        "avg": "1.4",
-       "line": "1.4 per game, 11 total",
+       "line": "1.4 per game, 13 total",
        "position": "Forward",
        "year": "Junior",
        "headshot": "https://athletics.hope.edu/images/2026/11/3/Yant_Orion.jpg?width=200&quality=90"
@@ -4227,16 +4222,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 8,
-     "wins": 6,
+     "played": 9,
+     "wins": 7,
      "losses": 2,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 619,
-     "pa": 498,
-     "record": "6-2",
+     "pf": 687,
+     "pa": 559,
+     "record": "7-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T15:10:13-06:00"
+     "fetched": "2026-12-19T15:45:18-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -5116,7 +5111,7 @@
      "pa": 675,
      "record": "5-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T15:10:13-06:00"
+     "fetched": "2026-12-19T15:45:18-06:00"
     },
     "olivet": {
      "games": [
@@ -6005,7 +6000,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T15:10:13-06:00"
+     "fetched": "2026-12-19T15:45:18-06:00"
     },
     "trine": {
      "games": [
@@ -6836,7 +6831,7 @@
      "pa": 680,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T15:10:13-06:00"
+     "fetched": "2026-12-19T15:45:18-06:00"
     }
    },
    "poll": {
@@ -8470,7 +8465,7 @@
      "pa": 726,
      "record": "4-7",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T15:10:13-06:00"
+     "fetched": "2026-12-19T15:45:18-06:00"
     },
     "albion": {
      "games": [
@@ -9302,7 +9297,7 @@
      "pa": 510,
      "record": "5-4",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T15:10:13-06:00"
+     "fetched": "2026-12-19T15:45:18-06:00"
     },
     "alma": {
      "games": [
@@ -10160,7 +10155,7 @@
      "pa": 692,
      "record": "7-4",
      "conf_record": "1-1",
-     "fetched": "2026-12-19T15:10:13-06:00"
+     "fetched": "2026-12-19T15:45:18-06:00"
     },
     "calvin": {
      "games": [
@@ -10988,7 +10983,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-19T15:10:13-06:00"
+     "fetched": "2026-12-19T15:45:18-06:00"
     },
     "hope": {
      "games": [
@@ -11832,7 +11827,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-19T15:10:13-06:00"
+     "fetched": "2026-12-19T15:45:18-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12680,7 +12675,7 @@
      "pa": 675,
      "record": "2-8",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T15:10:13-06:00"
+     "fetched": "2026-12-19T15:45:18-06:00"
     },
     "olivet": {
      "games": [
@@ -13534,7 +13529,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-19T15:10:13-06:00"
+     "fetched": "2026-12-19T15:45:18-06:00"
     },
     "saintmarys": {
      "games": [
@@ -13840,7 +13835,8 @@
        "pa": 45,
        "status": "",
        "links": {
-        "boxscore": "https://belles.saintmarys.edu/sports/womens-basketball/stats/2026-27/earlham/boxscore/2450"
+        "boxscore": "https://belles.saintmarys.edu/sports/womens-basketball/stats/2026-27/earlham/boxscore/2450",
+        "recap": "https://belles.saintmarys.edu/news/2026/12/19/basketball-belles-dominate-heading-into-christmas-break.aspx"
        },
        "live_feed": null,
        "line": {
@@ -14437,7 +14433,7 @@
      "pa": 550,
      "record": "6-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T15:10:13-06:00"
+     "fetched": "2026-12-19T15:45:18-06:00"
     },
     "trine": {
      "games": [
@@ -15288,7 +15284,7 @@
      "pa": 391,
      "record": "7-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-19T15:10:13-06:00"
+     "fetched": "2026-12-19T15:45:18-06:00"
     }
    },
    "poll": {
