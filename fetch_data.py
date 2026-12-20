@@ -680,6 +680,21 @@ def ncaa_scores(teams, sport):
     return updated
 
 
+def team_record(team):
+    """Overall and MIAA records and points from the team's finals. main() runs it after ncaa_scores(), which can
+    add finals the schedule page has not posted."""
+    played = [g for g in team["games"] if g["result"] and not g["exhibition"]]
+    conf = [g for g in played if g["conference"]]
+    team.update({
+        "played": len(played),
+        "wins": sum(g["result"] == "W" for g in played), "losses": sum(g["result"] == "L" for g in played),
+        "conf_wins": sum(g["result"] == "W" for g in conf), "conf_losses": sum(g["result"] == "L" for g in conf),
+        "pf": sum(g["pf"] for g in played), "pa": sum(g["pa"] for g in played),
+    })
+    team["record"] = f'{team["wins"]}-{team["losses"]}'
+    team["conf_record"] = f'{team["conf_wins"]}-{team["conf_losses"]}'
+
+
 def attach_feeds(games, previous_games):
     prev = {g["id"]: g for g in previous_games or []}
     for g in games:
@@ -1417,16 +1432,6 @@ def main():
                     team["games"] = prev_team.get("games", [])
                     if team["games"]:
                         out["stale"][f"{slug}-{sport}-schedule"] = prev_team.get("fetched") or previous.get("fetched_at")
-            played = [g for g in team["games"] if g["result"] and not g["exhibition"]]
-            conf = [g for g in played if g["conference"]]
-            team.update({
-                "played": len(played),
-                "wins": sum(g["result"] == "W" for g in played), "losses": sum(g["result"] == "L" for g in played),
-                "conf_wins": sum(g["result"] == "W" for g in conf), "conf_losses": sum(g["result"] == "L" for g in conf),
-                "pf": sum(g["pf"] for g in played), "pa": sum(g["pa"] for g in played),
-            })
-            team["record"] = f'{team["wins"]}-{team["losses"]}'
-            team["conf_record"] = f'{team["conf_wins"]}-{team["conf_losses"]}'
             team["roster"] = roster_info(school, cfg)
             if school["vendor"] == "presto" and not team["roster"]["players"]:
                 # roster_info reads a refused page as an empty roster. The Mac's copy says what is posted.
@@ -1460,6 +1465,8 @@ def main():
             ncaa_scores(block["teams"], sport)
         except (urllib.error.URLError, TimeoutError, ValueError, KeyError, TypeError) as exc:
             out["errors"].append(f"NCAA.com scoreboard {sport}: {type(exc).__name__}: {exc}")
+        for team in block["teams"].values():
+            team_record(team)
         try:
             datacast_lines(block["teams"], sport, prev_sport)
         except (urllib.error.URLError, TimeoutError, ValueError, StopIteration, IndexError) as exc:
