@@ -812,7 +812,13 @@ def cross_fill(teams, sport):
             opp = g["opponent"].get("slug")
             twin = index.get((opp, eastern_day(g), slug)) if opp else None
             if twin:
-                if not g["live_feed"] and g["state"] != "post":
+                # The other member's copy of an Olivet game has a Sidearm game id, so feed_fits() cannot test it
+                # alone. A Presto feed on it must be the Olivet copy's event. Trine's copy of the 2027-02-20 game
+                # kept the feed of Olivet's 2026-11-06 Franklin game and copied it back to Olivet's copy.
+                fits = lambda feed: feed_fits(g, feed) and feed_fits(twin, feed)
+                if g["live_feed"] and not fits(g["live_feed"]):
+                    g["live_feed"] = None
+                if not g["live_feed"] and g["state"] != "post" and twin["live_feed"] and fits(twin["live_feed"]):
                     g["live_feed"] = twin["live_feed"]
                 # The host's copy wins for tipoff, gym, and stream, the same rule hub_host_listings() applies to
                 # non-member hosts. The away school's page often lists only the city.
