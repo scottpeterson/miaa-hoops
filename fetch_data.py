@@ -571,6 +571,115 @@ def hub_feeds(teams, sport, hub):
     return found
 
 
+# ---------------------------------------------------------------- NCAA.com scoreboard
+# Some games have no Sidearm or Presto feed. Olivet vs Saint John's (Minn.) in Naples, Fla., on 2026-12-20 was run by
+# the host high school's crew, and Saint John's linked its live stats to ncaa.com/game/6669241. The NCAA.com
+# scoreboard answers browsers only from https://www.ncaa.com, so the page cannot read it. Each update run reads it
+# here and writes the score into the game record.
+NCAA_GRAPHQL = "https://sdataprod.ncaa.com/"
+NCAA_SCOREBOARD = "https://www.ncaa.com/scoreboard/{sport_url}/d3"
+NCAA_SPORT = {"mbb": ("MBB", "basketball-men"), "wbb": ("WBB", "basketball-women")}
+NCAA_CONTESTS_HASH = "4bcb5e6432fa9da365c0c19af01b1f9015cc7eb5c21e7af2dba308784a166df7"  # GetContests_web, 2026-12-20
+_ncaa_hash = None
+
+
+def ncaa_contests_hash(sport):
+    """The persisted-query hash of GetContests_web. NCAA.com prints the current one in its scoreboard page. The
+    constant is the fallback when the page cannot be read."""
+    global _ncaa_hash
+    if _ncaa_hash is None:
+        try:
+            page = html.unescape(get(NCAA_SCOREBOARD.format(sport_url=NCAA_SPORT[sport][1])))
+            m = re.search(r'"GetContests_web"\s*:\s*"([0-9a-f]{64})"', page)
+            _ncaa_hash = m.group(1) if m else NCAA_CONTESTS_HASH
+        except (urllib.error.URLError, TimeoutError):
+            _ncaa_hash = NCAA_CONTESTS_HASH
+    return _ncaa_hash
+
+
+def ncaa_contests(sport, day):
+    """Every Division III contest NCAA.com lists for one sport on one Eastern date (YYYY-MM-DD)."""
+    year, month, dom = (int(x) for x in day.split("-"))
+    variables = {"sportCode": NCAA_SPORT[sport][0], "division": 3, "seasonYear": year if month >= 7 else year - 1,
+                 "contestDate": f"{month:02d}/{dom:02d}/{year}", "week": None}
+    extensions = {"persistedQuery": {"version": 1, "sha256Hash": ncaa_contests_hash(sport)}}
+    query = urllib.parse.urlencode({"meta": "GetContests_web", "extensions": json.dumps(extensions, separators=(",", ":")),
+                                    "variables": json.dumps(variables, separators=(",", ":"))})
+    body = get(f"{NCAA_GRAPHQL}?{query}", as_json=True)
+    if body.get("errors"):
+        raise ValueError(f"NCAA.com scoreboard: {body['errors'][0].get('message', body['errors'][0])}")
+    return (body.get("data") or {}).get("contests") or []
+
+
+def ncaa_status(contest, sport):
+    """The page's status text for a live NCAA.com contest: "3:46 1st half", "Halftime", "End of 1st quarter",
+    "2:10 OT", "1:05 OT2". progress() in build_site.py reads the same forms."""
+    regulation = 2 if sport == "mbb" else 4
+    unit = "half" if regulation == 2 else "quarter"
+    period = (contest.get("currentPeriod") or "").strip().upper()
+    clock = (contest.get("contestClock") or "").strip()
+    m = re.match(r"0?(\d+):(\d\d)$", clock)
+    clock_text = f"{int(m.group(1))}:{m.group(2)}" if m else ""
+    if period in ("HALF", "HALFTIME"):
+        return "Halftime"
+    p = re.match(r"([1-4])(?:ST|ND|RD|TH)$", period)
+    if p:
+        n = int(p.group(1))
+        label = f'{("1st", "2nd", "3rd", "4th")[n - 1]} {unit}'
+        if clock_text in ("", "0:00"):
+            return "Halftime" if n == regulation // 2 else f"End of {label}"
+        return f"{clock_text} {label}"
+    o = re.match(r"(\d*)OT$", period)
+    if o:
+        ot = f'OT{o.group(1)}' if o.group(1) and o.group(1) != "1" else "OT"
+        return f"{clock_text} {ot}".strip()
+    return (contest.get("finalMessage") or "").strip().capitalize()
+
+
+def ncaa_scores(teams, sport):
+    """Score and status from the NCAA.com scoreboard for every member game played yesterday or today (Eastern) that
+    the schedule page does not call final. A contest matches a game when its date is the game's Eastern date, its
+    tipoff is within 6 hours of the game's (a TBA game skips that test), one side names the member, and the other
+    side shares a word of two or more letters with the opponent. Returns the number of games updated."""
+    by_slug = {s["slug"]: s for s in SCHOOLS}
+    today = now().astimezone(EASTERN).date()
+    days = {today.isoformat(), (today - timedelta(days=1)).isoformat()}
+    wanted = [(slug, g) for slug, team in teams.items() for g in team["games"]
+              if g["state"] != "post" and eastern_day(g) in days]
+    if not wanted:
+        return 0
+    contests = {day: ncaa_contests(sport, day) for day in sorted({eastern_day(g) for _, g in wanted})}
+    long_words = lambda name: {w for w in name_words(name) if len(w) > 1}
+    updated = 0
+    for slug, g in wanted:
+        us, them = long_words(by_slug[slug]["name"]), long_words(g["opponent"]["name"])
+        ours = datetime.fromisoformat(g["date"].replace("Z", "+00:00"))
+        for c in contests[eastern_day(g)]:
+            sides = c.get("teams") or []
+            if len(sides) != 2 or (not g["time_tbd"] and c.get("startTimeEpoch")
+                                   and abs(datetime.fromtimestamp(int(c["startTimeEpoch"]), timezone.utc) - ours) > timedelta(hours=6)):
+                continue
+            mine = next((t for t in sides if us and us <= long_words(t.get("nameShort"))), None)
+            other = next((t for t in sides if t is not mine), None)
+            if not mine or not them & long_words(other.get("nameShort")):
+                continue
+            state = c.get("gameState")
+            if state not in ("I", "F") or mine.get("score") is None or other.get("score") is None:
+                break
+            g["pf"], g["pa"] = int(mine["score"]), int(other["score"])
+            g["links"].setdefault("live_stats", f'https://www.ncaa.com{c.get("url") or "/game/" + str(c.get("contestId"))}')
+            if state == "I":
+                g["state"], g["status"] = "in", ncaa_status(c, sport)
+            else:
+                g["state"] = "post"
+                g["result"] = "W" if g["pf"] > g["pa"] else "L" if g["pf"] < g["pa"] else "T"
+                g["status"] = "Final (OT)" if "OT" in (c.get("finalMessage") or "").upper() else ""
+                g["live_feed"] = None
+            updated += 1
+            break
+    return updated
+
+
 def attach_feeds(games, previous_games):
     prev = {g["id"]: g for g in previous_games or []}
     for g in games:
@@ -1347,6 +1456,10 @@ def main():
             hub_feeds(block["teams"], sport, hub)
         except (urllib.error.URLError, TimeoutError, ValueError) as exc:
             out["errors"].append(f"Sidearm hub: {exc}")
+        try:
+            ncaa_scores(block["teams"], sport)
+        except (urllib.error.URLError, TimeoutError, ValueError, KeyError, TypeError) as exc:
+            out["errors"].append(f"NCAA.com scoreboard {sport}: {type(exc).__name__}: {exc}")
         try:
             datacast_lines(block["teams"], sport, prev_sport)
         except (urllib.error.URLError, TimeoutError, ValueError, StopIteration, IndexError) as exc:
