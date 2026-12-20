@@ -1292,9 +1292,21 @@ def datacast_lines(teams, sport, prev_sport):
                     break
             if not line and g["state"] == "in":
                 line = previous.get(g["id"])
+            if local_day == today and not line and preds and not g.get("exhibition"):
+                miss_line("D3 Datacast", sport, by_slug[slug]["name"], g, ours, [(r[0].strip(), r[3].strip()) for r in preds])
             g["line"] = line
             found += bool(line)
     return found
+
+
+def miss_line(source, sport, member, g, ours, pairs):
+    """Lists a game of today's that got no line from a source that has games today. A non-match is a fault to
+    find: on 2026-12-20 Olivet at Saint John's (Minn.) got no D3 Datacast line because name_words split "John's",
+    and nothing reported it. The warning names the source's rows for the member, so the cause shows: a name the
+    match misses (fix name_words or the source name) or a game the source does not list."""
+    theirs = [f"{a} at {h}" for a, h in pairs if ours in (a, h)]
+    where = f"its rows for {ours}: {'; '.join(theirs)}" if theirs else f"no row names {ours!r} among its {len(pairs)} games"
+    WARNINGS.append(f"{source} lines {sport}: no line for {member} vs {g['opponent']['name']}; {where}")
 
 
 TONIGHT_SLATE = "https://www.tonightind3wbb.com/slates/{day}.json"  # fetch only: the page credits The D3 Stat Lab
@@ -1343,6 +1355,12 @@ def statlab_lines(teams, prev_sport):
                     break
             if not line and g["state"] == "in":
                 line = previous.get(g["id"])
+            if local_day == today and not line and slate.get("games") and not g.get("exhibition"):
+                # A game the slate lists that the model does not rate has no line by design.
+                listed = [s for s in slate["games"] if ours in (s["home"], s["away"])
+                          and name_words(g["opponent"]["name"]) & name_words(s["away"] if ours == s["home"] else s["home"])]
+                if not any(not s.get("modeled") or s.get("division") for s in listed):
+                    miss_line("Stat Lab", "wbb", by_slug[slug]["name"], g, ours, [(s["away"], s["home"]) for s in slate["games"]])
             g["line"] = line
             found += bool(line)
     return found
