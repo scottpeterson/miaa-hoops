@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T23:51:27-06:00",
+ "fetched_at": "2026-12-20T12:58:02-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -236,10 +236,10 @@
      "conference": false,
      "location": "",
      "note": "",
-     "state": "pre",
-     "result": null,
-     "pf": null,
-     "pa": null,
+     "state": "post",
+     "result": "W",
+     "pf": 69,
+     "pa": 54,
      "status": "",
      "links": {
       "live_stats": "https://prestolivestats.com/ya5s58navki9037d/6712gh8zysysm7ao",
@@ -264,14 +264,15 @@
      "conference": false,
      "location": "",
      "note": "",
-     "state": "pre",
-     "result": null,
-     "pf": null,
-     "pa": null,
+     "state": "post",
+     "result": "W",
+     "pf": 79,
+     "pa": 43,
      "status": "",
      "links": {
       "live_stats": "https://prestolivestats.com/ya5s58navki9037d/kkdywqpo772chsqp",
-      "video": "https://www.olivetcomets.com/links/yp4uv6"
+      "video": "https://www.olivetcomets.com/links/yp4uv6",
+      "boxscore": "https://www.olivetcomets.com/sports/mbkb/2026-27/boxscores/20261219_kkdy.xml"
      },
      "live_feed": null
     },
@@ -1027,14 +1028,15 @@
      "conference": true,
      "location": "",
      "note": "",
-     "state": "pre",
-     "result": null,
-     "pf": null,
-     "pa": null,
+     "state": "post",
+     "result": "L",
+     "pf": 48,
+     "pa": 104,
      "status": "",
      "links": {
       "live_stats": "https://www.olivetcomets.com/links/j7zu6c",
-      "video": "https://www.olivetcomets.com/links/iamyk9"
+      "video": "https://www.olivetcomets.com/links/iamyk9",
+      "boxscore": "https://www.olivetcomets.com/sports/wbkb/2026-27/boxscores/20261212_jwt5.xml"
      },
      "live_feed": null
     },
@@ -1054,10 +1056,10 @@
      "conference": false,
      "location": "",
      "note": "",
-     "state": "pre",
-     "result": null,
-     "pf": null,
-     "pa": null,
+     "state": "post",
+     "result": "L",
+     "pf": 46,
+     "pa": 56,
      "status": "",
      "links": {
       "live_stats": "https://prestolivestats.com/9qop6oeabjj3n7bn/c044v882higey4fb",
