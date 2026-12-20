@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T13:47:47-06:00",
+ "fetched_at": "2026-12-20T15:45:09-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -292,13 +292,14 @@
      "conference": false,
      "location": "",
      "note": "",
-     "state": "pre",
-     "result": null,
-     "pf": null,
-     "pa": null,
+     "state": "post",
+     "result": "L",
+     "pf": 70,
+     "pa": 72,
      "status": "",
      "links": {
-      "video": "https://www.olivetcomets.com/links/yp4uv6"
+      "video": "https://www.olivetcomets.com/links/yp4uv6",
+      "boxscore": "https://www.olivetcomets.com/sports/mbkb/2026-27/boxscores/20261220_x67m.xml"
      },
      "live_feed": null
     },
