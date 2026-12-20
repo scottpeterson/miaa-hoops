@@ -429,6 +429,54 @@ def presto_schedule(school, sport, cfg):
     return sorted(games, key=lambda g: g["date"])
 
 
+def presto_ical_finals(cfg):
+    """Finals from the school's Presto iCal feed (schedule?print=ical), keyed by Presto event id. Each value is
+    (our score, their score, OT text, box score URL or None).
+
+    From 2026-12-07 to 2026-12-20 the Mac read Olivet's men's schedule page without an error, but the page it got
+    had no result after 2026-12-05. Chrome showed the 2026-12-12 Loras and 2026-12-19 Buffalo State results. The
+    iCal feed had them, and it answered while the schedule page answered with the WAF challenge. The feed lists
+    Olivet's score first in every game ("Olivet at Wis.-Whitewater (62-69)", "Loras (Iowa) vs. Olivet (69-54)"), so
+    no result letter is needed. Returns {} when the school has no iCal URL or the read fails."""
+    url = cfg.get("ical_url")
+    if not url:
+        return {}
+    try:
+        body = get(url)
+    except (urllib.error.URLError, TimeoutError, ValueError):
+        return {}
+    body = re.sub(r"\r?\n[ \t]", "", body)  # RFC 5545 folds long lines; a folded line starts with a space
+    finals = {}
+    for event in re.findall(r"BEGIN:VEVENT(.*?)END:VEVENT", body, re.S):
+        fields = dict(re.findall(r"^([A-Z-]+)(?:;[^:\n]*)?:(.*)$", event, re.M))
+        uid = (fields.get("UID") or "").split("@")[0]
+        desc = (fields.get("DESCRIPTION") or "").replace("\\,", ",")
+        m = re.search(r",\s*Final(?:\s*\(([^)]*OT[^)]*)\))?\s*,\s*(\d{1,3})-(\d{1,3})\s*$", desc)
+        if not uid or not m:
+            continue
+        box = fields.get("URL", "").strip()
+        box = absolute(box, url) if "/boxscores/" in box else None
+        finals[uid] = (int(m.group(2)), int(m.group(3)), m.group(1) or "", box)
+    return finals
+
+
+def apply_ical_finals(games, finals):
+    """Writes iCal finals into games the schedule page still shows as not played. A Presto game's id ends with its
+    event id. Returns the number of games changed."""
+    changed = 0
+    for g in games:
+        final = finals.get(g["id"].rsplit("-", 1)[-1])
+        if not final or g["state"] == "post":
+            continue
+        pf, pa, ot, box = final
+        g.update({"state": "post", "pf": pf, "pa": pa, "result": "W" if pf > pa else "L" if pf < pa else "T",
+                  "status": "Final (OT)" if ot else "", "live_feed": None})
+        if box:
+            g["links"]["boxscore"] = box
+        changed += 1
+    return changed
+
+
 # ---------------------------------------------------------------- live feeds
 
 _feed_cache = {}
@@ -695,13 +743,26 @@ def team_record(team):
     team["conf_record"] = f'{team["conf_wins"]}-{team["conf_losses"]}'
 
 
+def feed_fits(g, feed):
+    """False for a Presto feed of a different Presto game. A Presto feed covers one event
+    (data.prestolivestats.com/xml/<site>/events/<event>.xml), and an Olivet game's id ends with its event id.
+    From 2026-12-07 to 2026-12-20, Olivet vs Saint John's (Minn.) carried the feed of the 2026-12-12 Loras game.
+    A Sidearm feed covers a school's court, so it fits any game played there."""
+    if not feed or feed.get("type") != "presto":
+        return bool(feed)
+    event = re.search(r"/events/([^/.]+)\.xml", feed.get("url") or "")
+    own = g["id"].rsplit("-", 1)[-1]
+    return not event or not re.fullmatch(r"[a-z0-9]{16}", own) or event.group(1) == own
+
+
 def attach_feeds(games, previous_games):
     prev = {g["id"]: g for g in previous_games or []}
     for g in games:
         if g["state"] == "post":
             g["live_feed"] = None
             continue
-        g["live_feed"] = live_feed(g["links"].get("live_stats")) or (prev.get(g["id"]) or {}).get("live_feed")
+        feed = live_feed(g["links"].get("live_stats")) or (prev.get(g["id"]) or {}).get("live_feed")
+        g["live_feed"] = feed if feed_fits(g, feed) else None
 
 
 def eastern_day(g):
@@ -736,11 +797,12 @@ def cross_fill(teams, sport):
         cfg = by_slug[slug]["sports"][sport]
         own_feed[slug] = live_feed(cfg.get("live_stats_url"))
         if not own_feed[slug]:
+            # Only a Sidearm feed covers the school's court. A Presto feed covers one game (see feed_fits()).
             for g in team["games"]:
-                if g["live_feed"] and g["home"] and not g["neutral"]:
+                if g["live_feed"] and g["live_feed"].get("type") == "sidearm" and g["home"] and not g["neutral"]:
                     own_feed[slug] = g["live_feed"]
                     break
-        own_feed = {k: v for k, v in own_feed.items() if v}
+        own_feed = {k: v for k, v in own_feed.items() if v and v.get("type") == "sidearm"}
     index = {}
     for slug, team in teams.items():
         for g in team["games"]:
@@ -1372,6 +1434,9 @@ def presto_snapshot():
                 old, _ = presto_cached(school["slug"], sport, "games")
                 if old:
                     entry["games"] = old
+            fixed = apply_ical_finals(entry.get("games", []), presto_ical_finals(cfg))
+            if fixed:
+                print(f"{school['name']} {sport}: {fixed} final(s) from the iCal feed that the schedule page did not show")
             entry["roster"] = roster_info(school, cfg)
             if not entry["roster"]["players"]:
                 old, _ = presto_cached(school["slug"], sport, "roster")

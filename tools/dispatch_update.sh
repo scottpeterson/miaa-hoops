@@ -26,6 +26,31 @@ case $month in
 esac
 [ $window = 1 ] && gap=1500 || gap=21000
 
+# A member game in progress needs runs at any hour. Olivet vs Saint John's (Minn.) tipped at 1 PM Eastern on
+# Sunday 2026-12-20, outside every window, so the next run was hours away. Its only live score was the NCAA.com
+# scoreboard, which only a run reads. A game is in progress from 15 minutes before tipoff to 3 hours after,
+# until the data calls it final. During one, a run is due every 9 minutes (each launchd tick).
+if [ -d "$RUNNER/.git" ]; then
+  git -C "$RUNNER" pull -q --rebase origin main 2>/dev/null
+  live=$(/usr/bin/python3 - "$RUNNER/data/season.json" <<'PY'
+import datetime, json, sys
+try:
+    data = json.load(open(sys.argv[1]))
+except (OSError, ValueError):
+    sys.exit()
+now = datetime.datetime.now(datetime.timezone.utc)
+for block in data.get("sports", {}).values():
+    for team in block.get("teams", {}).values():
+        for g in team.get("games", []):
+            tip = datetime.datetime.fromisoformat(g["date"].replace("Z", "+00:00"))
+            if g.get("state") != "post" and not g.get("time_tbd") and tip - datetime.timedelta(minutes=15) <= now <= tip + datetime.timedelta(hours=3):
+                print("live")
+                sys.exit()
+PY
+)
+  [ "$live" = live ] && gap=540
+fi
+
 runs=$("$GH" run list -R "$REPO" --workflow update.yml --limit 5 --json status,createdAt) || exit 1
 due=$(/usr/bin/python3 - "$runs" "$gap" <<'PY'
 import datetime, json, sys
