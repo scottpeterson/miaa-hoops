@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T21:28:49-06:00",
+ "fetched_at": "2026-12-19T22:00:12-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -853,7 +853,7 @@
      "pa": 619,
      "record": "2-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T21:28:49-06:00"
+     "fetched": "2026-12-19T22:00:12-06:00"
     },
     "albion": {
      "games": [
@@ -1674,7 +1674,7 @@
      "pa": 708,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T21:28:49-06:00"
+     "fetched": "2026-12-19T22:00:12-06:00"
     },
     "alma": {
      "games": [
@@ -2536,7 +2536,7 @@
      "pa": 766,
      "record": "4-6",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T21:28:49-06:00"
+     "fetched": "2026-12-19T22:00:12-06:00"
     },
     "calvin": {
      "games": [
@@ -3370,7 +3370,7 @@
      "pa": 665,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T21:28:49-06:00"
+     "fetched": "2026-12-19T22:00:12-06:00"
     },
     "hope": {
      "games": [
@@ -4229,7 +4229,7 @@
      "pa": 559,
      "record": "7-2",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T21:28:49-06:00"
+     "fetched": "2026-12-19T22:00:12-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -5109,7 +5109,7 @@
      "pa": 675,
      "record": "5-4",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T21:28:49-06:00"
+     "fetched": "2026-12-19T22:00:12-06:00"
     },
     "olivet": {
      "games": [
@@ -5998,7 +5998,7 @@
      "pa": 564,
      "record": "5-3",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T21:28:49-06:00"
+     "fetched": "2026-12-19T22:00:12-06:00"
     },
     "trine": {
      "games": [
@@ -6829,7 +6829,7 @@
      "pa": 680,
      "record": "4-5",
      "conf_record": "0-0",
-     "fetched": "2026-12-19T21:28:49-06:00"
+     "fetched": "2026-12-19T22:00:12-06:00"
     }
    },
    "poll": {
@@ -8459,7 +8459,7 @@
      "pa": 799,
      "record": "4-8",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T21:28:49-06:00"
+     "fetched": "2026-12-19T22:00:12-06:00"
     },
     "albion": {
      "games": [
@@ -8731,14 +8731,13 @@
        "conference": false,
        "location": "Naples, FL, Community School of Naples",
        "note": "",
-       "state": "pre",
-       "result": null,
-       "pf": null,
-       "pa": null,
+       "state": "post",
+       "result": "W",
+       "pf": 65,
+       "pa": 48,
        "status": "",
        "links": {
-        "video": "https://fan.hudl.com/usa/fl/naples/organization/23756/comm-school-naples-high-school",
-        "live_stats": "https://www.ncaa.com/game/6664584"
+        "boxscore": "https://gobrits.com/sports/womens-basketball/stats/2026-27/penn-college/boxscore/7953"
        },
        "live_feed": null,
        "line": {
@@ -9211,34 +9210,34 @@
        "label": "Points",
        "name": "Khaleeya Cook",
        "jersey": "3",
-       "gp": "9",
-       "total": "94",
-       "avg": "10.4",
-       "line": "10.4 per game, 94 total",
+       "gp": "10",
+       "total": "102",
+       "avg": "10.2",
+       "line": "10.2 per game, 102 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://gobrits.com/images/2026/9/15/Cook_Khaleeya.jpg?width=200&quality=90"
       },
       {
        "label": "Points",
-       "name": "Alex Botbyl",
-       "jersey": "34",
-       "gp": "9",
-       "total": "52",
-       "avg": "5.8",
-       "line": "5.8 per game, 52 total",
-       "position": "C",
+       "name": "Ameera Jenkins",
+       "jersey": "4",
+       "gp": "10",
+       "total": "68",
+       "avg": "6.8",
+       "line": "6.8 per game, 68 total",
+       "position": "G",
        "year": "First-year",
-       "headshot": "https://gobrits.com/images/2026/9/15/Botbyl_Alex.jpg?width=200&quality=90"
+       "headshot": "https://gobrits.com/images/2026/9/15/Jenkins_Ameera.jpg?width=200&quality=90"
       },
       {
        "label": "Rebounds",
        "name": "Khaleeya Cook",
        "jersey": "3",
-       "gp": "9",
-       "total": "65",
-       "avg": "7.2",
-       "line": "7.2 per game, 65 total",
+       "gp": "10",
+       "total": "71",
+       "avg": "7.1",
+       "line": "7.1 per game, 71 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://gobrits.com/images/2026/9/15/Cook_Khaleeya.jpg?width=200&quality=90"
@@ -9247,10 +9246,10 @@
        "label": "Assists",
        "name": "Khaleeya Cook",
        "jersey": "3",
-       "gp": "9",
-       "total": "27",
+       "gp": "10",
+       "total": "30",
        "avg": "3.0",
-       "line": "3.0 per game, 27 total",
+       "line": "3.0 per game, 30 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://gobrits.com/images/2026/9/15/Cook_Khaleeya.jpg?width=200&quality=90"
@@ -9259,10 +9258,10 @@
        "label": "Steals",
        "name": "Khaleeya Cook",
        "jersey": "3",
-       "gp": "9",
+       "gp": "10",
        "total": "26",
-       "avg": "2.9",
-       "line": "2.9 per game, 26 total",
+       "avg": "2.6",
+       "line": "2.6 per game, 26 total",
        "position": "G",
        "year": "Junior",
        "headshot": "https://gobrits.com/images/2026/9/15/Cook_Khaleeya.jpg?width=200&quality=90"
@@ -9271,10 +9270,10 @@
        "label": "Blocks",
        "name": "Alex Botbyl",
        "jersey": "34",
-       "gp": "9",
+       "gp": "10",
        "total": "7",
-       "avg": "0.8",
-       "line": "0.8 per game, 7 total",
+       "avg": "0.7",
+       "line": "0.7 per game, 7 total",
        "position": "C",
        "year": "First-year",
        "headshot": "https://gobrits.com/images/2026/9/15/Botbyl_Alex.jpg?width=200&quality=90"
@@ -9282,16 +9281,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 9,
-     "wins": 5,
+     "played": 10,
+     "wins": 6,
      "losses": 4,
      "conf_wins": 1,
      "conf_losses": 2,
-     "pf": 541,
-     "pa": 510,
-     "record": "5-4",
+     "pf": 606,
+     "pa": 558,
+     "record": "6-4",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T21:28:49-06:00"
+     "fetched": "2026-12-19T22:00:12-06:00"
     },
     "alma": {
      "games": [
@@ -10149,7 +10148,7 @@
      "pa": 692,
      "record": "7-4",
      "conf_record": "1-1",
-     "fetched": "2026-12-19T21:28:49-06:00"
+     "fetched": "2026-12-19T22:00:12-06:00"
     },
     "calvin": {
      "games": [
@@ -10977,7 +10976,7 @@
      "pa": 510,
      "record": "6-4",
      "conf_record": "2-0",
-     "fetched": "2026-12-19T21:28:49-06:00"
+     "fetched": "2026-12-19T22:00:12-06:00"
     },
     "hope": {
      "games": [
@@ -11821,7 +11820,7 @@
      "pa": 567,
      "record": "10-0",
      "conf_record": "3-0",
-     "fetched": "2026-12-19T21:28:49-06:00"
+     "fetched": "2026-12-19T22:00:12-06:00"
     },
     "kalamazoo": {
      "games": [
@@ -12669,7 +12668,7 @@
      "pa": 675,
      "record": "2-8",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T21:28:49-06:00"
+     "fetched": "2026-12-19T22:00:12-06:00"
     },
     "olivet": {
      "games": [
@@ -13523,7 +13522,7 @@
      "pa": 589,
      "record": "0-8",
      "conf_record": "0-2",
-     "fetched": "2026-12-19T21:28:49-06:00"
+     "fetched": "2026-12-19T22:00:12-06:00"
     },
     "saintmarys": {
      "games": [
@@ -14427,7 +14426,7 @@
      "pa": 550,
      "record": "6-3",
      "conf_record": "1-2",
-     "fetched": "2026-12-19T21:28:49-06:00"
+     "fetched": "2026-12-19T22:00:12-06:00"
     },
     "trine": {
      "games": [
@@ -15275,7 +15274,7 @@
      "pa": 448,
      "record": "8-1",
      "conf_record": "2-0",
-     "fetched": "2026-12-19T21:28:49-06:00"
+     "fetched": "2026-12-19T22:00:12-06:00"
     }
    },
    "poll": {
