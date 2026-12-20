@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T12:33:27-06:00",
+ "fetched_at": "2026-12-20T12:36:53-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -844,6 +844,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
+     "fetched": "2026-12-20T12:36:53-06:00",
      "played": 8,
      "wins": 2,
      "losses": 6,
@@ -852,8 +853,7 @@
      "pf": 590,
      "pa": 619,
      "record": "2-6",
-     "conf_record": "0-0",
-     "fetched": "2026-12-20T12:33:27-06:00"
+     "conf_record": "0-0"
     },
     "albion": {
      "games": [
@@ -1674,6 +1674,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
+     "fetched": "2026-12-20T12:36:53-06:00",
      "played": 9,
      "wins": 4,
      "losses": 5,
@@ -1682,8 +1683,7 @@
      "pf": 644,
      "pa": 708,
      "record": "4-5",
-     "conf_record": "0-0",
-     "fetched": "2026-12-20T12:33:27-06:00"
+     "conf_record": "0-0"
     },
     "alma": {
      "games": [
@@ -2536,6 +2536,7 @@
       }
      ],
      "stats_season": "2026-27",
+     "fetched": "2026-12-20T12:36:53-06:00",
      "played": 10,
      "wins": 4,
      "losses": 6,
@@ -2544,8 +2545,7 @@
      "pf": 757,
      "pa": 766,
      "record": "4-6",
-     "conf_record": "0-0",
-     "fetched": "2026-12-20T12:33:27-06:00"
+     "conf_record": "0-0"
     },
     "calvin": {
      "games": [
@@ -3361,6 +3361,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
+     "fetched": "2026-12-20T12:36:53-06:00",
      "played": 9,
      "wins": 4,
      "losses": 5,
@@ -3369,8 +3370,7 @@
      "pf": 666,
      "pa": 665,
      "record": "4-5",
-     "conf_record": "0-0",
-     "fetched": "2026-12-20T12:33:27-06:00"
+     "conf_record": "0-0"
     },
     "hope": {
      "games": [
@@ -4211,6 +4211,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
+     "fetched": "2026-12-20T12:36:53-06:00",
      "played": 9,
      "wins": 7,
      "losses": 2,
@@ -4219,8 +4220,7 @@
      "pf": 687,
      "pa": 559,
      "record": "7-2",
-     "conf_record": "0-0",
-     "fetched": "2026-12-20T12:33:27-06:00"
+     "conf_record": "0-0"
     },
     "kalamazoo": {
      "games": [
@@ -5082,6 +5082,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
+     "fetched": "2026-12-20T12:36:53-06:00",
      "played": 9,
      "wins": 5,
      "losses": 4,
@@ -5090,8 +5091,7 @@
      "pf": 687,
      "pa": 675,
      "record": "5-4",
-     "conf_record": "0-0",
-     "fetched": "2026-12-20T12:33:27-06:00"
+     "conf_record": "0-0"
     },
     "olivet": {
      "games": [
@@ -5398,9 +5398,9 @@
        "note": "",
        "state": "in",
        "result": null,
-       "pf": 26,
-       "pa": 24,
-       "status": "3:28 1st half",
+       "pf": 29,
+       "pa": 27,
+       "status": "1:02 1st half",
        "links": {
         "video": "https://www.olivetcomets.com/links/yp4uv6",
         "live_stats": "https://www.ncaa.com/game/6669241"
@@ -5960,16 +5960,16 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "played": 8,
-     "wins": 5,
+     "fetched": "2026-12-20T12:36:53-06:00",
+     "played": 9,
+     "wins": 6,
      "losses": 3,
      "conf_wins": 0,
      "conf_losses": 0,
-     "pf": 628,
-     "pa": 564,
-     "record": "5-3",
-     "conf_record": "0-0",
-     "fetched": "2026-12-20T12:33:27-06:00"
+     "pf": 707,
+     "pa": 607,
+     "record": "6-3",
+     "conf_record": "0-0"
     },
     "trine": {
      "games": [
@@ -6791,6 +6791,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
+     "fetched": "2026-12-20T12:36:53-06:00",
      "played": 9,
      "wins": 4,
      "losses": 5,
@@ -6799,8 +6800,7 @@
      "pf": 731,
      "pa": 680,
      "record": "4-5",
-     "conf_record": "0-0",
-     "fetched": "2026-12-20T12:33:27-06:00"
+     "conf_record": "0-0"
     }
    },
    "poll": {
@@ -8414,6 +8414,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
+     "fetched": "2026-12-20T12:36:53-06:00",
      "played": 12,
      "wins": 4,
      "losses": 8,
@@ -8422,8 +8423,7 @@
      "pf": 764,
      "pa": 799,
      "record": "4-8",
-     "conf_record": "1-2",
-     "fetched": "2026-12-20T12:33:27-06:00"
+     "conf_record": "1-2"
     },
     "albion": {
      "games": [
@@ -9246,6 +9246,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
+     "fetched": "2026-12-20T12:36:53-06:00",
      "played": 10,
      "wins": 6,
      "losses": 4,
@@ -9254,8 +9255,7 @@
      "pf": 606,
      "pa": 558,
      "record": "6-4",
-     "conf_record": "1-2",
-     "fetched": "2026-12-20T12:33:27-06:00"
+     "conf_record": "1-2"
     },
     "alma": {
      "games": [
@@ -10097,6 +10097,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
+     "fetched": "2026-12-20T12:36:53-06:00",
      "played": 11,
      "wins": 7,
      "losses": 4,
@@ -10105,8 +10106,7 @@
      "pf": 754,
      "pa": 692,
      "record": "7-4",
-     "conf_record": "1-1",
-     "fetched": "2026-12-20T12:33:27-06:00"
+     "conf_record": "1-1"
     },
     "calvin": {
      "games": [
@@ -10925,6 +10925,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
+     "fetched": "2026-12-20T12:36:53-06:00",
      "played": 10,
      "wins": 6,
      "losses": 4,
@@ -10933,8 +10934,7 @@
      "pf": 536,
      "pa": 510,
      "record": "6-4",
-     "conf_record": "2-0",
-     "fetched": "2026-12-20T12:33:27-06:00"
+     "conf_record": "2-0"
     },
     "hope": {
      "games": [
@@ -11769,6 +11769,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
+     "fetched": "2026-12-20T12:36:53-06:00",
      "played": 10,
      "wins": 10,
      "losses": 0,
@@ -11777,8 +11778,7 @@
      "pf": 775,
      "pa": 567,
      "record": "10-0",
-     "conf_record": "3-0",
-     "fetched": "2026-12-20T12:33:27-06:00"
+     "conf_record": "3-0"
     },
     "kalamazoo": {
      "games": [
@@ -12610,6 +12610,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
+     "fetched": "2026-12-20T12:36:53-06:00",
      "played": 10,
      "wins": 2,
      "losses": 8,
@@ -12618,8 +12619,7 @@
      "pf": 585,
      "pa": 675,
      "record": "2-8",
-     "conf_record": "1-2",
-     "fetched": "2026-12-20T12:33:27-06:00"
+     "conf_record": "1-2"
     },
     "olivet": {
      "games": [
@@ -13464,6 +13464,7 @@
       }
      ],
      "stats_season": "2026-27",
+     "fetched": "2026-12-20T12:36:53-06:00",
      "played": 8,
      "wins": 0,
      "losses": 8,
@@ -13472,8 +13473,7 @@
      "pf": 327,
      "pa": 589,
      "record": "0-8",
-     "conf_record": "0-2",
-     "fetched": "2026-12-20T12:33:27-06:00"
+     "conf_record": "0-2"
     },
     "saintmarys": {
      "games": [
@@ -14361,6 +14361,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
+     "fetched": "2026-12-20T12:36:53-06:00",
      "played": 9,
      "wins": 6,
      "losses": 3,
@@ -14369,8 +14370,7 @@
      "pf": 546,
      "pa": 550,
      "record": "6-3",
-     "conf_record": "1-2",
-     "fetched": "2026-12-20T12:33:27-06:00"
+     "conf_record": "1-2"
     },
     "trine": {
      "games": [
@@ -15202,6 +15202,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
+     "fetched": "2026-12-20T12:36:53-06:00",
      "played": 9,
      "wins": 8,
      "losses": 1,
@@ -15210,8 +15211,7 @@
      "pf": 635,
      "pa": 448,
      "record": "8-1",
-     "conf_record": "2-0",
-     "fetched": "2026-12-20T12:33:27-06:00"
+     "conf_record": "2-0"
     }
    },
    "poll": {
