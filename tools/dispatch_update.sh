@@ -7,7 +7,7 @@
 # Inside the workflow's evening windows, a run is due when the newest run started more
 # than 25 minutes ago. The windows are 22:00 to 05:59 UTC in season, plus Saturday 16:00 to 21:59 UTC. At any
 # other time it is due after 5 hours 50 minutes (the four-times-a-day cron). The workflow takes one run at a
-# time, so the script skips when a run is already queued or running.
+# time, so the script skips when a run is already queued or running, unless the queued run is stuck (below).
 #
 # Before each run, the runner clone (~/projects/miaa-hoops-runner) reads the Presto pages that Presto's
 # CloudFront refuses to GitHub's runners (`fetch_data.py --presto`). It pushes data/presto_cache.json.
@@ -51,11 +51,20 @@ PY
   [ "$live" = live ] && gap=540
 fi
 
-runs=$("$GH" run list -R "$REPO" --workflow update.yml --limit 5 --json status,createdAt) || exit 1
-due=$(/usr/bin/python3 - "$runs" "$gap" <<'PY'
+# A run can sit queued with no job while no other run is going. Run 50669609243 sat queued from 19:27 UTC on
+# 2026-12-20 during Olivet vs Saint John's (Minn.), and every tick skipped behind it, so the line fix never reached
+# the page. A run queued more than STUCK_SECONDS with none in progress is cancelled, and this tick dispatches a new one.
+STUCK_SECONDS=240
+runs=$("$GH" run list -R "$REPO" --workflow update.yml --limit 5 --json databaseId,status,createdAt) || exit 1
+due=$(/usr/bin/python3 - "$runs" "$gap" "$STUCK_SECONDS" <<'PY'
 import datetime, json, sys
-runs, gap = json.loads(sys.argv[1]), int(sys.argv[2])
-if any(r["status"] in ("queued", "in_progress", "pending") for r in runs):
+runs, gap, stuck_after = json.loads(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3])
+now = datetime.datetime.now(datetime.timezone.utc)
+age_of = lambda r: (now - datetime.datetime.fromisoformat(r["createdAt"].replace("Z", "+00:00"))).total_seconds()
+waiting = [r for r in runs if r["status"] in ("queued", "pending", "waiting")]
+if waiting and not any(r["status"] == "in_progress" for r in runs) and all(age_of(r) > stuck_after for r in waiting):
+    print("stuck " + " ".join(str(r["databaseId"]) for r in waiting))
+elif waiting or any(r["status"] == "in_progress" for r in runs):
     print("busy")
 elif not runs:
     print("due")
@@ -66,6 +75,10 @@ else:
 PY
 )
 case $due in
+  stuck*)
+    for id in ${due#stuck }; do
+      "$GH" run cancel -R "$REPO" "$id" >/dev/null 2>&1 && echo "$(date -u '+%F %T') cancelled run $id: queued over $STUCK_SECONDS seconds with none in progress"
+    done ;;
   busy) echo "$(date -u '+%F %T') skipped: a run is already queued or running"; exit 0 ;;
   due) ;;
   *) exit 0 ;;
