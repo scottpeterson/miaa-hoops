@@ -518,8 +518,13 @@ GENERIC_WORDS = {"university", "college", "the", "of", "at", "vs", "and", "st", 
 
 
 def name_words(name):
-    """The distinctive words of a team name: "St. Francis (PA)" -> {"francis", "pa"}."""
-    return {w for w in re.sub(r"[^a-z0-9 ]+", " ", (name or "").lower().replace("&", " and ")).split() if w not in GENERIC_WORDS}
+    """The distinctive words of a team name: "St. Francis (PA)" -> {"francis", "pa"}.
+
+    An apostrophe joins its word: "Saint John's (Minn.)" -> {"johns", "minn"}. D3 Datacast writes "St. Johns", and
+    while the apostrophe split the word into "john" and "s", Olivet at Saint John's got no line (2026-12-20).
+    """
+    name = re.sub(r"['’]", "", (name or "").lower())
+    return {w for w in re.sub(r"[^a-z0-9 ]+", " ", name.replace("&", " and ")).split() if w not in GENERIC_WORDS}
 
 
 def hub_games():
