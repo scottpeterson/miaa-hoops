@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T22:56:30-06:00",
+ "fetched_at": "2026-12-20T23:20:07-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -259,7 +259,16 @@
         "type": "sidearm",
         "url": "https://sidearmstats.com/asbury/mbball/game.json"
        },
-       "line": null
+       "line": {
+        "favorite": "Asbury",
+        "by": 4.5,
+        "total": 151.5,
+        "away": "Adrian",
+        "home": "Asbury",
+        "away_score": 73,
+        "home_score": 78,
+        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
+       }
       },
       {
        "id": "adrian-mbb-24145",
@@ -844,7 +853,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-20T22:56:30-06:00",
+     "fetched": "2026-12-20T23:20:07-06:00",
      "played": 8,
      "wins": 2,
      "losses": 6,
@@ -1131,19 +1140,11 @@
        "pa": 85,
        "status": "",
        "links": {
-        "boxscore": "https://gobrits.com/sports/mens-basketball/stats/2026-27/dickinson/boxscore/7895"
+        "boxscore": "https://gobrits.com/sports/mens-basketball/stats/2026-27/dickinson/boxscore/7895",
+        "recap": "https://gobrits.com/news/2026/12/20/mens-basketball-brits-drop-to-red-devils.aspx"
        },
        "live_feed": null,
-       "line": {
-        "favorite": "Dickinson",
-        "by": 2.5,
-        "total": 145.5,
-        "away": "Albion",
-        "home": "Dickinson",
-        "away_score": 71,
-        "home_score": 74,
-        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
-       }
+       "line": null
       },
       {
        "id": "albion-mbb-7896",
@@ -1676,7 +1677,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-20T22:56:30-06:00",
+     "fetched": "2026-12-20T23:20:07-06:00",
      "played": 10,
      "wins": 4,
      "losses": 6,
@@ -2538,7 +2539,7 @@
       }
      ],
      "stats_season": "2026-27",
-     "fetched": "2026-12-20T22:56:30-06:00",
+     "fetched": "2026-12-20T23:20:07-06:00",
      "played": 10,
      "wins": 4,
      "losses": 6,
@@ -3363,7 +3364,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-20T22:56:30-06:00",
+     "fetched": "2026-12-20T23:20:07-06:00",
      "played": 9,
      "wins": 4,
      "losses": 5,
@@ -4213,7 +4214,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-20T22:56:30-06:00",
+     "fetched": "2026-12-20T23:20:07-06:00",
      "played": 9,
      "wins": 7,
      "losses": 2,
@@ -5084,7 +5085,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-20T22:56:30-06:00",
+     "fetched": "2026-12-20T23:20:07-06:00",
      "played": 9,
      "wins": 5,
      "losses": 4,
@@ -5954,7 +5955,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-20T22:56:30-06:00",
+     "fetched": "2026-12-20T23:20:07-06:00",
      "played": 11,
      "wins": 7,
      "losses": 4,
@@ -6246,7 +6247,16 @@
         "tickets": "https://www.unlvtickets.com/eventInfo/spe/894/nabc-division-iii-tournament-las-vegas/"
        },
        "live_feed": null,
-       "line": null
+       "line": {
+        "favorite": "Redlands",
+        "by": 2.5,
+        "total": 192.5,
+        "away": "Redlands",
+        "home": "Trine",
+        "away_score": 98,
+        "home_score": 95,
+        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
+       }
       },
       {
        "id": "trine-mbb-8540",
@@ -6782,7 +6792,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-20T22:56:30-06:00",
+     "fetched": "2026-12-20T23:20:07-06:00",
      "played": 9,
      "wins": 4,
      "losses": 5,
@@ -8405,7 +8415,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-20T22:56:30-06:00",
+     "fetched": "2026-12-20T23:20:07-06:00",
      "played": 12,
      "wins": 4,
      "losses": 8,
@@ -8724,14 +8734,7 @@
         "recap": "https://gobrits.com/news/2026/12/20/womens-basketball-brits-narrowly-drop-to-terriers.aspx"
        },
        "live_feed": null,
-       "line": {
-        "favorite": "Albion",
-        "by": 9.0,
-        "fav_score": 63,
-        "dog_score": 54,
-        "source": "The D3 Stat Lab",
-        "url": "https://thed3statlab.com/efficiency_margin.html"
-       }
+       "line": null
       },
       {
        "id": "albion-wbb-7955",
@@ -9237,7 +9240,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-20T22:56:30-06:00",
+     "fetched": "2026-12-20T23:20:07-06:00",
      "played": 11,
      "wins": 6,
      "losses": 5,
@@ -10088,7 +10091,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-20T22:56:30-06:00",
+     "fetched": "2026-12-20T23:20:07-06:00",
      "played": 11,
      "wins": 7,
      "losses": 4,
@@ -10916,7 +10919,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-20T22:56:30-06:00",
+     "fetched": "2026-12-20T23:20:07-06:00",
      "played": 10,
      "wins": 6,
      "losses": 4,
@@ -11760,7 +11763,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-20T22:56:30-06:00",
+     "fetched": "2026-12-20T23:20:07-06:00",
      "played": 10,
      "wins": 10,
      "losses": 0,
@@ -12601,7 +12604,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-20T22:56:30-06:00",
+     "fetched": "2026-12-20T23:20:07-06:00",
      "played": 10,
      "wins": 2,
      "losses": 8,
@@ -13450,7 +13453,7 @@
       }
      ],
      "stats_season": "2026-27",
-     "fetched": "2026-12-20T22:56:30-06:00",
+     "fetched": "2026-12-20T23:20:07-06:00",
      "played": 10,
      "wins": 0,
      "losses": 10,
@@ -14347,7 +14350,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-20T22:56:30-06:00",
+     "fetched": "2026-12-20T23:20:07-06:00",
      "played": 9,
      "wins": 6,
      "losses": 3,
@@ -15188,7 +15191,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-20T22:56:30-06:00",
+     "fetched": "2026-12-20T23:20:07-06:00",
      "played": 9,
      "wins": 8,
      "losses": 1,
