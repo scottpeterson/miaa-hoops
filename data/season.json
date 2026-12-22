@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T07:51:45-06:00",
+ "fetched_at": "2026-12-22T13:48:43-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -841,7 +841,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T07:51:45-06:00",
+     "fetched": "2026-12-22T13:48:43-06:00",
      "played": 9,
      "wins": 2,
      "losses": 7,
@@ -1664,7 +1664,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T07:51:45-06:00",
+     "fetched": "2026-12-22T13:48:43-06:00",
      "played": 11,
      "wins": 5,
      "losses": 6,
@@ -2526,7 +2526,7 @@
       }
      ],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T07:51:45-06:00",
+     "fetched": "2026-12-22T13:48:43-06:00",
      "played": 10,
      "wins": 4,
      "losses": 6,
@@ -2812,8 +2812,13 @@
        "pf": null,
        "pa": null,
        "status": "",
-       "links": {},
-       "live_feed": null,
+       "links": {
+        "live_stats": "https://cctigers.com/sidearmstats/mbball/summary"
+       },
+       "live_feed": {
+        "type": "sidearm",
+        "url": "https://sidearmstats.com/cc/mbball/game.json"
+       },
        "line": null
       },
       {
@@ -2837,8 +2842,13 @@
        "pf": null,
        "pa": null,
        "status": "",
-       "links": {},
-       "live_feed": null,
+       "links": {
+        "live_stats": "https://cctigers.com/sidearmstats/mbball/summary"
+       },
+       "live_feed": {
+        "type": "sidearm",
+        "url": "https://sidearmstats.com/cc/mbball/game.json"
+       },
        "line": null
       },
       {
@@ -2863,7 +2873,8 @@
        "pa": null,
        "status": "",
        "links": {
-        "video": "https://www.miaasportsnetwork.com/acscots/"
+        "video": "https://www.miaasportsnetwork.com/acscots/",
+        "live_stats": "https://almascots.com/sidearmstats/mbball/summary"
        },
        "live_feed": {
         "type": "sidearm",
@@ -3260,7 +3271,8 @@
        "pa": null,
        "status": "",
        "links": {
-        "video": "https://youtube.com/hopeathletics"
+        "video": "https://www.youtube.com/hopeathletics",
+        "live_stats": "https://athletics.hope.edu/sidearmstats/mbball/summary"
        },
        "live_feed": {
         "type": "sidearm",
@@ -3351,7 +3363,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T07:51:45-06:00",
+     "fetched": "2026-12-22T13:48:43-06:00",
      "played": 9,
      "wins": 4,
      "losses": 5,
@@ -4201,7 +4213,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T07:51:45-06:00",
+     "fetched": "2026-12-22T13:48:43-06:00",
      "played": 9,
      "wins": 7,
      "losses": 2,
@@ -5072,7 +5084,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T07:51:45-06:00",
+     "fetched": "2026-12-22T13:48:43-06:00",
      "played": 9,
      "wins": 5,
      "losses": 4,
@@ -5942,7 +5954,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T07:51:45-06:00",
+     "fetched": "2026-12-22T13:48:43-06:00",
      "played": 11,
      "wins": 7,
      "losses": 4,
@@ -6778,7 +6790,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T07:51:45-06:00",
+     "fetched": "2026-12-22T13:48:43-06:00",
      "played": 10,
      "wins": 4,
      "losses": 6,
@@ -7527,17 +7539,17 @@
     "last_season": false
    },
    "massey": {
-    "updated": "2026-12-21",
+    "updated": "2026-12-22",
     "url": "https://masseyratings.com/cb2027/ncaa-d3/ratings",
     "ranks": {
-     "adrian": 293,
-     "albion": 157,
-     "alma": 248,
-     "calvin": 79,
-     "hope": 18,
-     "kalamazoo": 226,
+     "adrian": 306,
+     "albion": 146,
+     "alma": 252,
+     "calvin": 80,
+     "hope": 19,
+     "kalamazoo": 228,
      "olivet": 44,
-     "trine": 59
+     "trine": 61
     }
    }
   },
@@ -8401,7 +8413,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T07:51:45-06:00",
+     "fetched": "2026-12-22T13:48:43-06:00",
      "played": 12,
      "wins": 4,
      "losses": 8,
@@ -9226,7 +9238,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T07:51:45-06:00",
+     "fetched": "2026-12-22T13:48:43-06:00",
      "played": 11,
      "wins": 6,
      "losses": 5,
@@ -10077,7 +10089,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T07:51:45-06:00",
+     "fetched": "2026-12-22T13:48:43-06:00",
      "played": 11,
      "wins": 7,
      "losses": 4,
@@ -10391,8 +10403,14 @@
        "pf": null,
        "pa": null,
        "status": "",
-       "links": {},
-       "live_feed": null,
+       "links": {
+        "video": "https://wiacnetwork.com/whitewater/",
+        "live_stats": "https://uwwsports.com/sidearmstats/wbball/summary"
+       },
+       "live_feed": {
+        "type": "sidearm",
+        "url": "https://sidearmstats.com/uww/wbball/game.json"
+       },
        "line": null
       },
       {
@@ -10905,7 +10923,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T07:51:45-06:00",
+     "fetched": "2026-12-22T13:48:43-06:00",
      "played": 10,
      "wins": 6,
      "losses": 4,
@@ -11749,7 +11767,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T07:51:45-06:00",
+     "fetched": "2026-12-22T13:48:43-06:00",
      "played": 10,
      "wins": 10,
      "losses": 0,
@@ -12590,7 +12608,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T07:51:45-06:00",
+     "fetched": "2026-12-22T13:48:43-06:00",
      "played": 10,
      "wins": 2,
      "losses": 8,
@@ -13439,7 +13457,7 @@
       }
      ],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T07:51:45-06:00",
+     "fetched": "2026-12-22T13:48:43-06:00",
      "played": 10,
      "wins": 0,
      "losses": 10,
@@ -14336,7 +14354,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T07:51:45-06:00",
+     "fetched": "2026-12-22T13:48:43-06:00",
      "played": 9,
      "wins": 6,
      "losses": 3,
@@ -15177,7 +15195,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T07:51:45-06:00",
+     "fetched": "2026-12-22T13:48:43-06:00",
      "played": 9,
      "wins": 8,
      "losses": 1,
@@ -15464,8 +15482,8 @@
       "record": "6-5 qualifying",
       "preseason_rank": 155,
       "returning": "63.30%",
-      "tourney_pct": "0.0%",
-      "aq_pct": "0.0%",
+      "tourney_pct": "0.1%",
+      "aq_pct": "0.1%",
       "median_record": "12-14"
      },
      "alma": {
@@ -15476,15 +15494,15 @@
       "record": "7-4 qualifying",
       "preseason_rank": 139,
       "returning": "78.38%",
-      "tourney_pct": "0.3%",
-      "aq_pct": "0.3%",
+      "tourney_pct": "0.2%",
+      "aq_pct": "0.2%",
       "median_record": "16-10"
      },
      "calvin": {
       "rank": 79,
       "npi": 54.03,
       "rank_change": 1,
-      "bid": "AL-76",
+      "bid": "AL-67",
       "record": "6-4 qualifying",
       "preseason_rank": 36,
       "returning": "67.56%",
@@ -15501,7 +15519,7 @@
       "preseason_rank": 5,
       "returning": "79.93%",
       "tourney_pct": "99.9%",
-      "aq_pct": "64.9%",
+      "aq_pct": "63.6%",
       "median_record": "26-1"
      },
      "kalamazoo": {
@@ -15548,8 +15566,8 @@
       "record": "8-1 qualifying",
       "preseason_rank": 6,
       "returning": "84.47%",
-      "tourney_pct": "98.2%",
-      "aq_pct": "34.0%",
+      "tourney_pct": "98.6%",
+      "aq_pct": "35.4%",
       "median_record": "24-3"
      }
     },
@@ -15968,16 +15986,16 @@
     ]
    },
    "massey": {
-    "updated": "2026-12-21",
+    "updated": "2026-12-22",
     "url": "https://masseyratings.com/cbw2027/ncaa-d3/ratings",
     "ranks": {
      "adrian": 186,
-     "albion": 102,
+     "albion": 103,
      "alma": 79,
-     "calvin": 38,
-     "hope": 2,
-     "kalamazoo": 227,
-     "olivet": 339,
+     "calvin": 39,
+     "hope": 3,
+     "kalamazoo": 228,
+     "olivet": 340,
      "saintmarys": 166,
      "trine": 6
     }
@@ -15988,10 +16006,5 @@
   "d3hoops mbb: poll table not found",
   "d3hoops wbb: poll table not found"
  ],
- "stale": {
-  "olivet-mbb-schedule": "2026-12-21T23:32:32-06:00",
-  "olivet-mbb-leaders": "2026-12-21T23:32:32-06:00",
-  "olivet-wbb-schedule": "2026-12-21T23:32:32-06:00",
-  "olivet-wbb-leaders": "2026-12-21T23:32:32-06:00"
- }
+ "stale": {}
 }
