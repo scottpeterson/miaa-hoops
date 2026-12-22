@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T13:48:43-06:00",
+ "fetched_at": "2026-12-22T16:10:41-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -841,7 +841,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T13:48:43-06:00",
+     "fetched": "2026-12-22T16:10:41-06:00",
      "played": 9,
      "wins": 2,
      "losses": 7,
@@ -1664,7 +1664,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T13:48:43-06:00",
+     "fetched": "2026-12-22T16:10:41-06:00",
      "played": 11,
      "wins": 5,
      "losses": 6,
@@ -2526,7 +2526,7 @@
       }
      ],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T13:48:43-06:00",
+     "fetched": "2026-12-22T16:10:41-06:00",
      "played": 10,
      "wins": 4,
      "losses": 6,
@@ -2966,11 +2966,12 @@
        "pa": null,
        "status": "",
        "links": {
-        "video": "https://www.miaasportsnetwork.com/acbrits/"
+        "video": "https://www.miaasportsnetwork.com/acbrits/",
+        "live_stats": "https://gobrits.com/sidearmstats/mbball/summary"
        },
        "live_feed": {
         "type": "sidearm",
-        "url": "https://sidearmstats.com/albi/mbball/game.json"
+        "url": "https://sidearmstats.com/albion/mbball/game.json"
        },
        "line": null
       },
@@ -3363,7 +3364,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T13:48:43-06:00",
+     "fetched": "2026-12-22T16:10:41-06:00",
      "played": 9,
      "wins": 4,
      "losses": 5,
@@ -4213,7 +4214,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T13:48:43-06:00",
+     "fetched": "2026-12-22T16:10:41-06:00",
      "played": 9,
      "wins": 7,
      "losses": 2,
@@ -5084,7 +5085,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T13:48:43-06:00",
+     "fetched": "2026-12-22T16:10:41-06:00",
      "played": 9,
      "wins": 5,
      "losses": 4,
@@ -5954,7 +5955,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T13:48:43-06:00",
+     "fetched": "2026-12-22T16:10:41-06:00",
      "played": 11,
      "wins": 7,
      "losses": 4,
@@ -6790,7 +6791,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T13:48:43-06:00",
+     "fetched": "2026-12-22T16:10:41-06:00",
      "played": 10,
      "wins": 4,
      "losses": 6,
@@ -8413,7 +8414,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T13:48:43-06:00",
+     "fetched": "2026-12-22T16:10:41-06:00",
      "played": 12,
      "wins": 4,
      "losses": 8,
@@ -9238,7 +9239,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T13:48:43-06:00",
+     "fetched": "2026-12-22T16:10:41-06:00",
      "played": 11,
      "wins": 6,
      "losses": 5,
@@ -10089,7 +10090,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T13:48:43-06:00",
+     "fetched": "2026-12-22T16:10:41-06:00",
      "played": 11,
      "wins": 7,
      "losses": 4,
@@ -10497,11 +10498,12 @@
        "pa": null,
        "status": "",
        "links": {
-        "video": "https://www.youtube.com/@AdrianCollegeTV"
+        "video": "https://www.youtube.com/@AdrianCollegeTV",
+        "live_stats": "https://adrianbulldogs.com/sidearmstats/wbball/summary"
        },
        "live_feed": {
         "type": "sidearm",
-        "url": "https://sidearmstats.com/adri/wbball/game.json"
+        "url": "https://sidearmstats.com/adrian/wbball/game.json"
        },
        "line": null
       },
@@ -10527,7 +10529,8 @@
        "pa": null,
        "status": "",
        "links": {
-        "video": "https://www.youtube.com/khornets"
+        "video": "https://www.youtube.com/khornets",
+        "live_stats": "https://hornets.kzoo.edu/sidearmstats/wbball/"
        },
        "live_feed": {
         "type": "sidearm",
@@ -10923,7 +10926,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T13:48:43-06:00",
+     "fetched": "2026-12-22T16:10:41-06:00",
      "played": 10,
      "wins": 6,
      "losses": 4,
@@ -11301,7 +11304,8 @@
        "status": "",
        "links": {
         "video": "https://www.youtube.com/@CalvinKnights",
-        "live_stats": "https://calvinknights.com/sidearmstats/wbball/summary"
+        "live_stats": "https://calvinknights.com/sidearmstats/wbball/summary",
+        "tickets": "https://calvin.vbotickets.com/event/womens_basketball_vs_hope/211045"
        },
        "live_feed": {
         "type": "sidearm",
@@ -11767,7 +11771,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T13:48:43-06:00",
+     "fetched": "2026-12-22T16:10:41-06:00",
      "played": 10,
      "wins": 10,
      "losses": 0,
@@ -12608,7 +12612,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T13:48:43-06:00",
+     "fetched": "2026-12-22T16:10:41-06:00",
      "played": 10,
      "wins": 2,
      "losses": 8,
@@ -13457,7 +13461,7 @@
       }
      ],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T13:48:43-06:00",
+     "fetched": "2026-12-22T16:10:41-06:00",
      "played": 10,
      "wins": 0,
      "losses": 10,
@@ -14354,7 +14358,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T13:48:43-06:00",
+     "fetched": "2026-12-22T16:10:41-06:00",
      "played": 9,
      "wins": 6,
      "losses": 3,
@@ -15195,7 +15199,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T13:48:43-06:00",
+     "fetched": "2026-12-22T16:10:41-06:00",
      "played": 9,
      "wins": 8,
      "losses": 1,
