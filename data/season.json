@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T00:13:15-06:00",
+ "fetched_at": "2026-12-22T07:51:45-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -841,7 +841,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T00:13:15-06:00",
+     "fetched": "2026-12-22T07:51:45-06:00",
      "played": 9,
      "wins": 2,
      "losses": 7,
@@ -1664,7 +1664,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T00:13:15-06:00",
+     "fetched": "2026-12-22T07:51:45-06:00",
      "played": 11,
      "wins": 5,
      "losses": 6,
@@ -2526,7 +2526,7 @@
       }
      ],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T00:13:15-06:00",
+     "fetched": "2026-12-22T07:51:45-06:00",
      "played": 10,
      "wins": 4,
      "losses": 6,
@@ -3351,7 +3351,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T00:13:15-06:00",
+     "fetched": "2026-12-22T07:51:45-06:00",
      "played": 9,
      "wins": 4,
      "losses": 5,
@@ -4201,7 +4201,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T00:13:15-06:00",
+     "fetched": "2026-12-22T07:51:45-06:00",
      "played": 9,
      "wins": 7,
      "losses": 2,
@@ -5072,7 +5072,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T00:13:15-06:00",
+     "fetched": "2026-12-22T07:51:45-06:00",
      "played": 9,
      "wins": 5,
      "losses": 4,
@@ -5942,7 +5942,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T00:13:15-06:00",
+     "fetched": "2026-12-22T07:51:45-06:00",
      "played": 11,
      "wins": 7,
      "losses": 4,
@@ -6229,7 +6229,8 @@
        "pa": 99,
        "status": "",
        "links": {
-        "boxscore": "https://trinethunder.com/sports/mens-basketball/stats/2026-27/redlands/boxscore/8539"
+        "boxscore": "https://trinethunder.com/sports/mens-basketball/stats/2026-27/redlands/boxscore/8539",
+        "recap": "https://trinethunder.com/news/2026/12/22/mens-basketball-bitten-by-bulldogs.aspx"
        },
        "live_feed": null,
        "line": null
@@ -6237,14 +6238,14 @@
       {
        "id": "trine-mbb-8540",
        "exhibition": false,
-       "date": "2026-12-23T03:00:00Z",
+       "date": "2026-12-23T01:00:00Z",
        "time_tbd": false,
        "home": false,
        "neutral": true,
        "opponent": {
-        "name": "Emory or Elmhurst",
-        "short": "Emory or Elmhurst",
-        "logo": "https://trinethunder.com/images/2026/8/25/nabc_div3Tournament-LasVegas_logo_fc.png?width=80&height=80&mode=max",
+        "name": "Emory",
+        "short": "Emory",
+        "logo": "https://trinethunder.com/images/logos/Emory.png?width=80&height=80&mode=max",
         "slug": null
        },
        "conference": false,
@@ -6261,7 +6262,16 @@
         "tickets": "https://www.unlvtickets.com/eventInfo/spe/894/nabc-division-iii-tournament-las-vegas/"
        },
        "live_feed": null,
-       "line": null
+       "line": {
+        "favorite": null,
+        "by": 0.0,
+        "total": 174.5,
+        "away": "Emory",
+        "home": "Trine",
+        "away_score": 87,
+        "home_score": 87,
+        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
+       }
       },
       {
        "id": "trine-mbb-8541",
@@ -6768,7 +6778,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T00:13:15-06:00",
+     "fetched": "2026-12-22T07:51:45-06:00",
      "played": 10,
      "wins": 4,
      "losses": 6,
@@ -7013,97 +7023,97 @@
     "source": "D3 Datacast",
     "url": "https://d3datacast.com/npi/mbb/",
     "eff_url": "https://d3datacast.com/efficiency-ratings/",
-    "updated": "12/21/26 7:10 AM",
-    "eff_updated": "12/21/2026 7:10 AM",
+    "updated": "12/22/26 7:07 AM",
+    "eff_updated": "12/22/2026 7:07 AM",
     "count": 402,
     "teams": {
      "adrian": {
-      "rank": 364,
-      "record": "2-6",
-      "npi": "40.243",
+      "rank": 367,
+      "record": "2-7",
+      "npi": "39.733",
       "bid": "At-Lg",
-      "at_large_rank": "322",
+      "at_large_rank": "325",
       "seed": "-",
-      "eff_rank": 319,
-      "adj_em": "-9.7",
-      "eff_updated": "12/21/2026 7:10 AM"
+      "eff_rank": 340,
+      "adj_em": "-10.8",
+      "eff_updated": "12/22/2026 7:07 AM"
      },
      "albion": {
-      "rank": 294,
-      "record": "3-5",
-      "npi": "45.554",
+      "rank": 260,
+      "record": "4-5",
+      "npi": "46.927",
       "bid": "At-Lg",
-      "at_large_rank": "252",
+      "at_large_rank": "218",
       "seed": "-",
-      "eff_rank": 240,
-      "adj_em": "-3.0",
-      "eff_updated": "12/21/2026 7:10 AM"
+      "eff_rank": 224,
+      "adj_em": "-1.8",
+      "eff_updated": "12/22/2026 7:07 AM"
      },
      "alma": {
       "rank": 286,
       "record": "4-6",
-      "npi": "45.789",
+      "npi": "45.833",
       "bid": "At-Lg",
       "at_large_rank": "244",
       "seed": "-",
-      "eff_rank": 253,
-      "adj_em": "-3.9",
-      "eff_updated": "12/21/2026 7:10 AM"
+      "eff_rank": 258,
+      "adj_em": "-4.2",
+      "eff_updated": "12/22/2026 7:07 AM"
      },
      "calvin": {
-      "rank": 181,
+      "rank": 174,
       "record": "4-5",
-      "npi": "50.403",
+      "npi": "50.550",
       "bid": "At-Lg",
-      "at_large_rank": "142",
+      "at_large_rank": "135",
       "seed": "-",
-      "eff_rank": 104,
-      "adj_em": "+7.5",
-      "eff_updated": "12/21/2026 7:10 AM"
+      "eff_rank": 107,
+      "adj_em": "+7.2",
+      "eff_updated": "12/22/2026 7:07 AM"
      },
      "hope": {
-      "rank": 29,
+      "rank": 24,
       "record": "7-2",
-      "npi": "59.718",
+      "npi": "59.993",
       "bid": "AQ",
       "at_large_rank": "-",
-      "seed": "29",
+      "seed": "24",
       "eff_rank": 7,
-      "adj_em": "+27.6",
-      "eff_updated": "12/21/2026 7:10 AM"
+      "adj_em": "+27.4",
+      "eff_updated": "12/22/2026 7:07 AM"
      },
      "kalamazoo": {
-      "rank": 240,
+      "rank": 241,
       "record": "5-4",
-      "npi": "47.665",
+      "npi": "47.645",
       "bid": "At-Lg",
-      "at_large_rank": "198",
+      "at_large_rank": "199",
       "seed": "-",
-      "eff_rank": 205,
-      "adj_em": "-0.2",
-      "eff_updated": "12/21/2026 7:10 AM"
+      "eff_rank": 210,
+      "adj_em": "-0.5",
+      "eff_updated": "12/22/2026 7:07 AM"
      },
      "olivet": {
-      "rank": 35,
+      "rank": 34,
       "record": "7-3",
-      "npi": "59.144",
+      "npi": "59.264",
       "bid": "At-Lg",
       "at_large_rank": "15",
-      "seed": "35",
+      "seed": "34",
       "eff_rank": 19,
-      "adj_em": "+22.1",
-      "eff_updated": "12/21/2026 7:10 AM"
+      "adj_em": "+22.0",
+      "eff_updated": "12/22/2026 7:07 AM"
      },
      "trine": {
-      "rank": 155,
-      "record": "4-5",
-      "npi": "51.816",
+      "rank": 152,
+      "record": "4-6",
+      "npi": "51.704",
       "bid": "At-Lg",
-      "at_large_rank": "118",
+      "at_large_rank": "115",
       "seed": "-",
-      "eff_rank": 27,
-      "adj_em": "+18.3",
-      "eff_updated": "12/21/2026 7:10 AM"
+      "eff_rank": 32,
+      "adj_em": "+16.9",
+      "eff_updated": "12/22/2026 7:07 AM"
      }
     },
     "d3_teams": [
@@ -8391,7 +8401,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T00:13:15-06:00",
+     "fetched": "2026-12-22T07:51:45-06:00",
      "played": 12,
      "wins": 4,
      "losses": 8,
@@ -9216,7 +9226,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T00:13:15-06:00",
+     "fetched": "2026-12-22T07:51:45-06:00",
      "played": 11,
      "wins": 6,
      "losses": 5,
@@ -10067,7 +10077,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T00:13:15-06:00",
+     "fetched": "2026-12-22T07:51:45-06:00",
      "played": 11,
      "wins": 7,
      "losses": 4,
@@ -10895,7 +10905,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T00:13:15-06:00",
+     "fetched": "2026-12-22T07:51:45-06:00",
      "played": 10,
      "wins": 6,
      "losses": 4,
@@ -11739,7 +11749,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T00:13:15-06:00",
+     "fetched": "2026-12-22T07:51:45-06:00",
      "played": 10,
      "wins": 10,
      "losses": 0,
@@ -12580,7 +12590,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T00:13:15-06:00",
+     "fetched": "2026-12-22T07:51:45-06:00",
      "played": 10,
      "wins": 2,
      "losses": 8,
@@ -13429,7 +13439,7 @@
       }
      ],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T00:13:15-06:00",
+     "fetched": "2026-12-22T07:51:45-06:00",
      "played": 10,
      "wins": 0,
      "losses": 10,
@@ -14326,7 +14336,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T00:13:15-06:00",
+     "fetched": "2026-12-22T07:51:45-06:00",
      "played": 9,
      "wins": 6,
      "losses": 3,
@@ -15167,7 +15177,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-22T00:13:15-06:00",
+     "fetched": "2026-12-22T07:51:45-06:00",
      "played": 9,
      "wins": 8,
      "losses": 1,
@@ -15978,5 +15988,10 @@
   "d3hoops mbb: poll table not found",
   "d3hoops wbb: poll table not found"
  ],
- "stale": {}
+ "stale": {
+  "olivet-mbb-schedule": "2026-12-21T23:32:32-06:00",
+  "olivet-mbb-leaders": "2026-12-21T23:32:32-06:00",
+  "olivet-wbb-schedule": "2026-12-21T23:32:32-06:00",
+  "olivet-wbb-leaders": "2026-12-21T23:32:32-06:00"
+ }
 }
