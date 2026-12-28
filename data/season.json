@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T05:55:00-06:00",
+ "fetched_at": "2026-12-28T10:21:04-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -841,7 +841,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-28T05:55:00-06:00",
+     "fetched": "2026-12-28T10:21:04-06:00",
      "played": 9,
      "wins": 2,
      "losses": 7,
@@ -1665,7 +1665,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-28T05:55:00-06:00",
+     "fetched": "2026-12-28T10:21:04-06:00",
      "played": 11,
      "wins": 5,
      "losses": 6,
@@ -2527,7 +2527,7 @@
       }
      ],
      "stats_season": "2026-27",
-     "fetched": "2026-12-28T05:55:00-06:00",
+     "fetched": "2026-12-28T10:21:04-06:00",
      "played": 10,
      "wins": 4,
      "losses": 6,
@@ -3365,7 +3365,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-28T05:55:00-06:00",
+     "fetched": "2026-12-28T10:21:04-06:00",
      "played": 9,
      "wins": 4,
      "losses": 5,
@@ -4218,7 +4218,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-28T05:55:00-06:00",
+     "fetched": "2026-12-28T10:21:04-06:00",
      "played": 9,
      "wins": 7,
      "losses": 2,
@@ -5089,7 +5089,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-28T05:55:00-06:00",
+     "fetched": "2026-12-28T10:21:04-06:00",
      "played": 9,
      "wins": 5,
      "losses": 4,
@@ -5959,7 +5959,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-28T05:55:00-06:00",
+     "fetched": "2026-12-28T10:21:04-06:00",
      "played": 11,
      "wins": 7,
      "losses": 4,
@@ -6785,7 +6785,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-28T05:55:00-06:00",
+     "fetched": "2026-12-28T10:21:04-06:00",
      "played": 11,
      "wins": 5,
      "losses": 6,
@@ -7534,13 +7534,13 @@
     "last_season": false
    },
    "massey": {
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "url": "https://masseyratings.com/cb2027/ncaa-d3/ratings",
     "ranks": {
-     "adrian": 305,
+     "adrian": 304,
      "albion": 146,
      "alma": 252,
-     "calvin": 79,
+     "calvin": 78,
      "hope": 19,
      "kalamazoo": 229,
      "olivet": 45,
@@ -8408,7 +8408,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-28T05:55:00-06:00",
+     "fetched": "2026-12-28T10:21:04-06:00",
      "played": 12,
      "wins": 4,
      "losses": 8,
@@ -9233,7 +9233,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-28T05:55:00-06:00",
+     "fetched": "2026-12-28T10:21:04-06:00",
      "played": 11,
      "wins": 6,
      "losses": 5,
@@ -10084,7 +10084,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-28T05:55:00-06:00",
+     "fetched": "2026-12-28T10:21:04-06:00",
      "played": 11,
      "wins": 7,
      "losses": 4,
@@ -10920,7 +10920,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-28T05:55:00-06:00",
+     "fetched": "2026-12-28T10:21:04-06:00",
      "played": 10,
      "wins": 6,
      "losses": 4,
@@ -11767,7 +11767,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-28T05:55:00-06:00",
+     "fetched": "2026-12-28T10:21:04-06:00",
      "played": 10,
      "wins": 10,
      "losses": 0,
@@ -12608,7 +12608,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-28T05:55:00-06:00",
+     "fetched": "2026-12-28T10:21:04-06:00",
      "played": 10,
      "wins": 2,
      "losses": 8,
@@ -13457,7 +13457,7 @@
       }
      ],
      "stats_season": "2026-27",
-     "fetched": "2026-12-28T05:55:00-06:00",
+     "fetched": "2026-12-28T10:21:04-06:00",
      "played": 10,
      "wins": 0,
      "losses": 10,
@@ -14361,7 +14361,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-28T05:55:00-06:00",
+     "fetched": "2026-12-28T10:21:04-06:00",
      "played": 9,
      "wins": 6,
      "losses": 3,
@@ -15202,7 +15202,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-28T05:55:00-06:00",
+     "fetched": "2026-12-28T10:21:04-06:00",
      "played": 9,
      "wins": 8,
      "losses": 1,
@@ -15479,7 +15479,7 @@
       "returning": "41.33%",
       "tourney_pct": "0.0%",
       "aq_pct": "0.0%",
-      "median_record": "8-18"
+      "median_record": "8-17"
      },
      "albion": {
       "rank": 176,
@@ -15509,12 +15509,12 @@
       "rank": 77,
       "npi": 54.084,
       "rank_change": 0,
-      "bid": "AL-69",
+      "bid": "AL-70",
       "record": "6-4 qualifying",
       "preseason_rank": 36,
       "returning": "67.56%",
-      "tourney_pct": "2.1%",
-      "aq_pct": "2.0%",
+      "tourney_pct": "2.5%",
+      "aq_pct": "2.4%",
       "median_record": "16-11"
      },
      "hope": {
@@ -15526,8 +15526,8 @@
       "preseason_rank": 5,
       "returning": "79.93%",
       "tourney_pct": "99.9%",
-      "aq_pct": "57.4%",
-      "median_record": "25-1"
+      "aq_pct": "56.3%",
+      "median_record": "25-2"
      },
      "kalamazoo": {
       "rank": 326,
@@ -15563,7 +15563,7 @@
       "returning": "78.08%",
       "tourney_pct": "0.0%",
       "aq_pct": "0.0%",
-      "median_record": "13-13"
+      "median_record": "12-13"
      },
      "trine": {
       "rank": 25,
@@ -15573,8 +15573,8 @@
       "record": "8-1 qualifying",
       "preseason_rank": 6,
       "returning": "84.47%",
-      "tourney_pct": "97.5%",
-      "aq_pct": "39.8%",
+      "tourney_pct": "97.3%",
+      "aq_pct": "40.4%",
       "median_record": "23-4"
      }
     },
@@ -16013,5 +16013,10 @@
   "d3hoops mbb: poll table not found",
   "d3hoops wbb: poll table not found"
  ],
- "stale": {}
+ "stale": {
+  "olivet-mbb-schedule": "2026-12-28T05:53:09-06:00",
+  "olivet-mbb-leaders": "2026-12-28T05:53:09-06:00",
+  "olivet-wbb-schedule": "2026-12-28T05:53:09-06:00",
+  "olivet-wbb-leaders": "2026-12-28T05:53:09-06:00"
+ }
 }
