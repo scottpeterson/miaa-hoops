@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T15:29:47-06:00",
+ "fetched_at": "2026-12-29T15:41:27-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -1085,10 +1085,10 @@
      "conference": false,
      "location": "",
      "note": "",
-     "state": "pre",
-     "result": null,
-     "pf": null,
-     "pa": null,
+     "state": "post",
+     "result": "L",
+     "pf": 47,
+     "pa": 78,
      "status": "",
      "links": {
       "live_stats": "https://www.olivetcomets.com/links/se58kv"
