@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T17:40:56-06:00",
+ "fetched_at": "2026-12-30T17:52:49-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -319,10 +319,10 @@
      "conference": false,
      "location": "",
      "note": "",
-     "state": "pre",
-     "result": null,
-     "pf": null,
-     "pa": null,
+     "state": "post",
+     "result": "W",
+     "pf": 93,
+     "pa": 66,
      "status": "",
      "links": {
       "live_stats": "https://www.olivetcomets.com/links/3myewu",
