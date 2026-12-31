@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T22:44:52-06:00",
+ "fetched_at": "2026-12-30T23:16:39-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -841,7 +841,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-30T22:44:52-06:00",
+     "fetched": "2026-12-30T23:16:39-06:00",
      "played": 10,
      "wins": 3,
      "losses": 7,
@@ -1665,7 +1665,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-30T22:44:52-06:00",
+     "fetched": "2026-12-30T23:16:39-06:00",
      "played": 11,
      "wins": 5,
      "losses": 6,
@@ -1984,16 +1984,7 @@
         "recap": "https://almascots.com/news/2026/12/30/mens-basketball-mens-basketball-closes-non-conference-slate-vs-capital.aspx"
        },
        "live_feed": null,
-       "line": {
-        "favorite": "Capital",
-        "by": 5.5,
-        "total": 157.0,
-        "away": "Capital",
-        "home": "Alma",
-        "away_score": 81,
-        "home_score": 76,
-        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
-       }
+       "line": null
       },
       {
        "id": "alma-mbb-14646",
@@ -2532,7 +2523,7 @@
       }
      ],
      "stats_season": "2026-27",
-     "fetched": "2026-12-30T22:44:52-06:00",
+     "fetched": "2026-12-30T23:16:39-06:00",
      "played": 11,
      "wins": 4,
      "losses": 7,
@@ -2823,16 +2814,7 @@
         "recap": "https://calvinknights.com/news/2026/12/30/mens-basketball-calvin-mens-basketball-falls-in-overtime-to-hampden-sydney.aspx"
        },
        "live_feed": null,
-       "line": {
-        "favorite": "Hampden-Sydney",
-        "by": 6.0,
-        "total": 131.5,
-        "away": "Calvin",
-        "home": "Hampden-Sydney",
-        "away_score": 63,
-        "home_score": 69,
-        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
-       }
+       "line": null
       },
       {
        "id": "calvin-mbb-9269",
@@ -2862,7 +2844,16 @@
         "type": "sidearm",
         "url": "https://sidearmstats.com/cc/mbball/game.json"
        },
-       "line": null
+       "line": {
+        "favorite": "Calvin",
+        "by": 2.5,
+        "total": 146.0,
+        "away": "Calvin",
+        "home": "Colorado College",
+        "away_score": 74,
+        "home_score": 72,
+        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
+       }
       },
       {
        "id": "calvin-mbb-9270",
@@ -3377,7 +3368,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-30T22:44:52-06:00",
+     "fetched": "2026-12-30T23:16:39-06:00",
      "played": 10,
      "wins": 4,
      "losses": 6,
@@ -3696,16 +3687,7 @@
         "boxscore": "https://athletics.hope.edu/sports/mens-basketball/stats/2026-27/university-of-st-thomas-tx-/boxscore/18649"
        },
        "live_feed": null,
-       "line": {
-        "favorite": "Hope",
-        "by": 2.0,
-        "total": 121.5,
-        "away": "St. Thomas (Texas)",
-        "home": "Hope",
-        "away_score": 60,
-        "home_score": 62,
-        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
-       }
+       "line": null
       },
       {
        "id": "hope-mbb-18650",
@@ -4232,7 +4214,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-30T22:44:52-06:00",
+     "fetched": "2026-12-30T23:16:39-06:00",
      "played": 11,
      "wins": 9,
      "losses": 2,
@@ -5099,7 +5081,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-30T22:44:52-06:00",
+     "fetched": "2026-12-30T23:16:39-06:00",
      "played": 10,
      "wins": 5,
      "losses": 5,
@@ -5449,16 +5431,7 @@
         "video": "https://www.olivetcomets.com/links/aprizp"
        },
        "live_feed": null,
-       "line": {
-        "favorite": "Olivet",
-        "by": 17.0,
-        "total": 148.5,
-        "away": "Olivet",
-        "home": "North Park",
-        "away_score": 83,
-        "home_score": 66,
-        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
-       }
+       "line": null
       },
       {
        "id": "olivet-mbb-j0zf738oicglxviq",
@@ -5975,7 +5948,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-30T22:44:52-06:00",
+     "fetched": "2026-12-30T23:16:39-06:00",
      "played": 12,
      "wins": 8,
      "losses": 4,
@@ -6801,7 +6774,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-30T22:44:52-06:00",
+     "fetched": "2026-12-30T23:16:39-06:00",
      "played": 11,
      "wins": 5,
      "losses": 6,
@@ -8424,7 +8397,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-30T22:44:52-06:00",
+     "fetched": "2026-12-30T23:16:39-06:00",
      "played": 12,
      "wins": 4,
      "losses": 8,
@@ -9245,7 +9218,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-30T22:44:52-06:00",
+     "fetched": "2026-12-30T23:16:39-06:00",
      "played": 12,
      "wins": 7,
      "losses": 5,
@@ -10096,7 +10069,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-30T22:44:52-06:00",
+     "fetched": "2026-12-30T23:16:39-06:00",
      "played": 11,
      "wins": 7,
      "losses": 4,
@@ -10415,14 +10388,7 @@
         "recap": "https://calvinknights.com/news/2026/12/30/calvin-womens-basketball-falls-on-the-road-against-no-13-wisconsin-whitewater.aspx"
        },
        "live_feed": null,
-       "line": {
-        "favorite": "UW-Whitewater",
-        "by": 16.0,
-        "fav_score": 63,
-        "dog_score": 47,
-        "source": "The D3 Stat Lab",
-        "url": "https://thed3statlab.com/efficiency_margin.html"
-       }
+       "line": null
       },
       {
        "id": "calvin-wbb-9245",
@@ -10936,7 +10902,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-30T22:44:52-06:00",
+     "fetched": "2026-12-30T23:16:39-06:00",
      "played": 11,
      "wins": 6,
      "losses": 5,
@@ -11283,14 +11249,7 @@
         "boxscore": "https://athletics.hope.edu/sports/womens-basketball/stats/2026-27/baldwin-wallace-uiniversity/boxscore/18676"
        },
        "live_feed": null,
-       "line": {
-        "favorite": "Hope",
-        "by": 7.5,
-        "fav_score": 60,
-        "dog_score": 52,
-        "source": "The D3 Stat Lab",
-        "url": "https://thed3statlab.com/efficiency_margin.html"
-       }
+       "line": null
       },
       {
        "id": "hope-wbb-18677",
@@ -11784,7 +11743,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-30T22:44:52-06:00",
+     "fetched": "2026-12-30T23:16:39-06:00",
      "played": 12,
      "wins": 12,
      "losses": 0,
@@ -12103,14 +12062,7 @@
         "recap": "https://hornets.kzoo.edu/news/2026/12/30/womens-basketball-defeats-wilmington-85-67.aspx"
        },
        "live_feed": null,
-       "line": {
-        "favorite": "Kalamazoo",
-        "by": 4.0,
-        "fav_score": 67,
-        "dog_score": 64,
-        "source": "The D3 Stat Lab",
-        "url": "https://thed3statlab.com/efficiency_margin.html"
-       }
+       "line": null
       },
       {
        "id": "kalamazoo-wbb-6951",
@@ -12628,7 +12580,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-30T22:44:52-06:00",
+     "fetched": "2026-12-30T23:16:39-06:00",
      "played": 11,
      "wins": 3,
      "losses": 8,
@@ -12978,14 +12930,7 @@
         "boxscore": "https://www.olivetcomets.com/sports/wbkb/2026-27/boxscores/20261230_tcw6.xml"
        },
        "live_feed": null,
-       "line": {
-        "favorite": "Hardin-Simmons",
-        "by": 39.5,
-        "fav_score": 77,
-        "dog_score": 37,
-        "source": "The D3 Stat Lab",
-        "url": "https://thed3statlab.com/efficiency_margin.html"
-       }
+       "line": null
       },
       {
        "id": "olivet-wbb-v97m5oi7cx0zxbnv",
@@ -13485,7 +13430,7 @@
       }
      ],
      "stats_season": "2026-27",
-     "fetched": "2026-12-30T22:44:52-06:00",
+     "fetched": "2026-12-30T23:16:39-06:00",
      "played": 12,
      "wins": 0,
      "losses": 12,
@@ -13860,14 +13805,7 @@
         "recap": "https://belles.saintmarys.edu/news/2026/12/30/basketball-restovich-and-notaro-lead-belles-to-vegas-win.aspx"
        },
        "live_feed": null,
-       "line": {
-        "favorite": "Whitworth",
-        "by": 4.5,
-        "fav_score": 64,
-        "dog_score": 59,
-        "source": "The D3 Stat Lab",
-        "url": "https://thed3statlab.com/efficiency_margin.html"
-       }
+       "line": null
       },
       {
        "id": "saintmarys-wbb-2451",
@@ -14389,7 +14327,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-30T22:44:52-06:00",
+     "fetched": "2026-12-30T23:16:39-06:00",
      "played": 11,
      "wins": 7,
      "losses": 4,
@@ -14708,14 +14646,7 @@
         "recap": "https://trinethunder.com/news/2026/12/30/womens-basketball-balanced-attack-leads-12-thunder-past-mcmurray.aspx"
        },
        "live_feed": null,
-       "line": {
-        "favorite": "Trine",
-        "by": 12.0,
-        "fav_score": 72,
-        "dog_score": 60,
-        "source": "The D3 Stat Lab",
-        "url": "https://thed3statlab.com/efficiency_margin.html"
-       }
+       "line": null
       },
       {
        "id": "trine-wbb-8683",
@@ -15230,7 +15161,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2026-12-30T22:44:52-06:00",
+     "fetched": "2026-12-30T23:16:39-06:00",
      "played": 11,
      "wins": 9,
      "losses": 2,
