@@ -960,7 +960,7 @@ def tournament_section():
 <h3>Evidence for each tiebreaker</h3>
 <p>The order below comes from the three verified ties and the fan posts.</p>
 <ol>
-<li><b>Head-to-head record among the tied teams.</b> Every source lists this step first. The teams split their two games in all three verified ties, so this step broke none of them.</li>
+<li><b>Head-to-head record among the tied teams.</b> The teams split their two games in all three verified ties, so this step broke none of them.</li>
 <li><b>Record against the other teams, one at a time, from the top of the standings down.</b> The 2023-24 men's race confirms this step. Trine and Calvin split, Trine went 2-0 against third-place Hope, and Calvin went 1-1. Trine got the #1 seed even though Calvin had the better second-half record, 6-1 to 5-2. So this step comes before the second-half step.</li>
 <li><b>Road record in conference games.</b> Only fan posts name this step. In all three verified ties the road records were equal, so none of the ties shows this step or its place in the order.</li>
 <li><b>Record in the second half of the double round robin.</b> The 2022-23 and 2023-24 women's races confirm this step. Both school releases name it. In both cases the teams split head to head, had identical records against every other team, and had identical road records. So this step comes after the first three.</li>
