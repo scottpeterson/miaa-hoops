@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T13:23:53-06:00",
+ "fetched_at": "2027-01-02T13:35:43-06:00",
  "teams": {
   "olivet-mbb": {
    "games": [
@@ -1138,10 +1138,10 @@
      "conference": true,
      "location": "",
      "note": "",
-     "state": "pre",
-     "result": null,
-     "pf": null,
-     "pa": null,
+     "state": "post",
+     "result": "L",
+     "pf": 28,
+     "pa": 81,
      "status": "",
      "links": {
       "live_stats": "https://www.olivetcomets.com/links/sursmf",
