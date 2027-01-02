@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T22:57:07-06:00",
+ "fetched_at": "2027-01-01T23:28:41-06:00",
  "season": "2026-27",
  "sports": {
   "mbb": {
@@ -841,7 +841,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2027-01-01T22:57:07-06:00",
+     "fetched": "2027-01-01T23:28:41-06:00",
      "played": 10,
      "wins": 3,
      "losses": 7,
@@ -1665,7 +1665,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2027-01-01T22:57:07-06:00",
+     "fetched": "2027-01-01T23:28:41-06:00",
      "played": 11,
      "wins": 5,
      "losses": 6,
@@ -2523,7 +2523,7 @@
       }
      ],
      "stats_season": "2026-27",
-     "fetched": "2027-01-01T22:57:07-06:00",
+     "fetched": "2027-01-01T23:28:41-06:00",
      "played": 11,
      "wins": 4,
      "losses": 7,
@@ -3357,7 +3357,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2027-01-01T22:57:07-06:00",
+     "fetched": "2027-01-01T23:28:41-06:00",
      "played": 11,
      "wins": 5,
      "losses": 6,
@@ -4203,7 +4203,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2027-01-01T22:57:07-06:00",
+     "fetched": "2027-01-01T23:28:41-06:00",
      "played": 11,
      "wins": 9,
      "losses": 2,
@@ -4551,7 +4551,16 @@
         "type": "sidearm",
         "url": "https://sidearmstats.com/kalamazoo/mbball/game.json"
        },
-       "line": null
+       "line": {
+        "favorite": "Chicago",
+        "by": 9.5,
+        "total": 138.5,
+        "away": "Chicago",
+        "home": "Kalamazoo",
+        "away_score": 74,
+        "home_score": 64,
+        "url": "https://d3datacast.com/efficiency-ratings/score-predictions/"
+       }
       },
       {
        "id": "kalamazoo-mbb-7132",
@@ -5070,7 +5079,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2027-01-01T22:57:07-06:00",
+     "fetched": "2027-01-01T23:28:41-06:00",
      "played": 10,
      "wins": 5,
      "losses": 5,
@@ -5937,7 +5946,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2027-01-01T22:57:07-06:00",
+     "fetched": "2027-01-01T23:28:41-06:00",
      "played": 12,
      "wins": 8,
      "losses": 4,
@@ -6763,7 +6772,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2027-01-01T22:57:07-06:00",
+     "fetched": "2027-01-01T23:28:41-06:00",
      "played": 11,
      "wins": 5,
      "losses": 6,
@@ -7919,7 +7928,14 @@
         "type": "sidearm",
         "url": "https://sidearmstats.com/albi/wbball/game.json"
        },
-       "line": null
+       "line": {
+        "favorite": "Albion",
+        "by": 8.5,
+        "fav_score": 65,
+        "dog_score": 57,
+        "source": "The D3 Stat Lab",
+        "url": "https://thed3statlab.com/efficiency_margin.html"
+       }
       },
       {
        "id": "adrian-wbb-24121",
@@ -8386,7 +8402,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2027-01-01T22:57:07-06:00",
+     "fetched": "2027-01-01T23:28:41-06:00",
      "played": 12,
      "wins": 4,
      "losses": 8,
@@ -8763,7 +8779,14 @@
         "type": "sidearm",
         "url": "https://sidearmstats.com/albion/wbball/game.json"
        },
-       "line": null
+       "line": {
+        "favorite": "Albion",
+        "by": 8.5,
+        "fav_score": 65,
+        "dog_score": 57,
+        "source": "The D3 Stat Lab",
+        "url": "https://thed3statlab.com/efficiency_margin.html"
+       }
       },
       {
        "id": "albion-wbb-7957",
@@ -9208,7 +9231,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2027-01-01T22:57:07-06:00",
+     "fetched": "2027-01-01T23:28:41-06:00",
      "played": 12,
      "wins": 7,
      "losses": 5,
@@ -9559,7 +9582,14 @@
         "type": "sidearm",
         "url": "https://sidearmstats.com/alma/wbball/game.json"
        },
-       "line": null
+       "line": {
+        "favorite": "Alma",
+        "by": 34.0,
+        "fav_score": 81,
+        "dog_score": 47,
+        "source": "The D3 Stat Lab",
+        "url": "https://thed3statlab.com/efficiency_margin.html"
+       }
       },
       {
        "id": "alma-wbb-14519",
@@ -10059,7 +10089,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2027-01-01T22:57:07-06:00",
+     "fetched": "2027-01-01T23:28:41-06:00",
      "played": 11,
      "wins": 7,
      "losses": 4,
@@ -10409,7 +10439,14 @@
         "type": "sidearm",
         "url": "https://sidearmstats.com/calvinu/wbball/game.json"
        },
-       "line": null
+       "line": {
+        "favorite": "Hope",
+        "by": 9.5,
+        "fav_score": 58,
+        "dog_score": 48,
+        "source": "The D3 Stat Lab",
+        "url": "https://thed3statlab.com/efficiency_margin.html"
+       }
       },
       {
        "id": "calvin-wbb-9246",
@@ -10892,7 +10929,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2027-01-01T22:57:07-06:00",
+     "fetched": "2027-01-01T23:28:41-06:00",
      "played": 11,
      "wins": 6,
      "losses": 5,
@@ -11271,7 +11308,14 @@
         "type": "sidearm",
         "url": "https://sidearmstats.com/calvinu/wbball/game.json"
        },
-       "line": null
+       "line": {
+        "favorite": "Hope",
+        "by": 9.5,
+        "fav_score": 58,
+        "dog_score": 48,
+        "source": "The D3 Stat Lab",
+        "url": "https://thed3statlab.com/efficiency_margin.html"
+       }
       },
       {
        "id": "hope-wbb-18678",
@@ -11733,7 +11777,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2027-01-01T22:57:07-06:00",
+     "fetched": "2027-01-01T23:28:41-06:00",
      "played": 12,
      "wins": 12,
      "losses": 0,
@@ -12083,7 +12127,14 @@
         "type": "sidearm",
         "url": "https://sidearmstats.com/rosehulmanit/wbball/game.json"
        },
-       "line": null
+       "line": {
+        "favorite": "Rose-Hulman",
+        "by": 4.0,
+        "fav_score": 61,
+        "dog_score": 57,
+        "source": "The D3 Stat Lab",
+        "url": "https://thed3statlab.com/efficiency_margin.html"
+       }
       },
       {
        "id": "kalamazoo-wbb-6952",
@@ -12570,7 +12621,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2027-01-01T22:57:07-06:00",
+     "fetched": "2027-01-01T23:28:41-06:00",
      "played": 11,
      "wins": 3,
      "losses": 8,
@@ -12951,7 +13002,14 @@
         "type": "sidearm",
         "url": "https://sidearmstats.com/alma/wbball/game.json"
        },
-       "line": null
+       "line": {
+        "favorite": "Alma",
+        "by": 34.0,
+        "fav_score": 81,
+        "dog_score": 47,
+        "source": "The D3 Stat Lab",
+        "url": "https://thed3statlab.com/efficiency_margin.html"
+       }
       },
       {
        "id": "olivet-wbb-zpe27xexpewrim27",
@@ -13420,7 +13478,7 @@
       }
      ],
      "stats_season": "2026-27",
-     "fetched": "2027-01-01T22:57:07-06:00",
+     "fetched": "2027-01-01T23:28:41-06:00",
      "played": 12,
      "wins": 0,
      "losses": 12,
@@ -13826,7 +13884,14 @@
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
        },
-       "line": null
+       "line": {
+        "favorite": "Trine",
+        "by": 17.0,
+        "fav_score": 68,
+        "dog_score": 51,
+        "source": "The D3 Stat Lab",
+        "url": "https://thed3statlab.com/efficiency_margin.html"
+       }
       },
       {
        "id": "saintmarys-wbb-2452",
@@ -14317,7 +14382,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2027-01-01T22:57:07-06:00",
+     "fetched": "2027-01-01T23:28:41-06:00",
      "played": 11,
      "wins": 7,
      "losses": 4,
@@ -14667,7 +14732,14 @@
         "type": "sidearm",
         "url": "https://sidearmstats.com/smcind/wbball/game.json"
        },
-       "line": null
+       "line": {
+        "favorite": "Trine",
+        "by": 17.0,
+        "fav_score": 68,
+        "dog_score": 51,
+        "source": "The D3 Stat Lab",
+        "url": "https://thed3statlab.com/efficiency_margin.html"
+       }
       },
       {
        "id": "trine-wbb-8684",
@@ -15151,7 +15223,7 @@
      ],
      "departed": [],
      "stats_season": "2026-27",
-     "fetched": "2027-01-01T22:57:07-06:00",
+     "fetched": "2027-01-01T23:28:41-06:00",
      "played": 11,
      "wins": 9,
      "losses": 2,
